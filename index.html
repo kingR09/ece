@@ -1,0 +1,2346 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      const savedScheme = localStorage.getItem('mti_psych_color_scheme');
+      if (savedScheme === 'light' || savedScheme === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch (e) {}
+  </script>
+  <title>Psychology Review — Final Exam Prep | MTI Medicine</title>
+  <meta name="description" content="Complete 10-chapter Psychology final review, 45 high-yield exam MCQs, and 16 confusable exam traps for MTI Faculty of Medicine." />
+  <meta property="og:title" content="Psychology Review — Final Exam Prep | MTI Medicine" />
+  <meta property="og:description" content="10 chapters, 45 real exam MCQs, and 16 last-minute exam traps with instant feedback and Quick Read mode." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23171614'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='19' fill='%23FAF9F6'%3E%CE%A8%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <style>
+    /* =========================================================================
+       DESIGN SYSTEM — WARM ARCHIVAL EDITORIAL (LIGHT) / OBSIDIAN STONE (DARK)
+       ========================================================================= */
+    :root {
+      color-scheme: light dark;
+
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --surface-subtle: #F3F0EA;
+      --surface-hover: #ECE7DE;
+      --border: #E6E1D8;
+      --border-strong: #CDC5B8;
+
+      --ink: #171614;
+      --ink-2: #57524B;
+      --ink-3: #878077;
+      --ink-inv: #FAF9F6;
+
+      --accent: #1E3A5F;
+      --accent-soft: rgba(30, 58, 95, 0.06);
+      --accent-line: rgba(30, 58, 95, 0.30);
+
+      --warm: #8F4F14;
+      --warm-bg: #FBF4E6;
+      --warm-line: #E5CD9B;
+
+      --ok: #166534;
+      --ok-bg: #EEF7F1;
+      --ok-border: #B5DCB9;
+
+      --bad: #991B1B;
+      --bad-bg: #FDF1F1;
+      --bad-border: #F1BABA;
+
+      --topbar-bg: rgba(250, 249, 246, 0.88);
+      --shadow-card: 0 1px 2px rgba(23, 22, 20, 0.03), 0 4px 16px rgba(23, 22, 20, 0.025);
+      --shadow-dialog: 0 24px 60px rgba(23, 22, 20, 0.18);
+
+      --font-en: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-ar: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'Newsreader', Georgia, serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) {
+      color-scheme: dark;
+    }
+    :root:has(> head > meta[name="color-scheme"][content="light"]) {
+      color-scheme: light;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])) {
+        --bg: #111110;
+        --surface: #181816;
+        --surface-subtle: #201F1C;
+        --surface-hover: #292723;
+        --border: #2B2925;
+        --border-strong: #413E38;
+
+        --ink: #F2EFE9;
+        --ink-2: #A6A096;
+        --ink-3: #767067;
+        --ink-inv: #111110;
+
+        --accent: #95B6E0;
+        --accent-soft: rgba(149, 182, 224, 0.10);
+        --accent-line: rgba(149, 182, 224, 0.36);
+
+        --warm: #E5B26B;
+        --warm-bg: rgba(229, 178, 107, 0.11);
+        --warm-line: rgba(229, 178, 107, 0.32);
+
+        --ok: #65D491;
+        --ok-bg: rgba(101, 212, 145, 0.09);
+        --ok-border: rgba(101, 212, 145, 0.28);
+
+        --bad: #F28B82;
+        --bad-bg: rgba(242, 139, 130, 0.10);
+        --bad-border: rgba(242, 139, 130, 0.30);
+
+        --topbar-bg: rgba(17, 17, 16, 0.88);
+        --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.28);
+        --shadow-dialog: 0 24px 64px rgba(0, 0, 0, 0.58);
+      }
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) {
+      --bg: #111110;
+      --surface: #181816;
+      --surface-subtle: #201F1C;
+      --surface-hover: #292723;
+      --border: #2B2925;
+      --border-strong: #413E38;
+
+      --ink: #F2EFE9;
+      --ink-2: #A6A096;
+      --ink-3: #767067;
+      --ink-inv: #111110;
+
+      --accent: #95B6E0;
+      --accent-soft: rgba(149, 182, 224, 0.10);
+      --accent-line: rgba(149, 182, 224, 0.36);
+
+      --warm: #E5B26B;
+      --warm-bg: rgba(229, 178, 107, 0.11);
+      --warm-line: rgba(229, 178, 107, 0.32);
+
+      --ok: #65D491;
+      --ok-bg: rgba(101, 212, 145, 0.09);
+      --ok-border: rgba(101, 212, 145, 0.28);
+
+      --bad: #F28B82;
+      --bad-bg: rgba(242, 139, 130, 0.10);
+      --bad-border: rgba(242, 139, 130, 0.30);
+
+      --topbar-bg: rgba(17, 17, 16, 0.88);
+      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.28);
+      --shadow-dialog: 0 24px 64px rgba(0, 0, 0, 0.58);
+    }
+
+    /* Theme icon visibility synced purely via CSS with color-scheme */
+    .theme-icon-sun { display: none; }
+    .theme-icon-moon { display: inline-flex; }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-icon-sun { display: inline-flex; }
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-icon-moon { display: none; }
+    }
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-icon-sun { display: inline-flex; }
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-icon-moon { display: none; }
+
+    /* Reset & Base */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      font-family: var(--font-en);
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    button {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* Bilingual Typography Helpers */
+    .ar {
+      font-family: var(--font-ar);
+      direction: rtl;
+      text-align: right;
+      line-height: 1.9;
+    }
+
+    .en {
+      font-family: var(--font-en);
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline;
+    }
+
+    .font-semibold {
+      font-weight: 600;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Refined editorial key terms — clean underline instead of bulky pill chips */
+    .kw {
+      font-family: var(--font-en);
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline;
+      font-weight: 600;
+      font-size: 0.94em;
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-color: var(--accent-line);
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 3px;
+      margin: 0 0.06rem;
+    }
+
+    /* Soft paper highlighter wash for high-yield exam contrasts */
+    .kw-amber {
+      font-family: var(--font-en);
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline;
+      font-weight: 600;
+      font-size: 0.93em;
+      color: var(--warm);
+      background: var(--warm-bg);
+      padding: 0.05em 0.34em;
+      border-radius: 3px;
+      margin: 0 0.06rem;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    /* =========================================================================
+       TOP BAR — QUIET, TRANSLUCENT, HAIRLINE PROGRESS
+       ========================================================================= */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--topbar-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      height: 58px;
+      padding: 0 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      min-width: 0;
+    }
+
+    .menu-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 7px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink);
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .menu-btn:hover {
+      background: var(--surface-subtle);
+    }
+
+    .brand-wordmark {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+      min-width: 0;
+    }
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .brand-sep {
+      width: 1px;
+      height: 14px;
+      background: var(--border-strong);
+      flex-shrink: 0;
+      align-self: center;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--ink-3);
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-shrink: 0;
+    }
+
+    .score-readout {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding-inline-end: 0.75rem;
+      height: 32px;
+      font-size: 0.77rem;
+      color: var(--ink-3);
+      border-inline-end: 1px solid var(--border);
+      margin-inline-end: 0.15rem;
+    }
+
+    .score-readout strong {
+      font-family: var(--font-mono);
+      font-size: 0.79rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .btn-utility {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      height: 32px;
+      padding: 0 0.75rem;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--ink-2);
+      font-size: 0.78rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-utility:hover {
+      background: var(--surface-subtle);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-utility.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--ink-inv);
+    }
+
+    .btn-utility .qr-switch {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      border: 1.5px solid currentColor;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-utility.active .qr-switch {
+      background: currentColor;
+    }
+
+    .btn-icon {
+      width: 32px;
+      height: 32px;
+      padding: 0;
+      justify-content: center;
+    }
+
+    /* Hairline reading progress bar */
+    .topbar-progress {
+      position: absolute;
+      inset-inline: 0;
+      bottom: -1px;
+      height: 2px;
+      background: transparent;
+      pointer-events: none;
+    }
+
+    .topbar-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--ink);
+      transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Mobile horizontal chapter strip */
+    .mobile-strip {
+      display: none;
+      overflow-x: auto;
+      gap: 0.25rem;
+      padding: 0.45rem 1rem;
+      border-top: 1px solid var(--border);
+      scrollbar-width: none;
+    }
+    .mobile-strip::-webkit-scrollbar { display: none; }
+
+    .strip-item {
+      white-space: nowrap;
+      padding: 0.3rem 0.65rem;
+      border-radius: 6px;
+      border: none;
+      background: transparent;
+      color: var(--ink-2);
+      font-size: 0.77rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .strip-item.active {
+      background: var(--ink);
+      color: var(--ink-inv);
+      font-weight: 600;
+    }
+
+    /* =========================================================================
+       LAYOUT SHELL — INTEGRATED EDITORIAL RAIL + OPEN READING CANVAS
+       ========================================================================= */
+    .shell {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      align-items: flex-start;
+      padding: 0 1.5rem;
+    }
+
+    /* Open Integrated Left Sidebar */
+    .sidebar {
+      width: 264px;
+      flex-shrink: 0;
+      position: sticky;
+      top: 58px;
+      height: calc(100vh - 58px);
+      overflow-y: auto;
+      padding: 1.75rem 1.25rem 2.5rem 0;
+      border-inline-end: 1px solid var(--border);
+      scrollbar-width: thin;
+      scrollbar-color: var(--border-strong) transparent;
+    }
+
+    .sidebar-label {
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-3);
+      padding: 0.35rem 0.65rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .nav-item {
+      position: relative;
+      width: 100%;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      padding: 0.5rem 0.7rem;
+      border-radius: 7px;
+      border: none;
+      background: transparent;
+      color: var(--ink-2);
+      cursor: pointer;
+      transition: background-color 0.14s ease, color 0.14s ease;
+    }
+
+    .nav-item:hover {
+      background: var(--surface-subtle);
+      color: var(--ink);
+    }
+
+    .nav-item.active {
+      background: var(--surface-subtle);
+      color: var(--ink);
+    }
+
+    .nav-item.active::before {
+      content: "";
+      position: absolute;
+      inset-inline-start: 0;
+      top: 7px;
+      bottom: 7px;
+      width: 2.5px;
+      border-radius: 2px;
+      background: var(--ink);
+    }
+
+    .nav-main {
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .nav-idx {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--ink-3);
+      flex-shrink: 0;
+      width: 1.3rem;
+    }
+
+    .nav-item.active .nav-idx {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .nav-text {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .nav-title {
+      font-size: 0.83rem;
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      display: block;
+      line-height: 1.4;
+    }
+
+    .nav-item.active .nav-title {
+      font-weight: 600;
+    }
+
+    .nav-sub {
+      font-size: 0.71rem;
+      color: var(--ink-3);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      display: block;
+      line-height: 1.35;
+    }
+
+    .nav-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      flex-shrink: 0;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--ink-3);
+    }
+
+    .nav-meta.done {
+      color: var(--ok);
+    }
+
+    .sidebar-rule {
+      height: 1px;
+      background: var(--border);
+      margin: 1rem 0.65rem;
+    }
+
+    /* =========================================================================
+       MAIN READING COLUMN
+       ========================================================================= */
+    .main {
+      flex: 1;
+      min-width: 0;
+      max-width: 790px;
+      margin: 0 auto;
+      padding: 2.5rem 2.25rem 5rem;
+    }
+
+    /* Editorial Page Header — Open on Paper */
+    .page-header {
+      padding-bottom: 1.65rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .page-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      margin-bottom: 0.55rem;
+      flex-wrap: wrap;
+    }
+
+    .page-eyebrow .eyebrow-num {
+      font-family: var(--font-mono);
+      color: var(--accent);
+    }
+
+    .page-title {
+      font-family: var(--font-serif);
+      font-size: 2.25rem;
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.45rem;
+    }
+
+    .page-subtitle {
+      font-size: 0.94rem;
+      color: var(--ink-2);
+      line-height: 1.65;
+    }
+
+    .page-stats-row {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-top: 0.85rem;
+      font-size: 0.8rem;
+      color: var(--ink-3);
+      flex-wrap: wrap;
+    }
+
+    .page-stats-row .sep {
+      color: var(--border-strong);
+    }
+
+    /* Section Headings */
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin: 2.5rem 0 1.25rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .section-heading:first-of-type {
+      margin-top: 0;
+    }
+
+    .section-heading h2 {
+      font-size: 0.96rem;
+      font-weight: 600;
+      letter-spacing: -0.005em;
+      color: var(--ink);
+      display: flex;
+      align-items: baseline;
+      gap: 0.55rem;
+    }
+
+    .section-count {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 400;
+      color: var(--ink-3);
+    }
+
+    /* Editorial Summary Blocks — English Title + Arabic RTL Explanations */
+    .card {
+      margin-bottom: 1.85rem;
+    }
+
+    .card-title {
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      letter-spacing: -0.005em;
+    }
+
+    .card-title::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 1.5px;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.72rem;
+      font-family: var(--font-ar);
+      direction: rtl;
+      text-align: right;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding-inline-start: 1.25rem;
+      line-height: 1.9;
+    }
+
+    .bullet-list li::before {
+      content: "—";
+      position: absolute;
+      inset-inline-start: 0;
+      top: 0;
+      color: var(--ink-3);
+      font-weight: 400;
+    }
+
+    /* Callouts — Editorial Margin Note (Arabic Explanation inside) */
+    .callout {
+      font-family: var(--font-ar);
+      direction: rtl;
+      text-align: right;
+      background: var(--warm-bg);
+      border-inline-start: 2.5px solid var(--warm);
+      border-radius: 6px 0 0 6px;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+      font-size: 0.93rem;
+      color: var(--ink);
+      line-height: 1.9;
+    }
+
+    .callout-teal {
+      background: var(--surface-subtle);
+      border-inline-start: 2.5px solid var(--ink);
+    }
+
+    /* Academic Booktabs Tables */
+    .table-wrap {
+      overflow-x: auto;
+      max-inline-size: 100%;
+      margin: 1.35rem 0 1.9rem;
+      border-top: 1.5px solid var(--ink);
+      border-bottom: 1.5px solid var(--ink);
+      background: var(--surface);
+      container-type: inline-size;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.89rem;
+    }
+
+    th, td {
+      padding: 0.78rem 0.95rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      line-height: 1.75;
+    }
+
+    thead th {
+      background: var(--surface-subtle);
+      font-weight: 600;
+      color: var(--ink-2);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-align: left;
+      border-bottom: 1px solid var(--border-strong);
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 1;
+    }
+
+    thead th.col-ar {
+      text-align: right;
+    }
+
+    td.cell-en {
+      font-family: var(--font-en);
+      direction: ltr;
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    td.cell-en-wrap {
+      font-family: var(--font-en);
+      direction: ltr;
+      text-align: left;
+    }
+
+    td.cell-ar {
+      font-family: var(--font-ar);
+      direction: rtl;
+      text-align: right;
+      font-size: 0.91rem;
+      line-height: 1.85;
+    }
+
+    tbody tr:hover {
+      background: var(--bg);
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* =========================================================================
+       INTERACTIVE MCQ SHEETS — CLEAN ENGLISH UI + ARABIC EXPLANATION
+       ========================================================================= */
+    .q-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.45rem 1.5rem;
+      box-shadow: var(--shadow-card);
+      transition: border-color 0.15s ease;
+    }
+
+    .q-card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .q-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.85rem;
+      flex-wrap: wrap;
+    }
+
+    .q-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      color: var(--ink-3);
+    }
+
+    .q-num {
+      font-family: var(--font-mono);
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .q-dot {
+      color: var(--border-strong);
+    }
+
+    .q-group {
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--ink-3);
+    }
+
+    .q-status {
+      font-size: 0.73rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .q-status.is-ok { color: var(--ok); }
+    .q-status.is-bad { color: var(--bad); }
+
+    .q-stem {
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.65;
+      margin-bottom: 1.15rem;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem;
+    }
+
+    .opt-btn {
+      text-align: left;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      min-height: 46px;
+      padding: 0.65rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 0.88rem;
+      font-weight: 450;
+      line-height: 1.45;
+      cursor: pointer;
+      transition: background-color 0.14s ease, border-color 0.14s ease, opacity 0.14s ease;
+    }
+
+    .opt-btn:hover {
+      border-color: var(--ink);
+      background: var(--surface);
+    }
+
+    .opt-letter {
+      font-family: var(--font-mono);
+      width: 22px;
+      height: 22px;
+      border-radius: 5px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-2);
+      font-size: 0.72rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.14s ease;
+    }
+
+    .opt-btn:hover .opt-letter {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .opt-btn.correct {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+      color: var(--ok);
+      font-weight: 600;
+    }
+
+    .opt-btn.correct .opt-letter {
+      background: var(--ok);
+      border-color: var(--ok);
+      color: #FFFFFF;
+    }
+
+    .opt-btn.wrong {
+      background: var(--bad-bg);
+      border-color: var(--bad-border);
+      color: var(--bad);
+    }
+
+    .opt-btn.wrong .opt-letter {
+      background: var(--bad);
+      border-color: var(--bad);
+      color: #FFFFFF;
+    }
+
+    .opt-btn.dimmed {
+      opacity: 0.5;
+    }
+
+    .explanation {
+      margin-top: 1.1rem;
+      padding-top: 0.95rem;
+      border-top: 1px solid var(--border);
+      font-family: var(--font-ar);
+      direction: rtl;
+      text-align: right;
+      font-size: 0.91rem;
+      color: var(--ink-2);
+      line-height: 1.85;
+    }
+
+    .explanation-label {
+      font-weight: 700;
+      color: var(--ok);
+      margin-inline-end: 0.35rem;
+    }
+
+    /* =========================================================================
+       BANK FILTER BAR — MINIMALIST SEGMENTED STRIP
+       ========================================================================= */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 1.25rem;
+    }
+
+    .filter-btn {
+      padding: 0.34rem 0.72rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--ink-2);
+      font-size: 0.77rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--ink);
+      background: var(--surface-subtle);
+    }
+
+    .filter-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--ink-inv);
+      font-weight: 600;
+    }
+
+    /* =========================================================================
+       EXAM TRAPS — EDITORIAL COMPARISON LEDGER
+       ========================================================================= */
+    .traps-ledger {
+      border-top: 1.5px solid var(--ink);
+      border-bottom: 1.5px solid var(--ink);
+    }
+
+    .trap-row {
+      padding: 1.25rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .trap-row:last-child {
+      border-bottom: none;
+    }
+
+    .trap-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.7rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-3);
+    }
+
+    .trap-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .trap-col {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .trap-col:first-child {
+      padding-inline-end: 1.25rem;
+      border-inline-end: 1px solid var(--border);
+    }
+
+    .trap-term {
+      font-family: var(--font-en);
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--accent);
+    }
+
+    .trap-col:last-child .trap-term {
+      color: var(--warm);
+    }
+
+    .trap-ar {
+      font-family: var(--font-ar);
+      direction: rtl;
+      text-align: right;
+      font-size: 0.91rem;
+      line-height: 1.85;
+      color: var(--ink);
+    }
+
+    /* =========================================================================
+       BUTTONS & CHAPTER FOOTER
+       ========================================================================= */
+    .btn-text {
+      border: none;
+      background: transparent;
+      color: var(--ink-3);
+      font-size: 0.78rem;
+      font-weight: 500;
+      cursor: pointer;
+      padding: 0.25rem 0.45rem;
+      border-radius: 5px;
+      transition: color 0.14s ease, background-color 0.14s ease;
+    }
+
+    .btn-text:hover {
+      color: var(--ink);
+      background: var(--surface-subtle);
+    }
+
+    .chapter-footer {
+      display: flex;
+      align-items: stretch;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-nav-btn {
+      flex: 1;
+      max-width: 340px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      padding: 0.9rem 1.1rem;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      text-align: left;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .footer-nav-btn:hover {
+      border-color: var(--ink);
+    }
+
+    .footer-nav-btn.next {
+      text-align: right;
+      margin-inline-start: auto;
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--ink-inv);
+    }
+
+    .footer-nav-btn.next:hover {
+      opacity: 0.92;
+    }
+
+    .footer-nav-kicker {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-3);
+      font-weight: 600;
+    }
+
+    .footer-nav-btn.next .footer-nav-kicker {
+      color: inherit;
+      opacity: 0.7;
+    }
+
+    .footer-nav-title {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: inherit;
+    }
+
+    /* =========================================================================
+       NATIVE DIALOGS (RESET MODAL + MOBILE DRAWER)
+       ========================================================================= */
+    dialog:modal {
+      overscroll-behavior: contain;
+    }
+
+    dialog::backdrop {
+      background: rgba(17, 17, 16, 0.52);
+      backdrop-filter: blur(3px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+
+    .confirm-dialog {
+      margin: auto;
+      width: min(400px, calc(100vw - 2rem));
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+      color: var(--ink);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-dialog);
+    }
+
+    .confirm-dialog h1 {
+      font-size: 1.02rem;
+      font-weight: 600;
+      margin-bottom: 0.45rem;
+    }
+
+    .confirm-dialog p {
+      font-size: 0.87rem;
+      color: var(--ink-2);
+      margin-bottom: 1.35rem;
+      line-height: 1.6;
+    }
+
+    .dialog-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 0.5rem;
+    }
+
+    .btn-secondary {
+      height: 36px;
+      padding: 0 1rem;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--ink);
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-subtle);
+      border-color: var(--border-strong);
+    }
+
+    .btn-danger {
+      height: 36px;
+      padding: 0 1rem;
+      border-radius: 7px;
+      border: none;
+      background: var(--bad);
+      color: #FFFFFF;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-danger:hover {
+      opacity: 0.9;
+    }
+
+    /* Mobile Navigation Drawer Dialog */
+    .drawer-dialog {
+      margin: 0;
+      inset-block: 0;
+      inset-inline-start: 0;
+      inset-inline-end: auto;
+      width: min(296px, 84vw);
+      height: 100dvh;
+      max-height: none;
+      max-width: none;
+      border: none;
+      border-inline-end: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      padding: 0;
+      box-shadow: var(--shadow-dialog);
+    }
+
+    .drawer-dialog[open] {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 1.15rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .drawer-title {
+      font-size: 0.86rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 0.85rem 0.75rem 2rem;
+    }
+
+    /* =========================================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================================= */
+    @media (max-width: 960px) {
+      .sidebar { display: none; }
+      .menu-btn { display: inline-flex; }
+      .mobile-strip { display: flex; }
+      .shell { padding: 0; }
+      .main { padding: 1.75rem 1.25rem 4rem; }
+      .topbar-inner { padding: 0 1rem; }
+    }
+
+    @media (max-width: 640px) {
+      .brand-sep, .brand-sub { display: none; }
+      .score-readout .score-label { display: none; }
+      .options-grid { grid-template-columns: 1fr; }
+      .trap-cols { grid-template-columns: 1fr; gap: 0.9rem; }
+      .trap-col:first-child {
+        padding-inline-end: 0;
+        border-inline-end: none;
+        padding-bottom: 0.9rem;
+        border-bottom: 1px dashed var(--border);
+      }
+      .page-title { font-size: 1.75rem; }
+      .q-card { padding: 1.15rem; }
+      .chapter-footer { flex-direction: column; }
+      .footer-nav-btn { max-width: none; text-align: left; }
+      .footer-nav-btn.next { text-align: left; }
+      td.cell-en { white-space: normal; }
+    }
+
+    /* Print Stylesheet */
+    @media print {
+      .topbar, .sidebar, .chapter-footer, .filter-row, .btn-text { display: none !important; }
+      body { background: #FFFFFF; color: #000000; }
+      .main { max-width: 100%; padding: 0; }
+      .q-card { break-inside: avoid; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP NAVIGATION BAR -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <button id="drawerOpenBtn" class="menu-btn" type="button" aria-label="Open contents" aria-controls="navDrawer" aria-expanded="false" onclick="openDrawer()">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
+        </button>
+        <div class="brand-wordmark">
+          <span class="brand-title">Psychology Review</span>
+          <span class="brand-sep" aria-hidden="true"></span>
+          <span class="brand-sub">MTI Faculty of Medicine · Final Prep</span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="score-readout" title="Total correct answers out of answered questions">
+          <span class="score-label">Score</span>
+          <strong id="scoreText">0 / 0</strong>
+        </div>
+
+        <button id="quickReadBtn" class="btn-utility" type="button" aria-pressed="false" onclick="toggleQuickRead()">
+          <span class="qr-switch" aria-hidden="true"></span>
+          <span id="quickReadLabel">Quick Read</span>
+        </button>
+
+        <button id="themeBtn" class="btn-utility btn-icon" type="button" aria-label="Toggle light and dark theme" onclick="toggleTheme()">
+          <span class="theme-icon-moon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+          <span class="theme-icon-sun" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <div class="topbar-progress" aria-hidden="true">
+      <div id="progressFill" class="topbar-progress-fill"></div>
+    </div>
+
+    <!-- Mobile Quick Chapter Strip -->
+    <nav id="mobileStrip" class="mobile-strip" aria-label="Quick chapter navigation"></nav>
+  </header>
+
+  <!-- NATIVE MOBILE NAVIGATION DRAWER -->
+  <dialog id="navDrawer" class="drawer-dialog" closedby="any" aria-label="Contents">
+    <div class="drawer-head">
+      <span class="drawer-title">Contents</span>
+      <button type="button" class="btn-text" autofocus onclick="closeDrawer()" aria-label="Close contents">Close</button>
+    </div>
+    <div class="drawer-body">
+      <div class="sidebar-label">Chapters (01 – 10)</div>
+      <nav id="mobileNavChapters" class="nav-list"></nav>
+      <div class="sidebar-rule"></div>
+      <div class="sidebar-label">Pre-Exam Review</div>
+      <nav id="mobileNavExtra" class="nav-list"></nav>
+    </div>
+  </dialog>
+
+  <!-- MAIN EDITORIAL SHELL -->
+  <div class="shell">
+    <aside class="sidebar" aria-label="Chapters">
+      <div class="sidebar-label">Chapters (01 – 10)</div>
+      <nav id="desktopNavChapters" class="nav-list"></nav>
+      <div class="sidebar-rule"></div>
+      <div class="sidebar-label">Pre-Exam Review</div>
+      <nav id="desktopNavExtra" class="nav-list"></nav>
+    </aside>
+
+    <main id="mainContent" class="main"></main>
+  </div>
+
+  <!-- NATIVE CONFIRMATION DIALOG -->
+  <dialog id="resetDialog" class="confirm-dialog" closedby="any" aria-labelledby="resetDialogTitle">
+    <h1 id="resetDialogTitle">Reset Answers</h1>
+    <p id="resetDialogDesc">Clear your saved answers in this section and start fresh?</p>
+    <form method="dialog" class="dialog-actions">
+      <button type="submit" value="cancel" class="btn-secondary" autofocus>Cancel</button>
+      <button type="submit" value="confirm" class="btn-danger">Reset</button>
+    </form>
+  </dialog>
+
+  <script>
+    // =========================================================================
+    // 1. ALL 10 CHAPTERS: ENGLISH TITLES & HEADINGS + ARABIC EXPLANATIONS
+    // =========================================================================
+    const CHAPTERS = [
+      {
+        id: 'ch1', num: 1, short: 'Ch 1', titleEn: 'Fields & Perspectives',
+        summary: `
+          <div class="card">
+            <div class="card-title">Schools of Thought &amp; Nature vs. Nurture</div>
+            <ul class="bullet-list" lang="ar">
+              <li><span class="kw">Nature (Plato)</span>: المعرفة فطرية يولد بها الإنسان (<span class="en">Innate</span>) — عكس <span class="kw-amber">Nurture (Aristotle &amp; John Locke)</span>: الطفل يولد صفحة بيضاء (<span class="en">Blank Slate / Tabula Rasa</span>) ويكتسب المعرفة من الخبرة.</li>
+              <li><span class="kw">Wilhelm Wundt</span>: مؤسس أول معمل لعلم النفس؛ استخدم الاستبطان (<span class="en">Introspection</span>) وعيبه أنه يعطي نتائج غير متسقة (<span class="en">inconsistent results</span>).</li>
+              <li><span class="kw">Biological</span>: المخ، الأعصاب، الهرمونات، الجينات (مثل <span class="en">Serotonin</span>).</li>
+              <li><span class="kw">Behavioral</span>: السلوك الظاهر القابل للملاحظة (<span class="en">Observable responses</span>) والتفاعل مع البيئة.</li>
+              <li><span class="kw">Cognitive</span>: العمليات العقلية الداخلية (التفكير، الذاكرة، حل المشكلات).</li>
+              <li><span class="kw">Psychoanalytic</span>: اللاوعي (<span class="en">Unconscious</span>)، صراعات الطفولة، والأحلام.</li>
+              <li><span class="kw">Humanistic</span>: الإرادة الحرة (<span class="en">Free will</span>) وتحقيق الذات (<span class="en">Self-actualization</span>).</li>
+              <li><span class="kw">Public Policy</span>: تأثير نظريات علم النفس على القوانين المجتمعية مثل <span class="en">Discrimination laws</span>.</li>
+            </ul>
+          </div>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Psychology Fields and MCQ Keywords">
+            <table>
+              <thead><tr><th>Field</th><th class="col-ar">MCQ Keyword</th></tr></thead>
+              <tbody>
+                <tr><td class="cell-en font-semibold">Clinical Psychology</td><td class="cell-ar" lang="ar">تشخيص وعلاج الأمراض النفسية والإدمان والمشاكل السلوكية الحادة.</td></tr>
+                <tr><td class="cell-en font-semibold">Counseling Psychology</td><td class="cell-ar" lang="ar">طلبة الثانوي/الجامعة + <span class="en">Career choices &amp; social adjustment</span>.</td></tr>
+                <tr><td class="cell-en font-semibold">Educational / School</td><td class="cell-ar" lang="ar">أطفال المدارس + <span class="en">Learning difficulties, intelligence &amp; achievement</span>.</td></tr>
+                <tr><td class="cell-en font-semibold">Industrial Psychology</td><td class="cell-ar" lang="ar">الشركات + <span class="en">Employee motivation, training &amp; productivity</span>.</td></tr>
+                <tr><td class="cell-en font-semibold">Engineering Psychology</td><td class="cell-ar" lang="ar">تصميم الآلات لتقليل الخطأ البشري (<span class="en">Reduce human error</span>).</td></tr>
+                <tr><td class="cell-en font-semibold">Forensic Psychology</td><td class="cell-ar" lang="ar">المحاكم والقانون (<span class="en">Testify in court / Mental competence</span>).</td></tr>
+                <tr><td class="cell-en font-semibold">Developmental / Social</td><td class="cell-ar" lang="ar"><span class="en">Developmental</span>: النمو عبر العمر | <span class="en">Social</span>: تأثير الجماعة وضغط الأقران.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        `,
+        questions: [
+          { id: 'c1q1', group: 'Counseling vs Educational', q: 'A psychologist helps university students with career choices and social adjustment problems. Which field is this?', options: ['Clinical psychology', 'Counseling psychology', 'Educational psychology', 'Social psychology'], ans: 1, exp: 'الإجابة <span class="kw">Counseling psychology</span> لأنها مختصة بطلبة الثانوي والجامعة واختيار المهنة والتكيف (<span class="en">Career choices &amp; adjustment</span>).' },
+          { id: 'c1q2', group: 'Counseling vs Educational', q: 'A school psychologist evaluates a child’s learning difficulties and academic achievement. Which field is this?', options: ['Educational psychology', 'Counseling psychology', 'Clinical psychology', 'Developmental psychology'], ans: 0, exp: 'الإجابة <span class="kw">Educational psychology</span> لأنها تركز على أطفال المدارس وصعوبات التعلم (<span class="en">Learning difficulties</span>).' },
+          { id: 'c1q3', group: 'Industrial vs Engineering', q: 'A company hires a psychologist to improve employee motivation and productivity. Which branch is this?', options: ['Engineering psychology', 'Industrial psychology', 'Counseling psychology', 'Forensic psychology'], ans: 1, exp: 'الإجابة <span class="kw">Industrial psychology</span> لأن الكلمة المفتاحية هي تحفيز الموظفين ورفع الإنتاجية في الشركات.' },
+          { id: 'c1q4', group: 'Industrial vs Engineering', q: 'Mahmoud studies how machines and cockpits can be designed to reduce human error. Which specialty is this?', options: ['Industrial psychology', 'Engineering psychology', 'Experimental psychology', 'Cognitive psychology'], ans: 1, exp: 'الإجابة <span class="kw">Engineering psychology</span> لأنها تختص بتصميم الآلات لتقليل الخطأ البشري (<span class="en">Reduce human error</span>).' },
+          { id: 'c1q5', group: 'Nature vs Nurture', q: 'Mona insists that children are born with a blank slate and knowledge comes only from experience. Which philosopher’s view does this reflect?', options: ['Plato', 'John Locke', 'Wilhelm Wundt', 'Sigmund Freud'], ans: 1, exp: 'الإجابة <span class="kw">John Locke</span> صاحب نظرية الصفحة البيضاء (<span class="en">Blank Slate / Nurture</span>)، بينما <span class="en">Plato</span> يرى أن المعرفة فطرية (<span class="en">Nature</span>).' },
+          { id: 'c1q6', group: 'Psychoanalytic vs Humanistic', q: 'A therapist emphasizes free will, personal growth, and self-actualization rather than unconscious childhood conflicts. Which perspective is this?', options: ['Psychoanalytic', 'Behavioral', 'Humanistic', 'Biological'], ans: 2, exp: 'الإجابة <span class="kw">Humanistic</span> لأن كلماتها المفتاحية هي <span class="en">Free will</span> و <span class="en">Self-actualization</span>.' }
+        ]
+      },
+
+      {
+        id: 'ch2', num: 2, short: 'Ch 2', titleEn: 'Thinking & Language',
+        summary: `
+          <div class="card">
+            <div class="card-title">Concepts, Thinking &amp; Problem Solving</div>
+            <ul class="bullet-list" lang="ar">
+              <li><span class="kw">Concepts</span>: نوعان: <span class="en">Formal</span> (بقواعد دقيقة) و <span class="en">Natural</span> (من الخبرة اليومية). المفاهيم الفطرية (<span class="en">Inborn</span>) هما <span class="kw">Time &amp; Space</span> فقط.</li>
+              <li><b>مراحل تكوين المفهوم:</b> <span class="kw-amber">1. Generalization (0–3y)</span> (يقول على أي حيوان فرو "أرنب") ← <span class="kw">2. Differentiation</span> (يميز بينهم) ← <span class="kw">3. Abstraction</span> (يدرك الصفة المشتركة).</li>
+              <li><b>أنواع التفكير:</b> <span class="en">Imaginative / Autistic</span> (أحلام اليقظة والخيال) مقابل <span class="en">Controlled / Purposive</span> (موجه لهدف وحل مشكلة).</li>
+              <li><b>استراتيجيات ومراحل حل المشكلات:</b> <span class="kw">Reduction Strategy</span> (تقسيم المشكلة لخطوات أصغر)، <span class="en">Trial &amp; Error</span>، <span class="en">Analogies</span>، <span class="en">Heuristics</span>. المراحل بالترتيب: <span class="en">Preparation → Incubation → Illumination (Aha!) → Verification</span>.</li>
+              <li><b>عوائق حل المشكلات:</b> <span class="kw-amber">Functional Fixedness</span> (رؤية الشيء لوظيفته المعتادة فقط كالعملة المعدنية) | <span class="kw-amber">Mental Set</span> (تكرار حل قديم أوتوماتيكياً) | <span class="kw-amber">Confirmation Bias</span> (البحث عما يؤكد رأيك المسبق).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">Language: Components, Theories &amp; Milestones</div>
+            <ul class="bullet-list" lang="ar">
+              <li><span class="kw">Phoneme</span>: أصغر وحدة <b>صوتية</b> بلا معنى | <span class="kw">Morpheme</span>: أصغر وحدة لغوية <b>ذات معنى</b> (مثل <span class="en">un-</span>) | <span class="kw">Syntax</span>: قواعد ترتيب الجملة.</li>
+              <li><span class="kw-amber">Skinner</span>: اللغة مكتسبة بالتعزيز والتقليد (<span class="en">Operant learning</span>) | <span class="kw">Chomsky</span>: اللغة فطرية عبر جهاز <span class="en">LAD / Universal Grammar</span>.</li>
+              <li><b>المراحل:</b> <span class="en">Babbling (3–4m: "ba-ba-ba") → One-word (12m) → ~25 words (1–2y) → Two-word (3y) → Grammar (4y+)</span>.</li>
+            </ul>
+          </div>
+        `,
+        questions: [
+          { id: 'c2q1', group: 'Functional Fixedness vs Mental Set', q: 'A person cannot think of using a coin as a screwdriver because they only see a coin as money. This barrier is called:', options: ['Mental Set', 'Functional Fixedness', 'Confirmation Bias', 'Reduction Strategy'], ans: 1, exp: 'الإجابة <span class="kw">Functional Fixedness</span> (الثبات الوظيفي) لأنه محصور في الوظيفة المعتادة للأداة فقط.' },
+          { id: 'c2q2', group: 'Functional Fixedness vs Mental Set', q: 'Hana automatically applies an old math formula that worked in the past to a new problem, even though a simpler method exists. This is:', options: ['Functional Fixedness', 'Mental Set', 'Illumination', 'Incubation'], ans: 1, exp: 'الإجابة <span class="kw">Mental Set</span> لأنها تكرر <b>نفس الحل القديم</b> تلقائياً في مشكلة جديدة.' },
+          { id: 'c2q3', group: 'Problem Solving & Concepts', q: 'Yassin solves a complex problem by breaking it down into smaller, manageable steps. Which strategy is he using?', options: ['Trial and Error', 'Reduction Strategy', 'Finding Analogies', 'Heuristics'], ans: 1, exp: 'الإجابة <span class="kw">Reduction Strategy</span> لأن الكلمة المفتاحية هي <span class="en">Breaking down into smaller steps</span>.' },
+          { id: 'c2q4', group: 'Concept Phases', q: 'Mariam is a 4-year-old who identifies any furry doll as a rabbit. What phase of concept formation is she demonstrating?', options: ['Abstraction', 'Differentiation', 'Generalization', 'Preparation'], ans: 2, exp: 'الإجابة <span class="kw">Generalization</span> لأنها عمّمت اسم "أرنب" على كل ما له فرو.' },
+          { id: 'c2q5', group: 'Phoneme vs Morpheme', q: 'The smallest meaningful unit of language (such as “un-” or “break” in “unbreakable”) is called a:', options: ['Phoneme', 'Morpheme', 'Syntax', 'Pragmatic unit'], ans: 1, exp: 'الإجابة <span class="kw">Morpheme</span> لأنه أصغر وحدة <b>ذات معنى</b>، أما <span class="en">Phoneme</span> فأصغر وحدة صوتية بدون معنى.' },
+          { id: 'c2q6', group: 'Chomsky vs Skinner & Milestones', q: 'According to Chomsky’s theory of language acquisition, children are born with:', options: ['A reinforcement system', 'An innate Language Acquisition Device (LAD)', 'A fully developed vocabulary', 'Operant conditioning'], ans: 1, exp: 'الإجابة <span class="kw">LAD (Language Acquisition Device)</span> — نظرية تشومسكي الفطرية، بينما <span class="en">Skinner</span> يفسرها بالـ <span class="en">Operant learning</span>.' }
+        ]
+      },
+
+      {
+        id: 'ch3', num: 3, short: 'Ch 3', titleEn: 'Memory & Intelligence',
+        summary: `
+          <div class="card">
+            <div class="card-title">Memory &amp; Forgetting</div>
+            <ul class="bullet-list" lang="ar">
+              <li><b>العمليات:</b> <span class="kw">Encoding</span> (Semantic / Acoustic / Visual) ← <span class="kw">Storage</span> ← <span class="kw">Retrieval</span> (<span class="en">Recall</span> = مقالي Essay | <span class="en">Recognition</span> = اختيارات MCQ).</li>
+              <li><b>المراحل:</b> <span class="kw">Sensory</span> (&lt;1 ثانية) ← <span class="kw">STM</span> (15–20 ثانية، سعة <span class="en">7±2</span>) ← <span class="kw">LTM</span> وتنقسم إلى: <span class="en">Episodic</span> (أحداث شخصية كالفرح)، <span class="en">Semantic</span> (حقائق ومعلومات عامة)، <span class="en">Procedural</span> (مهارات حركية كركوب الدراجة).</li>
+              <li><b>النسيان:</b> <span class="kw-amber">Proactive</span> (<b>P</b>ast blocks Present: القديم يعطل الجديد) مقابل <span class="kw-amber">Retroactive</span> (<b>R</b>ecent blocks Past: الجديد يمسح القديم).</li>
+              <li><b>أسباب أخرى:</b> <span class="en">Registration failure</span> (إصابة الرأس <span class="en">Head trauma</span>) | <span class="en">Retrieval failure</span> (قلة الاهتمام <span class="en">Lack of interest</span>) | <span class="en">Repression</span> (كبت الصدمات في اللاوعي).</li>
+              <li><b>البيولوجيا:</b> <span class="en">Hippocampus</span> (تثبيت الذاكرة)، <span class="en">Amygdala</span> (الذكريات الانفعالية)، <span class="en">Acetylcholine</span> (ناقل عصبي أساسي للذاكرة).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">Intelligence Theories &amp; IQ Calculation</div>
+            <ul class="bullet-list" lang="ar">
+              <li><span class="kw">Spearman</span>: عامل عام واحد (<span class="en">g-factor</span>) | <span class="kw">Thurstone</span>: 7 قدرات عقلية أساسية | <span class="kw">Gardner</span>: 8 ذكاءات متعددة (منها <span class="en">Bodily-Kinesthetic</span> و <span class="en">Naturalistic</span>) | <span class="kw">Sternberg</span>: الذكاء الثلاثي (<span class="en">Analytical, Creative, Practical</span>).</li>
+              <li><b>معادلة الـ IQ:</b> <span class="kw">IQ = (MA / CA) × 100</span> (الاختبار وضعه <b>Binet</b>). التصنيف: <span class="en">Genius ≥ 140</span> | <span class="en">Superior 120–139</span> | <span class="en">Average 90–109</span>.</li>
+              <li><b>فروق المجموعات:</b> لا يوجد فرق في الذكاء العام بين الجنسين أو الأعراق (<span class="en">Race = no difference</span>)، وفروق المدينة والريف تعود للبيئة والتعليم.</li>
+            </ul>
+          </div>
+        `,
+        questions: [
+          { id: 'c3q1', group: 'Recall vs Recognition', q: 'A student recalls information for an essay exam without any choices provided. This is:', options: ['Recognition', 'Recall', 'Encoding', 'Storage'], ans: 1, exp: 'الإجابة <span class="kw">Recall</span> لأن الامتحان المقالي (<span class="en">Essay</span>) يتطلب استرجاعاً حراً بدون اختيارات.' },
+          { id: 'c3q2', group: 'Recall vs Recognition', q: 'A student identifies the correct answer in multiple-choice questions (MCQs). This is:', options: ['Recognition', 'Recall', 'Encoding', 'Chunking'], ans: 0, exp: 'الإجابة <span class="kw">Recognition</span> لأن الإجابة موجودة أمامه ويتعرف عليها فقط.' },
+          { id: 'c3q3', group: 'Episodic vs Semantic vs Procedural', q: 'A person remembers how to ride a bicycle years after learning it. This is stored in:', options: ['Episodic memory', 'Semantic memory', 'Procedural memory', 'Sensory memory'], ans: 2, exp: 'الإجابة <span class="kw">Procedural memory</span> للمهارات الحركية. أما <span class="en">Episodic</span> فللأحداث الشخصية، و<span class="en">Semantic</span> للحقائق العامة.' },
+          { id: 'c3q4', group: 'Proactive vs Retroactive', q: 'Old memories interfere with learning new information. This is called:', options: ['Proactive interference', 'Retroactive interference', 'Repression', 'Retrieval failure'], ans: 0, exp: 'الإجابة <span class="kw">Proactive interference</span> (القديم يعطل الجديد: <b>P</b>ast blocks Present).' },
+          { id: 'c3q5', group: 'Proactive vs Retroactive', q: 'New learning interferes with recalling old memories. This is called:', options: ['Proactive interference', 'Retroactive interference', 'Registration failure', 'Repression'], ans: 1, exp: 'الإجابة <span class="kw">Retroactive interference</span> (الجديد يمسح القديم: <b>R</b>ecent blocks Past).' },
+          { id: 'c3q6', group: 'Registration vs Retrieval Failure', q: 'A person forgets an accident due to head trauma, whereas another student cannot recall a boring lecture due to lack of interest. Respectively, these are:', options: ['Retrieval failure; Registration failure', 'Registration failure; Retrieval failure', 'Repression; Decay', 'Proactive; Retroactive'], ans: 1, exp: 'إصابة الرأس = <span class="kw">Registration failure</span> (لم تُسجل أصلاً)، وقلة الاهتمام = <span class="kw">Retrieval failure</span>.' },
+          { id: 'c3q7', group: 'Intelligence Theories', q: 'According to Spearman’s theory, intelligence is best described as:', options: ['Seven primary abilities', 'A single general ability (g-factor)', 'Eight multiple intelligences', 'Analytical, creative, and practical skills'], ans: 1, exp: 'الإجابة <span class="kw">g-factor</span> (سبيرمان). ثيرستون = 7 قدرات، جاردنر = 8 ذكاءات، ستيرنبرج = 3 أنواع.' },
+          { id: 'c3q8', group: 'IQ Calculation & Classification', q: 'A child with a Mental Age (MA) of 10 and Chronological Age (CA) of 8 has an IQ of _____, whereas an IQ of 145 is classified as _____.', options: ['80; Superior', '125; Genius', '125; Average', '100; Genius'], ans: 1, exp: 'الحساب: <span class="en">(10 / 8) × 100 = 125</span>، وأي <span class="en">IQ ≥ 140</span> يُصنّف <span class="kw">Genius</span>.' }
+        ]
+      },
+
+      {
+        id: 'ch4', num: 4, short: 'Ch 4', titleEn: 'Psychology of Learning',
+        summary: `
+          <div class="callout callout-teal" lang="ar">
+            <b>الفرق الذهبي بين النظريات السلوكية:</b>
+            <span class="kw">Pavlov (Classical)</span>: ربط مثير باستجابة <b>بدون تعزيز (WITHOUT Reinforcement)</b> |
+            <span class="kw">Thorndike (Trial &amp; Error)</span> و <span class="kw">Skinner (Operant)</span>: تعلّم <b>بتعزيز (WITH Reinforcement)</b>.
+          </div>
+          <div class="card">
+            <div class="card-title">Classical Conditioning (Pavlov) &amp; Core Phenomena</div>
+            <ul class="bullet-list" lang="ar">
+              <li><span class="en">UCS / UCR</span> (طبيعي: أكل ← لعاب) | <span class="en">CS / CR</span> (مكتسب: جرس أو صوت فرامل ← لعاب أو قلق).</li>
+              <li><span class="kw">Extinction</span>: اختفاء الاستجابة عند تكرار الجرس بدون أكل | <span class="kw">Spontaneous Recovery</span>: عودة الاستجابة الضعيفة فجأة بعد الانطفاء.</li>
+              <li><span class="kw-amber">Generalization</span>: تعميم الخوف على كل ما يشبه المثير | <span class="kw-amber">Discrimination</span>: التمييز بين المثيرين (أرنب مقابل قطة).</li>
+            </ul>
+          </div>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Skinner Operant Conditioning Matrix">
+            <table>
+              <thead><tr><th>Type (Skinner 2×2)</th><th class="col-ar">Mechanism &amp; Outcome</th><th class="col-ar">Exam Example</th></tr></thead>
+              <tbody>
+                <tr><td class="cell-en font-semibold">Positive Reinforcement</td><td class="cell-ar" lang="ar"><b>إضافة</b> شيء محبب ← السلوك <b>يزيد</b></td><td class="cell-ar" lang="ar">بونص، مدح (<span class="en">Praise</span>) للطالب المجتهد.</td></tr>
+                <tr><td class="cell-en font-semibold">Negative Reinforcement</td><td class="cell-ar" lang="ar"><b>إزالة</b> شيء مزعج ← السلوك <b>يزيد</b></td><td class="cell-ar" lang="ar">إلغاء شغل البيت أو تجنب الحجز (<span class="en">Avoid detention</span>)؛ أو ربط حزام الأمان لإيقاف صوت الزمارة.</td></tr>
+                <tr><td class="cell-en font-semibold">Positive Punishment</td><td class="cell-ar" lang="ar"><b>إضافة</b> شيء مزعج ← السلوك <b>يقل</b></td><td class="cell-ar" lang="ar">التوبيخ (<span class="en">Yelling</span>)، <span class="en">Time-out</span>، أو مخالفة مرورية.</td></tr>
+                <tr><td class="cell-en font-semibold">Negative Punishment</td><td class="cell-ar" lang="ar"><b>سحب</b> شيء محبب ← السلوك <b>يقل</b></td><td class="cell-ar" lang="ar">الحرمان من التليفزيون (<span class="en">Loses TV privileges</span>).</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Reinforcement Schedules and Clinical Applications">
+            <table>
+              <thead><tr><th class="col-ar">Reinforcement Schedules</th><th>Clinical Match</th></tr></thead>
+              <tbody>
+                <tr><td class="cell-ar" lang="ar"><span class="en font-semibold">Continuous</span>: مكافأة على كل مرة صح (أسرع في البداية).</td><td class="cell-en-wrap"><span class="font-semibold">Aversion therapy</span> → Addiction &amp; Paraphilia</td></tr>
+                <tr><td class="cell-ar" lang="ar"><span class="en font-semibold">Fixed Ratio</span>: بعد عدد ثابت (كل 5 مرات).</td><td class="cell-en-wrap"><span class="font-semibold">Systematic desensitization</span> → Phobias</td></tr>
+                <tr><td class="cell-ar" lang="ar"><span class="en font-semibold">Variable Ratio</span>: عدد عشوائي (<span class="en">Slot machines</span> — أبطأ انطفاء).</td><td class="cell-en-wrap"><span class="font-semibold">Shaping &amp; chaining</span> → Mental retardation</td></tr>
+                <tr><td class="cell-ar" lang="ar"><span class="en font-semibold">Fixed Interval</span>: وقت ثابت (<span class="en">Salary every 2 weeks</span>).</td><td class="cell-en-wrap"><span class="font-semibold">Positive reconditioning</span> → Nocturnal enuresis</td></tr>
+                <tr><td class="cell-ar" lang="ar"><b>أنواع أخرى:</b> <span class="en">Observational</span> (تقليد)، <span class="en">Enculturation</span> (ثقافة)، <span class="en">Rote</span> (حفظ صم).</td><td class="cell-en-wrap"><span class="font-semibold">Experimental deconditioning</span> → Tics</td></tr>
+              </tbody>
+            </table>
+          </div>
+        `,
+        questions: [
+          { id: 'c4q1', group: 'Classical Conditioning', q: 'After a scary car accident, Ahmed feels anxious every time he hears the sound of screeching tires. The sound of the tires is now a:', options: ['Unconditioned Stimulus', 'Conditioned Stimulus', 'Unconditioned Response', 'Conditioned Response'], ans: 1, exp: 'الإجابة <span class="kw">Conditioned Stimulus (CS)</span> لأنه كان مثيراً محايداً واكتسب قدرته على إثارة القلق بالارتباط مع الحادثة.' },
+          { id: 'c4q2', group: 'Generalization vs Discrimination', q: 'A child fears all furry animals after being scared by a cat, whereas another child learns to distinguish between a rabbit and a cat. Respectively, these are:', options: ['Discrimination; Generalization', 'Generalization; Discrimination', 'Extinction; Spontaneous recovery', 'Classical; Operant'], ans: 1, exp: 'تعميم الخوف على كل الحيوانات ذات الفرو = <span class="kw">Generalization</span>، والتمييز بينهما = <span class="kw">Discrimination</span>.' },
+          { id: 'c4q3', group: 'Positive vs Negative Reinforcement', q: 'In operant conditioning, removing an unpleasant chore to increase the likelihood of a child completing homework is:', options: ['Positive Reinforcement', 'Negative Reinforcement', 'Positive Punishment', 'Negative Punishment'], ans: 1, exp: 'الإجابة <span class="kw">Negative Reinforcement</span> لأننا <b>أزلنا</b> شيئاً مزعجاً (<span class="en">Removing chore</span>) فـ <b>زاد</b> السلوك المرغوب.' },
+          { id: 'c4q4', group: 'Positive vs Negative Punishment', q: 'A child loses TV privileges because they misbehaved, aiming to decrease the misbehavior. This is:', options: ['Positive Reinforcement', 'Negative Reinforcement', 'Positive Punishment', 'Negative Punishment'], ans: 3, exp: 'الإجابة <span class="kw">Negative Punishment</span> لأننا <b>سحبنا</b> شيئاً محبباً لتقليل السلوك. أما التوبيخ أو <span class="en">Time-out</span> فهو <span class="en">Positive Punishment</span>.' },
+          { id: 'c4q5', group: 'Reinforcement Schedules', q: 'A pigeon receives food every 5th peck, whereas slot machines pay off after an unpredictable number of plays. Respectively, these schedules are:', options: ['Fixed Ratio; Variable Ratio', 'Variable Ratio; Fixed Interval', 'Fixed Interval; Continuous', 'Continuous; Fixed Ratio'], ans: 0, exp: 'كل 5 مرات (عدد ثابت) = <span class="kw">Fixed Ratio</span>، وماكينات القمار (عدد عشوائي) = <span class="kw">Variable Ratio</span>.' },
+          { id: 'c4q6', group: 'Fixed Interval', q: 'Mona gets paid her salary every two weeks regardless of the number of tasks. Which schedule is this?', options: ['Fixed Ratio', 'Variable Ratio', 'Fixed Interval', 'Variable Interval'], ans: 2, exp: 'الإجابة <span class="kw">Fixed Interval</span> لأن التعزيز مرتبط بـ <b>فترة زمنية ثابتة</b> (<span class="en">Every two weeks</span>).' },
+          { id: 'c4q7', group: 'Thorndike vs Skinner', q: 'Thorndike’s cat escapes a puzzle box through random attempts, while Skinner’s rat presses a lever for food. Respectively, these illustrate:', options: ['Classical; Operant', 'Trial and error; Operant conditioning', 'Observational; Cognitive', 'Enculturation; Rote learning'], ans: 1, exp: 'قطة ثورندايك = <span class="kw">Trial and error</span>، وفأر سكينر = <span class="kw">Operant conditioning</span>.' },
+          { id: 'c4q8', group: 'Other Learning Types', q: 'A child learns cultural values from parents and peers, while a student memorizes a poem word-for-word without understanding. Respectively, these are:', options: ['Enculturation; Rote learning', 'Observational; Episodic learning', 'Rote learning; Enculturation', 'Multimedia; Imprinting'], ans: 0, exp: 'اكتساب قيم الثقافة = <span class="kw">Enculturation</span>، والحفظ الصم بدون فهم = <span class="kw">Rote learning</span>.' }
+        ]
+      },
+
+      {
+        id: 'ch5', num: 5, short: 'Ch 5', titleEn: 'Emotions',
+        summary: `
+          <div class="card">
+            <div class="card-title">Components &amp; Neurobiology of Emotion</div>
+            <ul class="bullet-list" lang="ar">
+              <li><b>3 مكونات:</b> <span class="kw">Subjective</span> (شعور داخلي) | <span class="kw">Physiological</span> (ضربات قلب، عرق إيدين، شد عضلات) | <span class="kw">Behavioral</span> (ابتسامة، تعبيرات وجه).</li>
+              <li><b>البيولوجيا:</b> <span class="en">Limbic system</span>، الـ <span class="kw">HPA axis</span> (ينظم استجابة التوتر والانفعال عبر <span class="en">Hypothalamus</span> وإفراز <span class="en">Cortisol</span> من <span class="en">Adrenal cortex</span>)، والجهاز <span class="en">Sympathetic</span> (استثارة) مقابل <span class="en">Parasympathetic</span> (تهدئة).</li>
+              <li><b>ملاحظة امتحانية:</b> زيادة نشاط النصف الأيمن أو انخفاض نشاط الفص الجبهي الأيسر يرتبط بالاكتئاب (<span class="en">Depression</span>).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">Theories of Emotion</div>
+            <ul class="bullet-list" lang="ar">
+              <li><span class="kw">James-Lange</span>: الاستثارة الجسدية <b>أولاً</b> (قلبي يدق) ← ثم أدرك أنني خائف.</li>
+              <li><span class="kw">Cannon-Bard</span>: الشعور بالانفعال والاستثارة الجسدية يحدثان <b>معاً في نفس الوقت (<span class="en">Simultaneously</span>)</b> (ووالتر كانون صاحب مصطلح <span class="en">Fight or Flight</span>).</li>
+              <li><span class="kw">Schachter-Singer</span>: استثارة جسدية + تسمية معرفية (<span class="en">Arousal + Cognitive label</span>).</li>
+              <li><span class="kw">Plutchik’s Wheel</span>: 8 مشاعر أساسية (تطورت لـ <span class="en">Maintain equilibrium</span>) + تركيبات (<span class="en">Joy+Trust=Love</span>، <span class="en">Surprise+Fear=Awe</span>، <span class="en">Sadness+Disgust=Remorse</span>).</li>
+              <li><span class="kw">Klaus Scherer (CPM)</span>: نموذج المكونات العملية (5 أنظمة فرعية: تقييم، استثارة، دافعية، تعبير وجهي، شعور).</li>
+              <li><span class="kw-amber">Freud</span>: المشاعر والذكريات المكبوتة تتحول إلى أعراض جسدية (<span class="en">Psychosomatic symptoms</span>).</li>
+            </ul>
+          </div>
+        `,
+        questions: [
+          { id: 'c5q1', group: 'Physiological vs Behavioral', q: 'During an exam, Karim experiences rapid heart rate and sweaty palms, while Mona smiles when she sees her friend. Respectively, these are:', options: ['Behavioral; Physiological', 'Physiological; Behavioral', 'Subjective; Cognitive', 'Cognitive; Subjective'], ans: 1, exp: 'ضربات القلب والعرق = <span class="kw">Physiological response</span>، والابتسامة = <span class="kw">Behavioral response</span>.' },
+          { id: 'c5q2', group: 'James-Lange vs Cannon-Bard', q: 'Ali notices his heart pounding and consequently interprets this physical arousal as fear. Which theory explains this?', options: ['Cannon-Bard', 'James-Lange', 'Freud’s theory', 'Scherer’s CPM'], ans: 1, exp: 'الإجابة <span class="kw">James-Lange</span> لأن الاستثارة الجسدية حدثت <b>أولاً</b> ثم فُسّرت كخوف.' },
+          { id: 'c5q3', group: 'James-Lange vs Cannon-Bard', q: 'According to the Cannon-Bard theory of emotion:', options: ['Physiological arousal precedes emotion', 'Emotional experience and physiological arousal occur simultaneously', 'Emotions are learned through conditioning', 'Repressed memories cause hysteria'], ans: 1, exp: 'الإجابة <span class="kw">Occur simultaneously</span> (معاً في نفس الوقت).' },
+          { id: 'c5q4', group: 'HPA Axis', q: 'The hypothalamic-pituitary-adrenal (HPA) axis is most directly involved in regulating:', options: ['Language production', 'Memory consolidation', 'Stress response and emotions', 'Perceptual organization'], ans: 2, exp: 'الإجابة <span class="kw">Stress response and emotions</span> عبر إفراز الكورتيزول من قشرة الغدة الكظرية (<span class="en">Adrenal cortex</span>).' },
+          { id: 'c5q5', group: 'Plutchik & Scherer', q: 'A person evaluates an event, experiences arousal, and expresses emotion through facial gestures. Which model is this?', options: ['Scherer’s Component Process Model (CPM)', 'James-Lange', 'Cannon-Bard', 'Freud’s theory'], ans: 0, exp: 'الإجابة <span class="kw">Scherer’s CPM</span> لأنه يجمع التقييم المعرفي والاستثارة والتعبير الوجهي في 5 أنظمة فرعية.' },
+          { id: 'c5q6', group: 'Freud Psychosomatic', q: 'Hany represses traumatic memories, leading to unexplained physical symptoms. Which theory explains this?', options: ['Cannon-Bard theory', 'Freud’s psychoanalytic theory', 'Plutchik’s wheel', 'James-Lange theory'], ans: 1, exp: 'الإجابة <span class="kw">Freud’s psychoanalytic theory</span> لأن الكبت يولّد أعراضاً نفسجسدية (<span class="en">Psychosomatic symptoms</span>).' }
+        ]
+      },
+
+      {
+        id: 'ch6', num: 6, short: 'Ch 6', titleEn: 'Attention & Perception',
+        summary: `
+          <div class="card">
+            <div class="card-title">Attention &amp; Gestalt Principles</div>
+            <ul class="bullet-list" lang="ar">
+              <li><b>أنواع الانتباه:</b> <span class="kw">Involuntary</span> (لا إرادي، مثل صوت طلقة نار <span class="en">Gunshot</span>) | <span class="kw">Voluntary</span> (إرادي بمجهود، كالمحاضرة) | <span class="kw">Spontaneous</span> (تلقائي بلا مجهود، كفيلم أكشن) | <span class="kw">Habitual</span> (تعود، كفحص طبيب الأعصاب).</li>
+              <li><b>عوامل وتشريح الانتباه:</b> <span class="en">Contrast</span> و <span class="en">Changeability</span> | <span class="en">Adaptation</span> (التكيف مع رائحة مستمرة والتوقف عن ملاحظتها) | <span class="kw">RAS (Reticular formation)</span> للفلترة واليقظة، و <span class="kw">Thalamus</span> لنقل الإشارات الحسية (<span class="en">Relaying</span>).</li>
+              <li><b>الفرق بين الإحساس والإدراك:</b> <span class="en">Sensation</span> (استقبال سلبي <span class="en">Passive</span> عبر الحواس) مقابل <span class="en">Perception</span> (تفسير نشط <span class="en">Active</span> لإعطاء معنى).</li>
+              <li><b>قوانين Gestalt ("الكل أكبر من مجموع أجزائه"):</b> <span class="en">Proximity</span> (القرب)، <span class="en">Similarity</span> (التشابه)، <span class="en">Continuity</span> (الاستمرارية)، <span class="en">Closure</span> (إغلاق الفراغات). و<span class="en">Perceptual Constancy</span> (ثبات إدراك الحجم والشكل).</li>
+            </ul>
+          </div>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Perceptual Disorders">
+            <table>
+              <thead><tr><th>Perceptual Disorder</th><th class="col-ar">Definition &amp; Exam Example</th></tr></thead>
+              <tbody>
+                <tr><td class="cell-en font-semibold">Illusion</td><td class="cell-ar" lang="ar">تفسير خاطئ لمثير <b>حقيقي موجود</b> (رؤية حبل كثعبان في الظلام).</td></tr>
+                <tr><td class="cell-en font-semibold">Hallucination</td><td class="cell-ar" lang="ar">إدراك <b>بدون مثير خارجي أصلاً</b> (سماع أصوات في غرفة فارغة).</td></tr>
+                <tr><td class="cell-en font-semibold">Prosopagnosia / Visual Agnosia</td><td class="cell-ar" lang="ar">عدم تمييز الوجوه (<span class="en">Faces</span>) / عدم تمييز الصور رغم سلامة الإبصار.</td></tr>
+                <tr><td class="cell-en font-semibold">Micropsia vs Macropsia</td><td class="cell-ar" lang="ar">رؤية الأشياء <b>أصغر</b> (<span class="en">Micro</span>) أو <b>أكبر</b> (<span class="en">Macro</span>) من حجمها الحقيقي.</td></tr>
+                <tr><td class="cell-en font-semibold">Precognition</td><td class="cell-ar" lang="ar">ادعاء التنبؤ بالمستقبل بدون دليل (<span class="en">Extrasensory perception</span>).</td></tr>
+              </tbody>
+            </table>
+          </div>
+        `,
+        questions: [
+          { id: 'c6q1', group: 'Involuntary vs Spontaneous Attention', q: 'Sara suddenly turns her head when she hears a gunshot, whereas Ali enjoys watching an action movie without effort. Respectively, these are:', options: ['Voluntary; Habitual', 'Involuntary; Spontaneous', 'Spontaneous; Involuntary', 'Habitual; Voluntary'], ans: 1, exp: 'صوت طلقة النار = <span class="kw">Involuntary attention</span>، ومشاهدة فيلم ممتع بلا مجهود = <span class="kw">Spontaneous attention</span>.' },
+          { id: 'c6q2', group: 'Sensation vs Perception', q: 'Receiving raw stimuli by sensory organs is passive and universal, whereas interpreting stimuli into meaning is active and variable. Respectively, these are:', options: ['Perception; Sensation', 'Sensation; Perception', 'Attention; Adaptation', 'Illusion; Hallucination'], ans: 1, exp: 'الاستقبال السلبي = <span class="kw">Sensation</span>، والتفسير النشط = <span class="kw">Perception</span>.' },
+          { id: 'c6q3', group: 'Adaptation', q: 'Hany adapts to a continuous bad smell in a room and stops noticing it. This describes:', options: ['Attention shift', 'Adaptability / Sensory adaptation', 'Attention span', 'Closure'], ans: 1, exp: 'الإجابة <span class="kw">Adaptability</span> (التكيف الحسي مع المثير المستمر).' },
+          { id: 'c6q4', group: 'Gestalt Principles', q: 'Grouping objects that share the same color or shape together illustrates the Gestalt principle of:', options: ['Proximity', 'Similarity', 'Closure', 'Continuity'], ans: 1, exp: 'الإجابة <span class="kw">Similarity</span> (التشابه). أما تكميل دائرة ناقصة فهو <span class="en">Closure</span>.' },
+          { id: 'c6q5', group: 'Perceptual Constancy', q: 'Recognizing a door as rectangular even when it is partially open and casts a trapezoidal image on the retina illustrates:', options: ['Perceptual constancy', 'Visual agnosia', 'Macropsia', 'Illusion'], ans: 0, exp: 'الإجابة <span class="kw">Perceptual constancy</span> (ثبات الإدراك رغم تغير زاوية الرؤية).' },
+          { id: 'c6q6', group: 'Illusion vs Hallucination', q: 'A person perceives a rope as a snake in dim light, whereas a patient hears voices when no one is speaking. Respectively, these are:', options: ['Hallucination; Illusion', 'Illusion; Hallucination', 'Agnosia; Micropsia', 'Precognition; Telepathy'], ans: 1, exp: 'الحبل كثعبان (مثير موجود) = <span class="kw">Illusion</span>، وسماع أصوات بلا مثير = <span class="kw">Hallucination</span>.' },
+          { id: 'c6q7', group: 'Prosopagnosia vs Micropsia', q: 'A patient cannot recognize familiar faces despite intact vision, while another sees objects as smaller than they really are. Respectively, these are:', options: ['Prosopagnosia; Micropsia', 'Visual agnosia; Macropsia', 'Alexia; Micropsia', 'Prosopagnosia; Macropsia'], ans: 0, exp: 'عدم تمييز الوجوه = <span class="kw">Prosopagnosia</span>، ورؤية الأشياء أصغر = <span class="kw">Micropsia</span>.' }
+        ]
+      },
+
+      {
+        id: 'ch7', num: 7, short: 'Ch 7', titleEn: 'Psychology & Medicine',
+        summary: `
+          <div class="card">
+            <div class="card-title">Biopsychosocial Model &amp; Medical Psychology</div>
+            <ul class="bullet-list" lang="ar">
+              <li><span class="kw">WHO Health Definition</span>: الصحة هي حالة اكتمال السلامة البدنية والعقلية والاجتماعية وليست مجرد غياب المرض.</li>
+              <li><span class="kw">Biopsychosocial Model</span>: يرى المرض والصحة كنتيجة لتفاعل العوامل البيولوجية (جينات/مناعة) والنفسية (توتر/تكيف) والاجتماعية (دعم الأسرة/ثقافة) — <b>نعالج الشخص ككل لا المرض فقط</b>.</li>
+              <li><span class="kw">Doctor-Patient Relationship</span>: التواصل الجيد والتعاطف يرفعان التزام المريض بالعلاج (<span class="en">Compliance / Adherence</span>).</li>
+              <li><span class="kw">Psychosomatic Medicine</span>: كيف يؤدي التوتر النفسي المزمن إلى إضعاف المناعة (<span class="en">Stress &amp; Immunity</span>) وظهور أعراض جسدية كآلام الصدر والقولون رغم سلامة التحاليل.</li>
+              <li><span class="kw">Illness Behavior</span>: كيف يدرك المريض أعراضه (<span class="en">Symptom perception</span>) ويقرر طلب المساعدة الطبية (<span class="en">Symptom action</span>).</li>
+            </ul>
+          </div>
+        `,
+        questions: [
+          { id: 'c7q1', group: 'Biopsychosocial Model', q: 'A patient complains of chest tightness and fatigue, but all medical tests are normal. Which model best explains his condition by integrating biology, stress, and social support?', options: ['Biomedical model', 'Biopsychosocial model', 'Behavioral model', 'Trait model'], ans: 1, exp: 'الإجابة <span class="kw">Biopsychosocial model</span> لأنه يفسر الحالة بتفاعل العوامل العضوية والنفسية والاجتماعية معاً.' },
+          { id: 'c7q2', group: 'Clinical vs Counseling in Medicine', q: 'In a hospital setting, which specialist is primarily trained to diagnose and treat severe mental disorders and addiction?', options: ['Clinical psychologist', 'Counseling psychologist', 'Industrial psychologist', 'Engineering psychologist'], ans: 0, exp: 'الإجابة <span class="kw">Clinical psychologist</span> المختص بتشخيص وعلاج الاضطرابات النفسية في المستشفيات والعيادات.' },
+          { id: 'c7q3', group: 'Psychosomatic Symptoms', q: 'Physical symptoms such as tension headaches or GI distress that are triggered or worsened by chronic psychological stress are termed:', options: ['Psychosomatic symptoms', 'Hallucinations', 'Procedural memories', 'Cognitive dissonance'], ans: 0, exp: 'الإجابة <span class="kw">Psychosomatic symptoms</span> (أعراض نفسجسدية).' },
+          { id: 'c7q4', group: 'Patient Adherence', q: 'The extent to which a patient follows prescribed medication schedules and lifestyle advice is known as:', options: ['Illness perception', 'Compliance / Adherence', 'Somatization', 'Adaptation'], ans: 1, exp: 'الإجابة <span class="kw">Compliance / Adherence</span> وتتأثر بشكل مباشر بجودة العلاقة بين الطبيب والمريض.' },
+          { id: 'c7q5', group: 'Stress & Immunity', q: 'Chronic unresolved stress primarily affects physical health by:', options: ['Enhancing immune defense permanently', 'Suppressing immune function via prolonged cortisol release', 'Eliminating sympathetic activity', 'Preventing symptom perception'], ans: 1, exp: 'التوتر المزمن يرفع الكورتيزول لفترات طويلة مما يثبّط المناعة (<span class="en">Suppressing immune function</span>).' }
+        ]
+      },
+
+      {
+        id: 'ch8', num: 8, short: 'Ch 8', titleEn: 'Personality',
+        summary: `
+          <div class="card">
+            <div class="card-title">Trait, Biological &amp; Psychoanalytic Approaches</div>
+            <ul class="bullet-list" lang="ar">
+              <li><b>العوامل المؤثرة:</b> <span class="en">Biological, Geographical, Pre-natal, Social</span>.</li>
+              <li><b>البنية الجسدية والسمات:</b> <span class="kw">Kretschmer &amp; Sheldon</span> (ربط شكل الجسم بالشخصية) | <span class="kw">Carl Jung</span> (<span class="en">Introvert / Extravert</span>) | <span class="kw">Eysenck</span> (3 أبعاد: <span class="en">Extraversion, Neuroticism, Psychoticism</span>) | <span class="kw">Cloninger</span> (<span class="en">Temperament</span> جيني لا واعي مقابل <span class="en">Character</span> مكتسب واعي).</li>
+              <li><b>مدرسة فرويد (Psychoanalytic):</b>
+                <br/><span class="kw-amber">Id</span>: مبدأ اللذة الفورية (طفل يشد لعبة فوراً) |
+                <span class="kw">Ego</span>: مبدأ الواقع والتوازن (يوازن بين الرغبة والدايت فيأكل قطعة صغيرة) |
+                <span class="kw">Superego</span>: الضمير والقيم الأخلاقية.
+              </li>
+              <li><b>المراحل النفس-جنسية:</b> <span class="en">Oral → Anal → Phallic (3–6y: Castration complex) → Latency / Socialization (6–12y) → Genital / Adolescence (12–18y)</span>.</li>
+              <li><b>التقييم والاتجاه السلوكي:</b> <span class="en">Objective inventories</span> (<span class="en">EPQ, MMPI</span>) مقابل <span class="kw-amber">Projective tests</span> (صور غامضة مثل <span class="en">Rorschach &amp; TAT</span>). و<span class="en">Social Learning</span>: التعلم بالملاحظة وتقليد الآخرين.</li>
+            </ul>
+          </div>
+        `,
+        questions: [
+          { id: 'c8q1', group: 'Id vs Ego vs Superego', q: 'A toddler immediately grabs a toy from another child without waiting or considering rules. Which part of Freud’s personality structure is driving this?', options: ['Id', 'Ego', 'Superego', 'Character'], ans: 0, exp: 'الإجابة <span class="kw">Id</span> لأنه يعمل بمبدأ اللذة الفورية (<span class="en">Pleasure principle</span>).' },
+          { id: 'c8q2', group: 'Id vs Ego vs Superego', q: 'Tom wants to eat a whole cake but knows he should stick to his diet. He weighs the pros and cons and decides to have a small piece instead. Which component is at work?', options: ['Id', 'Ego', 'Superego', 'Temperament'], ans: 1, exp: 'الإجابة <span class="kw">Ego</span> لأنه يعمل بمبدأ الواقع والموازنة (<span class="en">Reality principle &amp; compromising</span>).' },
+          { id: 'c8q3', group: 'Trait & Body Image Theorists', q: 'Which pair of theorists linked body build/image to personality, whereas Eysenck proposed Extraversion, Neuroticism, and Psychoticism?', options: ['Kretschmer & Sheldon', 'Freud & Jung', 'Skinner & Pavlov', 'Maslow & Rogers'], ans: 0, exp: 'الإجابة <span class="kw">Kretschmer &amp; Sheldon</span> ربطا البنية الجسدية بالشخصية، أما <span class="en">Eysenck</span> فوضع نموذج الأبعاد الثلاثة.' },
+          { id: 'c8q4', group: 'Psychosexual Stages', q: 'In Freud’s psychosexual development, the Phallic stage (ages 3–6) is specifically associated with:', options: ['Oral fixation', 'Castration complex', 'Latency socialization', 'Obsessive cleanliness'], ans: 1, exp: 'الإجابة <span class="kw">Castration complex</span> في المرحلة القضيبية (<span class="en">Phallic stage 3–6y</span>).' },
+          { id: 'c8q5', group: 'Personality Assessment', q: 'During an evaluation, a patient is shown ambiguous inkblot images and asked to describe what they see. This is an example of a:', options: ['Personality inventory', 'Rating scale', 'Projective test', 'Behavioral observation'], ans: 2, exp: 'الإجابة <span class="kw">Projective test</span> (مثل اختبار رورشاخ <span class="en">Rorschach</span>) لأن المثيرات غامضة (<span class="en">Ambiguous images</span>).' },
+          { id: 'c8q6', group: 'Social Learning Approach', q: 'A child observes their older sibling being rewarded for cleaning their room and then decides to clean their own room. This best illustrates the:', options: ['Psychoanalytic approach', 'Humanistic approach', 'Social Learning (Behavioral) approach', 'Biological approach'], ans: 2, exp: 'الإجابة <span class="kw">Social Learning (Behavioral) approach</span> لأن الطفل تعلّم بالملاحظة والتقليد.' }
+        ]
+      },
+
+      {
+        id: 'ch9', num: 9, short: 'Ch 9', titleEn: 'Motivation & Defenses',
+        summary: `
+          <div class="card">
+            <div class="card-title">Motivation &amp; Maslow’s Hierarchy</div>
+            <ul class="bullet-list" lang="ar">
+              <li><b>النظريات:</b> <span class="en">Instinct</span> (غريزة)، <span class="en">Incentive</span> (مكافأة خارجية)، <span class="en">Drive</span> (تقليل توتر داخلي كالعطش)، <span class="en">Arousal</span>، و<span class="kw">Maslow</span>: <span class="en">Physiological → Safety → Love/Belonging → Esteem → Self-Actualization</span>.</li>
+            </ul>
+          </div>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Defense Mechanisms Classification">
+            <table>
+              <thead><tr><th>Category</th><th class="col-ar">Defense Mechanisms &amp; Keywords</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td class="cell-en font-semibold">Narcissistic</td>
+                  <td class="cell-ar" lang="ar"><span class="kw-amber">Projection</span> (إسقاط للخارج/بارانويا) • <span class="kw-amber">Denial</span> (إنكار الواقع/الموت/الإدمان) • <span class="kw-amber">Splitting</span> (أبيض أو أسود تماماً — <span class="en">Borderline</span>).</td>
+                </tr>
+                <tr>
+                  <td class="cell-en font-semibold">Immature</td>
+                  <td class="cell-ar" lang="ar"><span class="en font-semibold">Blocking</span> (توقف مؤقت للتفكير) • <span class="en font-semibold">Regression</span> (ارتداد لمرحلة طفولية/تبول) • <span class="en font-semibold">Somatization</span> (أعراض جسدية) • <span class="en font-semibold">Introjection</span> (من الخارج للداخل) • <span class="kw-amber">Displacement</span> (تفريغ الغضب في كبش فداء أضعف) • <span class="kw-amber">Repression</span> (نسيان لا واعي) • <span class="en font-semibold">Isolation of affect</span> (حقائق بلا مشاعر) • <span class="en font-semibold">Intellectualization</span> (تحليل أكاديمي لتجنب المشاعر).</td>
+                </tr>
+                <tr>
+                  <td class="cell-en font-semibold">Anxiety / Neurotic</td>
+                  <td class="cell-ar" lang="ar"><span class="en font-semibold">Acting out</span> (سلوك متهور كالشجار) • <span class="kw-amber">Rationalization</span> (أعذار منطقية) • <span class="kw-amber">Reaction formation</span> (تصرف عكس الشعور تماماً) • <span class="en font-semibold">Undoing</span> (إلغاء رمزي — <span class="en">OCD</span>) • <span class="en font-semibold">Passive aggression</span> (عدوان غير مباشر/مماطلة).</td>
+                </tr>
+                <tr>
+                  <td class="cell-en font-semibold">Mature</td>
+                  <td class="cell-ar" lang="ar"><span class="kw">Sublimation</span> (توجيه الطاقة للفن/الرياضة) • <span class="kw">Humor</span> (فكاهة) • <span class="kw">Altruism</span> (إيثار) • <span class="kw">Suppression</span> (تأجيل <b>واعي</b> للمشكلة).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `,
+        questions: [
+          { id: 'c9q1', group: 'Projection vs Displacement', q: 'A man who feels angry at his boss comes home and yells at his children instead. Which defense mechanism is this?', options: ['Projection', 'Displacement', 'Splitting', 'Reaction formation'], ans: 1, exp: 'الإجابة <span class="kw">Displacement</span> (توجيه نفس الغضب لهدف أضعف/كبش فداء). أما <span class="en">Projection</span> فإسقاط مشاعرك على غيرك.' },
+          { id: 'c9q2', group: 'Denial vs Repression vs Suppression', q: 'Consciously deciding to put aside an upsetting problem so you can focus on an exam and deal with it later is:', options: ['Repression', 'Denial', 'Suppression', 'Blocking'], ans: 2, exp: 'الإجابة <span class="kw">Suppression</span> لأنها حيلة ناضجة و<b>واعية (Conscious)</b>، عكس <span class="en">Repression</span> اللاواعية.' },
+          { id: 'c9q3', group: 'Rationalization vs Intellectualization', q: 'After a breakup, Mark avoids his painful feelings by excessively analyzing the statistical rates of relationship failure in a detached academic way. This is:', options: ['Rationalization', 'Intellectualization', 'Displacement', 'Acting out'], ans: 1, exp: 'الإجابة <span class="kw">Intellectualization</span> (تحليل أكاديمي بارد لتجنب المشاعر). أما <span class="en">Rationalization</span> فاختراع أعذار منطقية للفشل.' },
+          { id: 'c9q4', group: 'Reaction Formation vs Undoing', q: 'After feeling jealous of a colleague’s promotion, Anna goes out of her way to be overly friendly and supportive. This is:', options: ['Undoing', 'Reaction formation', 'Passive aggression', 'Introjection'], ans: 1, exp: 'الإجابة <span class="kw">Reaction formation</span> (التصرف عكس الشعور الحقيقي). أما <span class="en">Undoing</span> فإلغاء رمزي للفعل (مرتبط بـ <span class="en">OCD</span>).' },
+          { id: 'c9q5', group: 'Regression vs Somatization', q: 'After being criticized at work, an adult throws a childish tantrum and refuses to speak to anyone. Which immature defense mechanism is this?', options: ['Regression', 'Somatization', 'Projection', 'Splitting'], ans: 0, exp: 'الإجابة <span class="kw">Regression</span> (الارتداد لسلوك مرحلة عمرية أصغر). أما <span class="en">Somatization</span> فتحويل الصراع لأعراض جسدية.' },
+          { id: 'c9q6', group: 'Splitting', q: 'A patient with borderline personality views staff members as either “all good” or “all evil” with no middle ground. This narcissistic defense is:', options: ['Denial', 'Splitting', 'Projection', 'Displacement'], ans: 1, exp: 'الإجابة <span class="kw">Splitting</span> (الانشطار: أبيض أو أسود تماماً، ومميز لـ <span class="en">Borderline</span>).' },
+          { id: 'c9q7', group: 'Passive Aggression', q: 'After a disagreement, Jenna agrees to help her friend but intentionally delays the task and shows a negative attitude. This is:', options: ['Acting out', 'Passive aggression', 'Rationalization', 'Sublimation'], ans: 1, exp: 'الإجابة <span class="kw">Passive aggression</span> (عدوان غير مباشر ومماطلة).' }
+        ]
+      },
+
+      {
+        id: 'ch10', num: 10, short: 'Ch 10', titleEn: 'Social Psychology',
+        summary: `
+          <div class="card">
+            <div class="card-title">Self-Concept, Persuasion &amp; Group Influence</div>
+            <ul class="bullet-list" lang="ar">
+              <li><b>التفاعلات الاجتماعية:</b> <span class="en">1-on-1 (Relating)</span> • <span class="en">Many-on-1 (Social Influence)</span> • <span class="en">1-on-Many (Leadership)</span> • <span class="en">Many-on-Many (Crowd)</span>.</li>
+              <li><b>مفهوم الذات:</b> <span class="kw">Self-image</span> (وصفي: كيف أصف نفسي) مقابل <span class="kw">Self-esteem</span> (تقييمي: مدى تقديري لنفسي) و<span class="en">Ideal self</span>.</li>
+              <li><b>أساليب الإقناع (Multiple Requests):</b>
+                <br/><span class="kw">Foot-in-the-door</span> (طلب صغير أولاً ثم كبير) •
+                <span class="kw-amber">Door-in-the-face</span> (طلب كبير يُرفض ثم طلب صغير يُقبل) •
+                <span class="kw">Low-ball</span> (عرض مغرٍ ثم تغيير الشروط بعد الموافقة).
+              </li>
+              <li><b>الجماعة والمارة (Bystander Effect):</b> <span class="kw-amber">Diffusion of Responsibility</span> ("أكيد غيري هيساعد") مقابل <span class="kw-amber">Pluralistic Ignorance</span> (الكل هادئ فأظن أنه لا يوجد خطر). <span class="en">Group Polarization</span>: تطرف آراء الجماعة بعد النقاش.</li>
+              <li><b>الانحيازات:</b> <span class="en">Self-serving bias</span> (النجاح لي والفشل للظروف) • <span class="en">Just world hypothesis</span> (لوم الضحية) • <span class="en">Fundamental attribution error</span> (لوم شخصية الآخر وعذر نفسي بالموقف) • <span class="en">Illusion of in-group homogeneity</span> (كلنا متشابهون وجماعتنا الأفضل).</li>
+            </ul>
+          </div>
+          <div class="callout callout-teal" lang="ar">
+            <b>مصادر القوة الاجتماعية الستة (6 Sources of Social Power):</b>
+            <span class="en">Reward</span> (مكافأة) • <span class="en">Coercive</span> (عقاب) • <span class="en">Legitimate</span> (منصب رسمي) • <span class="en">Referent</span> (إعجاب/قدوة) • <span class="en">Expert</span> (خبرة ومعرفة) • <span class="en">Information</span> (امتلاك معلومة).
+          </div>
+        `,
+        questions: [
+          { id: 'c10q1', group: 'Bystander Effect: Diffusion vs Pluralistic', q: 'A person collapses in a crowded cafeteria, and no one steps forward because each bystander assumes someone else will help. This is:', options: ['Pluralistic ignorance', 'Diffusion of responsibility', 'Social loafing', 'Conformity'], ans: 1, exp: 'الإجابة <span class="kw">Diffusion of responsibility</span> (تشتت المسؤولية: كل شخص يعتمد على غيره).' },
+          { id: 'c10q2', group: 'Bystander Effect: Diffusion vs Pluralistic', q: 'Smoke enters a subway car, but because everyone else stays calm and ignores it, passengers assume it is not an emergency. This is:', options: ['Diffusion of responsibility', 'Pluralistic ignorance', 'Groupthink', 'Risky shift'], ans: 1, exp: 'الإجابة <span class="kw">Pluralistic ignorance</span> (الجهل التعددي: هدوء الآخرين يوهمك بعدم وجود خطر).' },
+          { id: 'c10q3', group: 'Cognitive Biases', q: 'Lisa believes people always get what they deserve, so when someone loses their job she assumes they must have done something wrong. This is:', options: ['Self-serving bias', 'Just world hypothesis', 'Fundamental attribution error', 'Social loafing'], ans: 1, exp: 'الإجابة <span class="kw">Just world hypothesis</span> (لوم الضحية: <span class="en">Blaming the victim</span>).' },
+          { id: 'c10q4', group: 'In-group Bias', q: 'A group of fans believes all members of their favorite team are hardworking while viewing rival fans as lazy. This reflects:', options: ['Illusion of in-group homogeneity / bias', 'Risky shift', 'Normative influence', 'Role conflict'], ans: 0, exp: 'الإجابة <span class="kw">Illusion of in-group homogeneity / bias</span> (تعميم الإيجابيات على جماعتنا والسلبيات على غيرنا).' },
+          { id: 'c10q5', group: 'Social Power', q: 'During a team meeting, a colleague with extensive knowledge persuades others to adopt their suggestions based on their skill. This is:', options: ['Reward Power', 'Coercive Power', 'Expert Power', 'Legitimate Power'], ans: 2, exp: 'الإجابة <span class="kw">Expert Power</span> (قوة الخبرة والمعرفة)، بينما <span class="en">Legitimate</span> قوة المنصب، و<span class="en">Coercive</span> قوة العقاب.' },
+          { id: 'c10q6', group: 'Persuasion Techniques', q: 'A salesperson first asks you to buy a very expensive package (which you refuse), then asks for a smaller purchase that you accept. This is:', options: ['Foot-in-the-door', 'Door-in-the-face', 'Low-ball technique', 'Ingratiation'], ans: 1, exp: 'الإجابة <span class="kw">Door-in-the-face</span> (طلب كبير يُرفض ثم صغير يُقبل). عكسها <span class="en">Foot-in-the-door</span> (صغير أولاً ثم كبير).' },
+          { id: 'c10q7', group: 'Self-image vs Self-esteem', q: 'The descriptive picture a person holds of themselves is their _____, whereas their evaluative judgment of their own worth is their _____.', options: ['Self-esteem; Self-image', 'Self-image; Self-esteem', 'Ideal self; Self-consciousness', 'Social role; Status'], ans: 1, exp: 'الوصفي = <span class="kw">Self-image</span>، والتقييمي = <span class="kw">Self-esteem</span>.' },
+          { id: 'c10q8', group: 'Group Polarization', q: 'During a discussion, a group of activists becomes even more extreme in their initial views after sharing opinions. This is:', options: ['Social loafing', 'Group polarization', 'Compliance', 'Role conflict'], ans: 1, exp: 'الإجابة <span class="kw">Group polarization</span> (استقطاب الجماعة: زيادة التطرف بعد النقاش).' }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. HIGH-YIELD REAL BANK (45 QUESTIONS FILTERABLE BY CHAPTER)
+    // =========================================================================
+    const MASTER_BANK = [
+      { id: 'b1', ch: 'ch1', src: 'Ch 1 · Bank Q78', q: 'A psychologist is asked to testify in court about whether a defendant is mentally competent. Which field is this?', options: ['Forensic psychology', 'Clinical psychology', 'Counseling psychology', 'Educational psychology'], ans: 0, exp: '<span class="kw">Forensic psychology</span> مختص بالمحاكم وتقييم الأهلية العقلية.' },
+      { id: 'b2', ch: 'ch1', src: 'Ch 1 · Bank Q79', q: 'Hassan studies how children develop language skills from birth to adolescence. Which field is this?', options: ['Developmental psychology', 'Social psychology', 'Counseling psychology', 'Industrial psychology'], ans: 0, exp: '<span class="kw">Developmental psychology</span> يدرس النمو عبر المراحل العمرية.' },
+      { id: 'b3', ch: 'ch1', src: 'Ch 1 · Bank Q85', q: 'A psychologist researches how discrimination laws are influenced by psychological theories. This shows psychology’s impact on:', options: ['Public policy', 'Clinical practice', 'Education', 'Counseling'], ans: 0, exp: '<span class="kw">Public policy</span> (السياسة العامة والقوانين).' },
+      { id: 'b4', ch: 'ch1', src: 'Ch 1 · Bank Q87', q: 'A researcher uses introspection to study mental processes but finds inconsistent results. This reflects the limitation of:', options: ['Wundt’s early method', 'Behaviorism', 'Psychoanalysis', 'Cognitive psychology'], ans: 0, exp: 'الاستبطان (<span class="en">Introspection</span>) هو منهج <span class="kw">Wundt</span> الأولي.' },
+      { id: 'b5', ch: 'ch1', src: 'Ch 1 · Formative Q61', q: 'Which field of psychology deals with advertisements and mass communications?', options: ['Industrial psychology', 'Media psychology', 'Educational psychology', 'Forensic psychology'], ans: 1, exp: '<span class="kw">Media psychology</span> مختص بالإعلانات والإعلام.' },
+
+      { id: 'b6', ch: 'ch2', src: 'Ch 2 · Bank Q28', q: 'The stage of language development where infants produce repetitive syllables like “ba-ba-ba” is called:', options: ['One-word stage', 'Telegraphic stage', 'Babbling stage', 'Cooing stage'], ans: 2, exp: '<span class="kw">Babbling stage</span> (3–4 شهور): مقاطع متكررة مثل <span class="en">ba-ba-ba</span>.' },
+      { id: 'b7', ch: 'ch2', src: 'Ch 2 · Bank Q59', q: 'According to the stages of problem-solving, when a person suddenly realizes the solution “out of nowhere,” this is called:', options: ['Preparation', 'Incubation', 'Illumination', 'Verification'], ans: 2, exp: '<span class="kw">Illumination</span> هي لحظة الإشراق المفاجئة (<span class="en">Aha!</span>).' },
+      { id: 'b8', ch: 'ch2', src: 'Ch 2 · Bank Q60', q: 'In language development, the system of rules for combining words into grammatically correct sentences is called:', options: ['Phonology', 'Semantics', 'Syntax', 'Pragmatics'], ans: 2, exp: '<span class="kw">Syntax</span> قواعد ترتيب الجملة والنحو.' },
+      { id: 'b9', ch: 'ch2', src: 'Ch 2 · Bank Q148', q: 'Skinner explained language development through:', options: ['Operant learning', 'Universal grammar', 'LAD device', 'Cognitive theory'], ans: 0, exp: 'سكينر يفسر اللغة بـ <span class="kw">Operant learning</span> (تقليد وتعزيز).' },
+      { id: 'b10', ch: 'ch2', src: 'Ch 2 · Bank Q150', q: 'A child learns language rapidly despite irregular adult speech. This supports:', options: ['Skinner’s theory', 'Chomsky’s theory', 'Thorndike’s theory', 'Pavlov’s theory'], ans: 1, exp: '<span class="kw">Chomsky’s theory</span> (الفطرية و<span class="en">LAD</span>).' },
+
+      { id: 'b11', ch: 'ch3', src: 'Ch 3 · Bank Q32', q: 'Hana is trying to remember a name. She recalls that it starts with “M” and has two syllables. This search process is part of:', options: ['Encoding', 'Storage', 'Retrieval', 'Chunking'], ans: 2, exp: '<span class="kw">Retrieval</span> (عملية البحث والاسترجاع من الذاكرة).' },
+      { id: 'b12', ch: 'ch3', src: 'Ch 3 · Bank Q34', q: 'An IQ test that compares mental age to chronological age was developed by:', options: ['Wechsler', 'Binet', 'Gardner', 'Sternberg'], ans: 1, exp: '<span class="kw">Binet</span> هو من طوّر اختبار مقارنة العمر العقلي بالزمني.' },
+      { id: 'b13', ch: 'ch3', src: 'Ch 3 · Bank Q58', q: 'The stage of memory that holds information for a very brief period (less than a second for visual stimuli) is called:', options: ['Short-term memory', 'Sensory memory', 'Working memory', 'Echoic memory'], ans: 1, exp: '<span class="kw">Sensory memory</span> تحتفظ بالمعلومة أقل من ثانية.' },
+      { id: 'b14', ch: 'ch3', src: 'Ch 3 · Bank Q154', q: 'A student remembers a phone number for 20 seconds. This is:', options: ['Sensory memory', 'Short-term memory', 'Long-term memory', 'Procedural memory'], ans: 1, exp: '<span class="kw">Short-term memory</span> مدتها 15–20 ثانية.' },
+      { id: 'b15', ch: 'ch3', src: 'Ch 3 · Bank Q166', q: 'Thurstone believed intelligence is composed of:', options: ['General ability', 'Seven primary abilities', 'Multiple intelligences', 'Practical skills'], ans: 1, exp: '<span class="kw">Seven primary abilities</span> (ثيرستون).' },
+
+      { id: 'b16', ch: 'ch4', src: 'Ch 4 · Bank Q30', q: 'Giving a time-out to a child who is misbehaving is intended to decrease the behavior through:', options: ['Reinforcement', 'Punishment', 'Extinction', 'Generalization'], ans: 1, exp: '<span class="kw">Punishment</span> (تقليل السلوك غير المرغوب).' },
+      { id: 'b17', ch: 'ch4', src: 'Ch 4 · Formative Q62', q: 'Mr. Youssef reinforces his students with praise every time they correctly answer questions in class. This describes:', options: ['Classical learning', 'Cognitive learning', 'Observational learning', 'Operant learning'], ans: 3, exp: '<span class="kw">Operant learning</span> (تعزيز إيجابي بالمدح).' },
+      { id: 'b18', ch: 'ch4', src: 'Ch 4 · Bank Q93', q: 'Ali avoids detention by completing his homework. This is:', options: ['Positive reinforcement', 'Negative reinforcement', 'Positive punishment', 'Extinction'], ans: 1, exp: '<span class="kw">Negative reinforcement</span> (تجنب عقاب مزعج فزاد سلوك عمل الواجب).' },
+      { id: 'b19', ch: 'ch4', src: 'Ch 4 · Bank Q98', q: 'A student receives candy for every correct answer. Which schedule is this?', options: ['Continuous reinforcement', 'Variable interval', 'Fixed ratio', 'Extinction'], ans: 0, exp: '<span class="kw">Continuous reinforcement</span> (مكافأة على كل استجابة صحيحة).' },
+      { id: 'b20', ch: 'ch4', src: 'Ch 4 · Bank Q100', q: 'After extinction, a weak conditioned response reappears. This is:', options: ['Extinction', 'Spontaneous recovery', 'Generalization', 'Discrimination'], ans: 1, exp: '<span class="kw">Spontaneous recovery</span> (الاسترجاع التلقائي).' },
+
+      { id: 'b21', ch: 'ch5', src: 'Ch 5 · Bank Q118', q: 'High activity in the right hemisphere OR low activity in the left frontal lobe is linked to:', options: ['Depression', 'Joy', 'Anger', 'Surprise'], ans: 0, exp: '<span class="kw">Depression</span> (الاكتئاب).' },
+      { id: 'b22', ch: 'ch5', src: 'Ch 5 · Bank Q121', q: 'Cortisol is released by:', options: ['Pituitary gland', 'Adrenal cortex', 'Hypothalamus', 'Amygdala'], ans: 1, exp: '<span class="kw">Adrenal cortex</span> (قشرة الغدة الكظرية).' },
+      { id: 'b23', ch: 'ch5', src: 'Ch 5 · Bank Q122', q: 'Serotonin, dopamine, and norepinephrine are:', options: ['Hormones', 'Neurotransmitters', 'Neuropeptides', 'Enzymes'], ans: 1, exp: '<span class="kw">Neurotransmitters</span> (نواقل عصبية).' },
+      { id: 'b24', ch: 'ch5', src: 'Ch 5 · Bank Q127', q: 'In Plutchik’s wheel, a person feels awe after seeing a mountain. Which emotion pair is this?', options: ['Surprise + joy', 'Surprise + fear', 'Joy + anticipation', 'Anger + disgust'], ans: 1, exp: '<span class="kw">Surprise + fear = Awe</span>.' },
+      { id: 'b25', ch: 'ch5', src: 'Ch 5 · Bank Q128', q: 'A person feels remorse after hurting a friend. Which emotion pair is this?', options: ['Sadness + disgust', 'Joy + trust', 'Anger + anticipation', 'Fear + surprise'], ans: 0, exp: '<span class="kw">Sadness + disgust = Remorse</span>.' },
+
+      { id: 'b26', ch: 'ch6', src: 'Ch 6 · Bank Q37', q: 'When we look at a drawing of a circle with a gap in it, we tend to perceive it as a complete circle. This illustrates:', options: ['Similarity', 'Proximity', 'Continuity', 'Closure'], ans: 3, exp: '<span class="kw">Closure</span> (الإغلاق).' },
+      { id: 'b27', ch: 'ch6', src: 'Ch 6 · Bank Q38', q: 'The ability to focus on a conversation in a noisy room involves mainly which brain system?', options: ['Limbic system', 'Reticular activating system', 'Cerebellum', 'Occipital lobe'], ans: 1, exp: '<span class="kw">Reticular activating system (RAS)</span> مسؤول عن اليقظة والفلترة.' },
+      { id: 'b28', ch: 'ch6', src: 'Ch 6 · Bank Q175', q: 'Karim can only remember 7 ± 2 digits at once. This describes:', options: ['Attention span', 'Attention field', 'Attention focus', 'Adaptability'], ans: 0, exp: '<span class="kw">Attention span</span> (مدى الانتباه).' },
+      { id: 'b29', ch: 'ch6', src: 'Ch 6 · Bank Q180', q: 'The limbic system contributes to attention by:', options: ['Establishing salience and priority', 'Sustaining attention', 'Switching responses', 'Relaying sensory input'], ans: 0, exp: '<span class="kw">Establishing salience and priority</span>. أما <span class="en">Thalamus</span> فـ <span class="en">Relaying sensory input</span>.' },
+      { id: 'b30', ch: 'ch6', src: 'Ch 6 · Bank Q190', q: 'A person believes they can predict future events without evidence. This is:', options: ['Precognition', 'Telepathy', 'Clairvoyance', 'Illusion'], ans: 0, exp: '<span class="kw">Precognition</span> (التنبؤ بالمستقبل).' },
+
+      { id: 'b31', ch: 'ch7', src: 'Ch 7 · Lecture', q: 'According to the WHO (1992) definition, health is:', options: ['Merely the absence of disease', 'Complete physical, mental, and social well-being', 'Only normal laboratory results', 'Physical fitness alone'], ans: 1, exp: 'الصحة اكتمال السلامة الجسدية والعقلية والاجتماعية وليست مجرد غياب المرض.' },
+      { id: 'b32', ch: 'ch7', src: 'Ch 7 · Lecture', q: 'The way people interpret symptoms in their own bodies is called:', options: ['Symptom perception', 'Symptom action', 'Compliance', 'Somatization'], ans: 0, exp: '<span class="kw">Symptom perception</span> (إدراك الأعراض).' },
+
+      { id: 'b33', ch: 'ch8', src: 'Ch 8 · Case 23', q: 'After failing several times to pass a driving test, Sarah begins to believe she will never be able to drive regardless of her efforts. This exemplifies:', options: ['Cognitive dissonance', 'Self-actualization', 'Learned helplessness', 'Social identity'], ans: 2, exp: '<span class="kw">Learned helplessness</span> (العجز المتعلم — سيليجمان).' },
+      { id: 'b34', ch: 'ch8', src: 'Ch 8 · Lecture', q: 'According to Cloninger, which component of personality is genetic, unconscious, and sub-cortical?', options: ['Character', 'Temperament', 'Superego', 'Self-concept'], ans: 1, exp: '<span class="kw">Temperament</span> جيني لا واعي، أما <span class="en">Character</span> فمكتسب من البيئة.' },
+      { id: 'b35', ch: 'ch8', src: 'Ch 8 · Lecture', q: 'A competitive, impatient, workaholic individual is at higher risk for heart disease and stroke. This describes:', options: ['Type A personality', 'Type B personality', 'Introvert', 'External locus'], ans: 0, exp: '<span class="kw">Type A personality</span> أكثر عرضة لأمراض القلب والسكر والجلطات.' },
+
+      { id: 'b36', ch: 'ch9', src: 'Ch 9 · Case 49', q: 'After a stressful week, Tom goes out drinking excessively and engages in reckless behavior. What defense mechanism is Tom exhibiting?', options: ['Displacement', 'Acting out', 'Rationalization', 'Reaction formation'], ans: 1, exp: '<span class="kw">Acting out</span> (تفريغ التوتر في سلوك متهور ومندفع).' },
+      { id: 'b37', ch: 'ch9', src: 'Ch 9 · Case 50', q: 'After experiencing a traumatic event, Lisa feels detached from her surroundings and has trouble remembering the event. This is:', options: ['Repression', 'Dissociation', 'Isolation of affect', 'Intellectualization'], ans: 1, exp: '<span class="kw">Dissociation</span> (انفصال عن المحيط وفقدان ذاكرة للحدث).' },
+      { id: 'b38', ch: 'ch9', src: 'Ch 9 · WA0113', q: 'During therapy, Mark discusses his traumatic experiences in a detached manner, showing little emotional response. This is:', options: ['Repression', 'Isolation of affect', 'Displacement', 'Denial'], ans: 1, exp: '<span class="kw">Isolation of affect</span> (سرد الحقائق مع فصل المشاعر تماماً).' },
+      { id: 'b39', ch: 'ch9', src: 'Ch 9 · Lecture', q: 'Channeling unacceptable impulses or grief into socially valued activities like art or career success is:', options: ['Sublimation', 'Suppression', 'Rationalization', 'Undoing'], ans: 0, exp: '<span class="kw">Sublimation</span> (التسامي — حيلة ناضجة).' },
+      { id: 'b40', ch: 'ch9', src: 'Ch 9 · Lecture', q: 'One’s ability to resist becoming frustrated when facing difficult tasks is called:', options: ['Drive reduction', 'Frustration tolerance', 'Self-actualization', 'Arousal'], ans: 1, exp: '<span class="kw">Frustration tolerance</span> (تحمل الإحباط).' },
+
+      { id: 'b41', ch: 'ch10', src: 'Ch 10 · Case 14', q: 'A group of coworkers decides to invest in a high-risk startup after discussing it together, even though individually they preferred a safer option. This is:', options: ['Groupthink', 'Risky shift', 'Social identity', 'Social loafing'], ans: 1, exp: '<span class="kw">Risky shift</span> (الميل لقرار أكثر مخاطرة داخل الجماعة).' },
+      { id: 'b42', ch: 'ch10', src: 'Ch 10 · Case 31', q: 'When working on a group project, some members put in less effort than when working alone. This phenomenon is:', options: ['Social facilitation', 'Social loafing', 'Groupthink', 'Bystander effect'], ans: 1, exp: '<span class="kw">Social loafing</span> (التكاسل الاجتماعي داخل المجموعة).' },
+      { id: 'b43', ch: 'ch10', src: 'Ch 10 · Case 32', q: 'A family celebrates traditional holidays and practices passed down through generations. What term describes this ongoing pattern of life?', options: ['Social role', 'Culture', 'Norm', 'Status'], ans: 1, exp: '<span class="kw">Culture</span> (الثقافة الموروثة عبر الأجيال).' },
+      { id: 'b44', ch: 'ch10', src: 'Ch 10 · Case 33', q: 'Alex is a student who also works part-time and struggles to balance his responsibilities at school and his job. He is experiencing:', options: ['Ascribed role', 'Achieved role', 'Role conflict', 'Social identity'], ans: 2, exp: '<span class="kw">Role conflict</span> (صراع الأدوار).' },
+      { id: 'b45', ch: 'ch10', src: 'Ch 10 · Case 35', q: 'During a meeting, Sarah agrees with the majority opinion simply to avoid being seen as different. What type of influence is this?', options: ['Informational influence', 'Normative influence', 'Expert power', 'Obedience'], ans: 1, exp: '<span class="kw">Normative influence</span> (الموافقة لتجنب الرفض الاجتماعي).' }
+    ];
+
+    // =========================================================================
+    // 3. EXAM TRAPS: 16 MOST DANGEROUS CONFUSABLE PAIRS
+    // =========================================================================
+    const EXAM_TRAPS = [
+      { ch: 'Ch 1', leftTerm: 'Clinical / Counseling / Educational', leftAr: '<b>Clinical</b>: أمراض نفسية وإدمان | <b>Counseling</b>: طلبة ثانوي/جامعة واختيار مهنة.', rightTerm: 'Educational vs Industrial / Engineering', rightAr: '<b>Educational</b>: صعوبات تعلم للأطفال | <b>Industrial</b>: موظفين | <b>Engineering</b>: تصميم آلات.' },
+      { ch: 'Ch 2', leftTerm: 'Functional Fixedness', leftAr: 'رؤية الشيء لـ <b>وظيفته المعتادة فقط</b> (لا يرى العملة كمفك).', rightTerm: 'Mental Set', rightAr: 'تكرار <b>نفس الحل القديم</b> تلقائياً في مشكلة جديدة.' },
+      { ch: 'Ch 2', leftTerm: 'Phoneme', leftAr: 'أصغر وحدة <b>صوتية</b> بلا معنى (مثل <span class="en">/b/</span>).', rightTerm: 'Morpheme', rightAr: 'أصغر وحدة لغوية <b>ذات معنى</b> (مثل <span class="en">un-</span> أو <span class="en">break</span>).' },
+      { ch: 'Ch 3', leftTerm: 'Recall', leftAr: 'استرجاع حر بدون اختيارات (امتحان مقالي <span class="en">Essay</span>).', rightTerm: 'Recognition', rightAr: 'التعرف على الإجابة الصحيحة من بين اختيارات (<span class="en">MCQ</span>).' },
+      { ch: 'Ch 3', leftTerm: 'Proactive Interference', leftAr: '<span class="en"><b>P</b>ast blocks Present</span>: القديم يعطّل تعلم الجديد.', rightTerm: 'Retroactive Interference', rightAr: '<span class="en"><b>R</b>ecent blocks Past</span>: الجديد يمسح القديم.' },
+      { ch: 'Ch 4', leftTerm: 'Negative Reinforcement', leftAr: '<b>إزالة</b> مثير مزعج ← السلوك <b>يزيد</b> (ربط الحزام لإيقاف الصوت).', rightTerm: 'Positive / Negative Punishment', rightAr: 'إضافة مزعج أو سحب محبب ← السلوك <b>يقل</b> (مخالفة / حرمان من التلفاز).' },
+      { ch: 'Ch 4', leftTerm: 'Fixed Ratio / Fixed Interval', leftAr: '<b>Fixed Ratio</b>: عدد ثابت (كل 5 نقرات) | <b>Fixed Interval</b>: وقت ثابت (مرتب كل أسبوعين).', rightTerm: 'Variable Ratio', rightAr: 'عدد عشوائي (<span class="en">Slot machines</span>) — الأصعب في الانطفاء.' },
+      { ch: 'Ch 4', leftTerm: 'Generalization', leftAr: 'تعميم الاستجابة على كل ما يشبه المثير (الخوف من كل حيوان فرو).', rightTerm: 'Discrimination', rightAr: 'القدرة على التمييز بين مثيرين متشابهين (أرنب مقابل قطة).' },
+      { ch: 'Ch 6', leftTerm: 'Sensation', leftAr: 'استقبال سلبي (<span class="en">Passive</span>) وعالمي للمثيرات عبر الحواس.', rightTerm: 'Perception', rightAr: 'تفسير نشط (<span class="en">Active</span>) ومتغير لإعطاء معنى للمثيرات.' },
+      { ch: 'Ch 6', leftTerm: 'Illusion', leftAr: 'تفسير خاطئ لمثير <b>حقيقي موجود</b> (رؤية الحبل كثعبان).', rightTerm: 'Hallucination', rightAr: 'إدراك <b>بدون وجود أي مثير خارجي</b> (سماع أصوات وحده).' },
+      { ch: 'Ch 8', leftTerm: 'Id', leftAr: 'مبدأ اللذة الفورية (<span class="en">Pleasure principle</span>) دون اعتبار للواقع.', rightTerm: 'Ego vs Superego', rightAr: '<b>Ego</b>: مبدأ الواقع والتوازن | <b>Superego</b>: الضمير والأخلاق.' },
+      { ch: 'Ch 9', leftTerm: 'Projection', leftAr: 'إسقاط مشاعرك المرفوضة على الآخرين ("هو الذي يكرهني").', rightTerm: 'Displacement', rightAr: 'توجيه نفس الغضب نحو هدف أضعف (كبش فداء).' },
+      { ch: 'Ch 9', leftTerm: 'Repression', leftAr: 'نسيان <b>لا واعي</b> (<span class="en">Unconscious</span>) للصدمات — حيلة غير ناضجة.', rightTerm: 'Suppression', rightAr: 'تأجيل <b>واعي</b> (<span class="en">Conscious</span>) للمشكلة مؤقتاً — حيلة ناضجة.' },
+      { ch: 'Ch 10', leftTerm: 'Self-image', leftAr: 'صورة <b>وصفية</b> (<span class="en">Descriptive</span>) لكيف ترى نفسك.', rightTerm: 'Self-esteem', rightAr: 'حكم <b>تقييمي</b> (<span class="en">Evaluative</span>) لقيمتك وتقديرك لذاتك.' },
+      { ch: 'Ch 10', leftTerm: 'Diffusion of Responsibility', leftAr: 'الاعتماد على الآخرين في التدخل ("أكيد غيري سيساعد").', rightTerm: 'Pluralistic Ignorance', rightAr: 'هدوء الآخرين يوهمك أن الموقف ليس خطيراً.' },
+      { ch: 'Ch 10', leftTerm: 'Foot-in-the-door', leftAr: 'طلب <b>صغير أولاً</b> ثم طلب أكبر بعد الموافقة.', rightTerm: 'Door-in-the-face', rightAr: 'طلب <b>كبير يُرفض أولاً</b> ثم طلب أصغر يُقبل.' }
+    ];
+
+    // =========================================================================
+    // 4. STATE, THEME (SYSTEM-AWARE OVERRIDE), AND PERSISTENCE
+    // =========================================================================
+    const STORE_KEY = 'mti_psych_editorial_v2';
+    const SCHEME_KEY = 'mti_psych_color_scheme';
+    const schemeMeta = document.querySelector('meta[name="color-scheme"]');
+
+    let state = {
+      activeTab: 'ch1',
+      quickRead: false,
+      bankFilter: 'all',
+      answers: {},
+      pendingResetScope: null
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          state.answers = parsed.answers || {};
+          state.quickRead = !!parsed.quickRead;
+        }
+      } catch (e) {}
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORE_KEY, JSON.stringify({
+          answers: state.answers,
+          quickRead: state.quickRead
+        }));
+      } catch (e) {}
+    }
+
+    function getSystemScheme() {
+      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+
+    function getEffectiveScheme() {
+      const content = schemeMeta.content;
+      if (content === 'dark' || content === 'light') return content;
+      return getSystemScheme();
+    }
+
+    function toggleTheme() {
+      const target = getEffectiveScheme() === 'dark' ? 'light' : 'dark';
+      const system = getSystemScheme();
+      try {
+        if (target === system) {
+          localStorage.removeItem(SCHEME_KEY);
+          schemeMeta.content = 'light dark';
+        } else {
+          localStorage.setItem(SCHEME_KEY, target);
+          schemeMeta.content = target;
+        }
+      } catch (e) {
+        schemeMeta.content = target;
+      }
+    }
+
+    window.addEventListener('storage', (e) => {
+      if (e.key === SCHEME_KEY) {
+        schemeMeta.content = (e.newValue === 'light' || e.newValue === 'dark') ? e.newValue : 'light dark';
+      }
+    });
+
+    function toggleQuickRead() {
+      state.quickRead = !state.quickRead;
+      saveState();
+      updateTopControls();
+      renderMain();
+    }
+
+    function getAllQuestions() {
+      return [...CHAPTERS.flatMap(c => c.questions), ...MASTER_BANK];
+    }
+
+    function updateTopControls() {
+      const all = getAllQuestions();
+      let solved = 0, correct = 0;
+      all.forEach(q => {
+        if (state.answers[q.id] !== undefined) {
+          solved++;
+          if (state.answers[q.id] === q.ans) correct++;
+        }
+      });
+
+      document.getElementById('scoreText').textContent = `${correct} / ${solved}`;
+      const pct = all.length ? Math.round((solved / all.length) * 100) : 0;
+      document.getElementById('progressFill').style.width = `${pct}%`;
+
+      const qrBtn = document.getElementById('quickReadBtn');
+      const qrLabel = document.getElementById('quickReadLabel');
+      qrBtn.classList.toggle('active', state.quickRead);
+      qrBtn.setAttribute('aria-pressed', String(state.quickRead));
+      qrLabel.textContent = state.quickRead ? 'Quick Read: On' : 'Quick Read';
+    }
+
+    // =========================================================================
+    // 5. NAVIGATION RENDERING (CLEAN ENGLISH)
+    // =========================================================================
+    const CHECK_SVG = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
+
+    function renderNav() {
+      const chHTML = CHAPTERS.map(c => {
+        const solved = c.questions.filter(q => state.answers[q.id] !== undefined).length;
+        const total = c.questions.length;
+        const isDone = solved === total;
+        const active = state.activeTab === c.id ? 'active' : '';
+        const idxStr = String(c.num).padStart(2, '0');
+        return `
+          <button type="button" class="nav-item ${active}" onclick="switchTab('${c.id}')" ${active ? 'aria-current="page"' : ''}>
+            <div class="nav-main">
+              <span class="nav-idx">${idxStr}</span>
+              <div class="nav-text">
+                <span class="nav-title">${c.titleEn}</span>
+              </div>
+            </div>
+            <span class="nav-meta ${isDone ? 'done' : ''}">
+              ${isDone ? CHECK_SVG : `${solved}/${total}`}
+            </span>
+          </button>
+        `;
+      }).join('');
+
+      const bankSolved = MASTER_BANK.filter(q => state.answers[q.id] !== undefined).length;
+      const bankDone = bankSolved === MASTER_BANK.length;
+      const extraHTML = `
+        <button type="button" class="nav-item ${state.activeTab === 'bank' ? 'active' : ''}" onclick="switchTab('bank')" ${state.activeTab === 'bank' ? 'aria-current="page"' : ''}>
+          <div class="nav-main">
+            <span class="nav-idx">Q</span>
+            <div class="nav-text">
+              <span class="nav-title">High-Yield Bank</span>
+              <span class="nav-sub">45 Real Exam Qs</span>
+            </div>
+          </div>
+          <span class="nav-meta ${bankDone ? 'done' : ''}">${bankDone ? CHECK_SVG : `${bankSolved}/45`}</span>
+        </button>
+        <button type="button" class="nav-item ${state.activeTab === 'traps' ? 'active' : ''}" onclick="switchTab('traps')" ${state.activeTab === 'traps' ? 'aria-current="page"' : ''}>
+          <div class="nav-main">
+            <span class="nav-idx">VS</span>
+            <div class="nav-text">
+              <span class="nav-title">Exam Traps</span>
+              <span class="nav-sub">16 Confusable Pairs</span>
+            </div>
+          </div>
+        </button>
+      `;
+
+      document.getElementById('desktopNavChapters').innerHTML = chHTML;
+      document.getElementById('desktopNavExtra').innerHTML = extraHTML;
+      document.getElementById('mobileNavChapters').innerHTML = chHTML;
+      document.getElementById('mobileNavExtra').innerHTML = extraHTML;
+
+      const stripItems = [
+        ...CHAPTERS.map(c => ({ id: c.id, label: c.short })),
+        { id: 'bank', label: 'Bank (45)' },
+        { id: 'traps', label: 'Traps' }
+      ];
+      document.getElementById('mobileStrip').innerHTML = stripItems.map(i =>
+        `<button type="button" class="strip-item ${state.activeTab === i.id ? 'active' : ''}" onclick="switchTab('${i.id}')">${i.label}</button>`
+      ).join('');
+    }
+
+    // =========================================================================
+    // 6. QUESTION CARD RENDERER
+    // =========================================================================
+    function renderQuestion(q, idx) {
+      const userAns = state.answers[q.id];
+      const answered = userAns !== undefined;
+      const reveal = state.quickRead || answered;
+      const letters = ['A', 'B', 'C', 'D'];
+      const numStr = String(idx + 1).padStart(2, '0');
+
+      let statusHTML = '';
+      if (answered) {
+        statusHTML = userAns === q.ans
+          ? '<span class="q-status is-ok">Correct</span>'
+          : '<span class="q-status is-bad">Incorrect</span>';
+      }
+
+      const opts = q.options.map((opt, i) => {
+        let cls = 'opt-btn';
+        if (reveal) {
+          if (i === q.ans) cls += ' correct';
+          else if (answered && i === userAns && i !== q.ans) cls += ' wrong';
+          else cls += ' dimmed';
+        }
+        return `
+          <button type="button" class="${cls}" onclick="answerQuestion('${q.id}', ${i})">
+            <span class="opt-letter">${letters[i]}</span>
+            <span>${opt}</span>
+          </button>
+        `;
+      }).join('');
+
+      const metaTag = q.group || q.src || '';
+
+      return `
+        <article class="q-card">
+          <div class="q-header">
+            <div class="q-meta">
+              <span class="q-num">Q.${numStr}</span>
+              ${metaTag ? `<span class="q-dot" aria-hidden="true">·</span><span class="q-group">${metaTag}</span>` : ''}
+            </div>
+            ${statusHTML}
+          </div>
+          <div class="q-stem">${q.q}</div>
+          <div class="options-grid">${opts}</div>
+          ${reveal ? `<div class="explanation" lang="ar"><span class="explanation-label">التوضيح:</span>${q.exp}</div>` : ''}
+        </article>
+      `;
+    }
+
+    // =========================================================================
+    // 7. MAIN PANE RENDERER
+    // =========================================================================
+    function renderMain() {
+      const main = document.getElementById('mainContent');
+
+      if (state.activeTab === 'bank') {
+        const filtered = state.bankFilter === 'all' ? MASTER_BANK : MASTER_BANK.filter(q => q.ch === state.bankFilter);
+        const solvedInFilter = filtered.filter(q => state.answers[q.id] !== undefined).length;
+        const pills = [{ id: 'all', label: 'All (45)' }, ...CHAPTERS.map(c => ({ id: c.id, label: c.short }))];
+
+        main.innerHTML = `
+          <header class="page-header">
+            <div class="page-eyebrow">
+              <span class="eyebrow-num">HIGH-YIELD BANK</span>
+              <span>·</span>
+              <span>45 REAL EXAM QUESTIONS</span>
+            </div>
+            <h1 class="page-title">High-Yield Question Bank</h1>
+            <p class="page-subtitle">Curated directly from Bank 190 &amp; Cases WA0113, filterable by chapter.</p>
+            <div class="filter-row" role="group" aria-label="Filter questions by chapter">
+              ${pills.map(p => `<button type="button" class="filter-btn ${state.bankFilter === p.id ? 'active' : ''}" onclick="setBankFilter('${p.id}')">${p.label}</button>`).join('')}
+            </div>
+          </header>
+
+          <div class="section-heading">
+            <h2>Questions <span class="section-count mono">(${solvedInFilter}/${filtered.length})</span></h2>
+            <button type="button" class="btn-text" onclick="openResetModal('bank')">Reset Bank</button>
+          </div>
+
+          <div class="q-list">
+            ${filtered.map((q, i) => renderQuestion(q, i)).join('')}
+          </div>
+
+          <footer class="chapter-footer">
+            <button type="button" class="footer-nav-btn" onclick="switchTab('ch10')">
+              <span class="footer-nav-kicker">Previous</span>
+              <span class="footer-nav-title">Ch 10 — Social Psychology</span>
+            </button>
+            <button type="button" class="footer-nav-btn next" onclick="switchTab('traps')">
+              <span class="footer-nav-kicker">Next</span>
+              <span class="footer-nav-title">5-Minute Exam Traps</span>
+            </button>
+          </footer>
+        `;
+        return;
+      }
+
+      if (state.activeTab === 'traps') {
+        main.innerHTML = `
+          <header class="page-header">
+            <div class="page-eyebrow">
+              <span class="eyebrow-num">LAST-MINUTE LEDGER</span>
+              <span>·</span>
+              <span>16 CONFUSABLE PAIRS</span>
+            </div>
+            <h1 class="page-title">5-Minute Exam Traps</h1>
+            <p class="page-subtitle">The most frequently confused MCQ concepts — scan through right before the exam.</p>
+          </header>
+
+          <div class="traps-ledger">
+            ${EXAM_TRAPS.map((t, i) => `
+              <section class="trap-row">
+                <div class="trap-meta">
+                  <span>PAIR ${String(i + 1).padStart(2, '0')}</span>
+                  <span>${t.ch}</span>
+                </div>
+                <div class="trap-cols">
+                  <div class="trap-col">
+                    <div class="trap-term">${t.leftTerm}</div>
+                    <div class="trap-ar" lang="ar">${t.leftAr}</div>
+                  </div>
+                  <div class="trap-col">
+                    <div class="trap-term">${t.rightTerm}</div>
+                    <div class="trap-ar" lang="ar">${t.rightAr}</div>
+                  </div>
+                </div>
+              </section>
+            `).join('')}
+          </div>
+
+          <footer class="chapter-footer">
+            <button type="button" class="footer-nav-btn" onclick="switchTab('bank')">
+              <span class="footer-nav-kicker">Previous</span>
+              <span class="footer-nav-title">High-Yield Bank (45 Qs)</span>
+            </button>
+            <button type="button" class="footer-nav-btn next" onclick="switchTab('ch1')">
+              <span class="footer-nav-kicker">Back to Start</span>
+              <span class="footer-nav-title">Ch 1 — Fields &amp; Perspectives</span>
+            </button>
+          </footer>
+        `;
+        return;
+      }
+
+      // Render Chapter 1..10
+      const chIdx = CHAPTERS.findIndex(c => c.id === state.activeTab);
+      const ch = CHAPTERS[chIdx] || CHAPTERS[0];
+      const solvedCh = ch.questions.filter(q => state.answers[q.id] !== undefined).length;
+      const correctCh = ch.questions.filter(q => state.answers[q.id] === q.ans).length;
+
+      const prevTab = chIdx > 0 ? CHAPTERS[chIdx - 1].id : null;
+      const prevTitle = chIdx > 0 ? `${CHAPTERS[chIdx - 1].short} — ${CHAPTERS[chIdx - 1].titleEn}` : null;
+      const nextTab = chIdx < CHAPTERS.length - 1 ? CHAPTERS[chIdx + 1].id : 'bank';
+      const nextTitle = chIdx < CHAPTERS.length - 1
+        ? `${CHAPTERS[chIdx + 1].short} — ${CHAPTERS[chIdx + 1].titleEn}`
+        : 'High-Yield Bank (45 Qs)';
+
+      main.innerHTML = `
+        <header class="page-header">
+          <div class="page-eyebrow">
+            <span class="eyebrow-num">CHAPTER ${String(ch.num).padStart(2, '0')}</span>
+            <span>·</span>
+            <span>MTI PSYCHOLOGY</span>
+          </div>
+          <h1 class="page-title">${ch.titleEn}</h1>
+          <div class="page-stats-row">
+            <span>${ch.questions.length} Interactive MCQs</span>
+            <span class="sep">·</span>
+            <span><span class="mono">${solvedCh}/${ch.questions.length}</span> Answered${solvedCh > 0 ? ` (${correctCh} Correct)` : ''}</span>
+          </div>
+        </header>
+
+        <div class="section-heading">
+          <h2>High-Yield Summary</h2>
+        </div>
+        ${ch.summary}
+
+        <div class="section-heading">
+          <h2>Practice Questions <span class="section-count">Paired by Confusables</span></h2>
+          <button type="button" class="btn-text" onclick="openResetModal('${ch.id}')">Reset Chapter</button>
+        </div>
+        <div class="q-list">
+          ${ch.questions.map((q, i) => renderQuestion(q, i)).join('')}
+        </div>
+
+        <footer class="chapter-footer">
+          ${prevTab
+            ? `<button type="button" class="footer-nav-btn" onclick="switchTab('${prevTab}')">
+                 <span class="footer-nav-kicker">Previous</span>
+                 <span class="footer-nav-title">${prevTitle}</span>
+               </button>`
+            : `<button type="button" class="footer-nav-btn" onclick="switchTab('traps')">
+                 <span class="footer-nav-kicker">Quick Review</span>
+                 <span class="footer-nav-title">5-Minute Exam Traps</span>
+               </button>`
+          }
+          <button type="button" class="footer-nav-btn next" onclick="switchTab('${nextTab}')">
+            <span class="footer-nav-kicker">Next</span>
+            <span class="footer-nav-title">${nextTitle}</span>
+          </button>
+        </footer>
+      `;
+    }
+
+    // =========================================================================
+    // 8. INTERACTION HANDLERS & NATIVE DIALOG MANAGEMENT
+    // =========================================================================
+    const navDrawer = document.getElementById('navDrawer');
+    const drawerOpenBtn = document.getElementById('drawerOpenBtn');
+    const resetDialog = document.getElementById('resetDialog');
+
+    function switchTab(id) {
+      state.activeTab = id;
+      closeDrawer();
+      renderNav();
+      renderMain();
+      window.scrollTo(0, 0);
+    }
+
+    function answerQuestion(qId, optIdx) {
+      state.answers[qId] = optIdx;
+      saveState();
+      updateTopControls();
+      renderNav();
+      renderMain();
+    }
+
+    function setBankFilter(f) {
+      state.bankFilter = f;
+      renderMain();
+    }
+
+    function openDrawer() {
+      if (!navDrawer.open) {
+        navDrawer.showModal();
+        drawerOpenBtn.setAttribute('aria-expanded', 'true');
+      }
+    }
+
+    function closeDrawer() {
+      if (navDrawer.open) {
+        navDrawer.close();
+      }
+    }
+
+    navDrawer.addEventListener('close', () => {
+      drawerOpenBtn.setAttribute('aria-expanded', 'false');
+    });
+
+    function openResetModal(scope) {
+      state.pendingResetScope = scope;
+      const title = scope === 'bank' ? 'Reset High-Yield Bank?' : 'Reset Chapter Answers?';
+      document.getElementById('resetDialogTitle').textContent = title;
+      resetDialog.showModal();
+    }
+
+    resetDialog.addEventListener('close', () => {
+      const choice = resetDialog.returnValue;
+      resetDialog.returnValue = '';
+      if (choice === 'confirm' && state.pendingResetScope) {
+        const scope = state.pendingResetScope;
+        if (scope === 'bank') {
+          MASTER_BANK.forEach(q => delete state.answers[q.id]);
+        } else {
+          const ch = CHAPTERS.find(c => c.id === scope);
+          if (ch) ch.questions.forEach(q => delete state.answers[q.id]);
+        }
+        saveState();
+        updateTopControls();
+        renderNav();
+        renderMain();
+      }
+      state.pendingResetScope = null;
+    });
+
+    // Progressive enhancement fallback for closedby="any" (Safari light-dismiss)
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      const outside = (e, dlg) => {
+        const r = dlg.getBoundingClientRect();
+        return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+      };
+      for (const dlg of document.querySelectorAll('dialog[closedby="any"]')) {
+        let pressedOutside = false;
+        dlg.addEventListener('pointerdown', (e) => { pressedOutside = outside(e, dlg); });
+        dlg.addEventListener('pointerup', (e) => { if (pressedOutside && outside(e, dlg)) dlg.close(); });
+      }
+    }
+
+    // Boot
+    loadState();
+    updateTopControls();
+    renderNav();
+    renderMain();
+  </script>
+</body>
+</html>
