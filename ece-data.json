@@ -1,0 +1,2926 @@
+{
+  "meta": {
+    "title": "ECE Master Revision Hub",
+    "subtitle": "منهج الـ Early Clinical Exposure كامل ليلة الامتحان — 100% من ملفات الكلية وبنك الـ 225 سؤال",
+    "totalBankQuestionsCovered": 225,
+    "scientificNotes": [
+      {
+        "ref": "Q190 vs Q48, Q130",
+        "note": "الـ Angle of Louis مقابل للـ 2nd rib بالظبط، وتحته مباشرة يوجد الـ 2nd intercostal space (الاختيار C في Q190 مكتوب فيه opposite 2nd ICS لكن شرحه نفسه يؤكد إنه مقابل للـ 2nd rib)."
+      },
+      {
+        "ref": "Q97, Q213",
+        "note": "ملف الـ ECE يذكر 4 علامات أساسية للالتهاب (Redness, Hotness, Swelling, Loss of function)، وكلاسيكياً هما 5 بإضافة الـ Pain (Dolor)."
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "Clinical Encounter, Professionalism & History Taking",
+      "arabicTitle": "الفصل الأول: أساسيات الفحص، الاحترافية وأخذ التاريخ المرضي",
+      "coverageRefs": "Q70, Q72, Q108, Q110-Q118, Q179, Q181-Q184, Q198, Q199 + ECE.pdf Screening",
+      "studyGuide": {
+        "keyPoints": [
+          {
+            "heading": "ترتيب خطوات الـ OSCE والاحترافية (Professionalism)",
+            "bullets": [
+              "أول خطوة بعد التحية (Greeting): عرف نفسك للمريض (Introduce yourself) مع الحفاظ على التواصل البصري والانتباه (Eye contact & attention).",
+              "اشرح الإجراء للمريض ← خذ موافقة شفهية (Oral consent) فوراً قبل ما تلمسه ← اغسل إيدك (Wash hands).",
+              "تعريض الصدر (Chest Exposure): من الرقبة حتى الخصر (Neck to waist) لرؤية التماثل والندبات والأوردة المتوسعة.",
+              "وضعية المريض في فحص الصدر: Lying flat أو Sitting down حسب كل خطوة في الفحص.",
+              "إغلاق الفحص (Closing Loop): اشكر المريض (Thank) + طمأنه (Reassure) + غطيه (Cover) + اغسل إيدك (Wash hands)."
+            ]
+          },
+          {
+            "heading": "فخاخ التاريخ المرضي (Personal History, Complaint & HPI)",
+            "bullets": [
+              "Personal History يشمل: الاسم، السن، النوع، الحالة الاجتماعية، الوظيفة، محل الإقامة، العادات، الأولاد — ولا يشمل مدة الألم الحالي (Duration of current pain مكانها في الـ Complaint/HPI).",
+              "محل الإقامة (Residence / Canal water exposure): نسأل عنه للكشف عن البلهارسيا (Bilharziasis / Schistosomiasis).",
+              "الأولاد والتاريخ الشهري (Offspring / Youngest child / Menstrual history): مهم جداً في الـ Rheumatology للكشف عن الإجهاض المتكرر (Recurrent miscarriages) المرتبط بالأمراض المناعية مثل Antiphospholipid syndrome.",
+              "الشكوى (Complaint): تُكتب بكلمات المريض نفسه + المدة (مثال: \"Cough of 3 days duration\").",
+              "HPI = History of Present Illness: تسلسل زمني للأحداث وتحليل مفصل للأعراض الأساسية.",
+              "Personal History (تفاصيل إضافية من ملف الكلية): الاسم (على الأقل 3 أسماء)، العادات (Smoking, Alcohol, Addiction, NSAID abuse)، تربية الطيور والحيوانات الأليفة (Pets/birds breeding في الصدر).",
+              "فخ الـ Complaint في الامتحان: لازم بكلمات المريض نفسه + المدة؛ مثلاً \"Shortness of breath of 3 days duration\" وليس مصطلح طبي زي \"Dyspnea of 3 days duration\".",
+              "قواعد الـ HPI: نبدأ بآخر مرة كان المريض سليم تماماً (Last time completely free)، ثم نسرد القصة بترتيب زمني بدون Leading questions في البداية، ونحلل الأعراض الإيجابية (Onset, course, duration, aggravating, relieving, associated).",
+              "Past & Drug & Family History: في الـ Past اسأل عن Tartar emetic injection (بلهارسيا)، DVT، TB، نقل دم. في الـ Drug اسأل تحديداً عن Corticosteroids, NSAIDs, Antibiotics, Contraceptive pill. في الـ Family اسأل عن Consanguinity ووفاة قريب درجة أولى < 60 سنة بسبب أورام/Polyps، وTB وAsthma."
+            ]
+          },
+          {
+            "heading": "الأسئلة الـ 3 المبدئية في الـ Rheumatology (Screening Questions)",
+            "bullets": [
+              "1. Have you any pain or stiffness in your joints, muscles, or back?",
+              "2. Can you dress yourself without any difficulty?",
+              "3. Can you walk up & down stairs easily?"
+            ]
+          },
+          {
+            "heading": "خطوات الفحص العام (General Examination Checklist)",
+            "bullets": [
+              "التأمل العام: Appearance, Built, Complexion (Cyanosis, Pallor, Jaundice), Conscious level, Decubitus, Facies (مثل Working ala nasi).",
+              "العلامات الحيوية والأطراف: Vital data (Pulse, BP, Temp, RR)، Hands (Tremors, Clubbing)، Lower limb (Edema)، Lymph nodes، Neck veins."
+            ]
+          }
+        ],
+        "mnemonics": [
+          {
+            "title": "WIPE لبداية أي فحص",
+            "content": "W = Wash hands | I = Introduce yourself | P = Privacy & Position | E = Explain & Oral Consent"
+          },
+          {
+            "title": "TRCW لنهاية الفحص (Closing Loop)",
+            "content": "T = Thank | R = Reassure | C = Cover | W = Wash hands"
+          }
+        ],
+        "tables": [
+          {
+            "title": "سؤال في Personal History ← ليه بنسأل عنه؟",
+            "headers": [
+              "السؤال",
+              "الأهمية الإكلينيكية (فخ الامتحان)"
+            ],
+            "rows": [
+              [
+                "Residence / Canal water",
+                "Bilharziasis (Schistosomiasis)"
+              ],
+              [
+                "Offspring / Youngest child / Menstrual",
+                "Recurrent miscarriages (Autoimmune / Antiphospholipid)"
+              ],
+              [
+                "Duration of current pain",
+                "NOT Personal History (تبع Complaint / HPI)"
+              ]
+            ]
+          }
+        ]
+      },
+      "mcqs": [
+        {
+          "id": "ch1_q1",
+          "refs": [
+            "Q111"
+          ],
+          "question": "When beginning a local chest examination, what is the first step a student must take after greeting the patient?",
+          "options": [
+            "Wash hands",
+            "Introduce yourself",
+            "Percuss the lungs",
+            "Expose the chest"
+          ],
+          "correctIndex": 1,
+          "explanation": "بعد التحية مباشرة، لازم تعرف نفسك ودورك (Introduce yourself) لبناء العلاقة المهنية مع المريض قبل أي تلامس جسدي.",
+          "wrongReasons": {
+            "0": "غسل اليدين خطوة أساسية قبل اللمس، لكن بعد التحية مباشرة يأتي التعريف بالنفس أولاً.",
+            "2": "الـ Percussion خطوة متأخرة في الفحص وليست في البداية.",
+            "3": "لا يجوز تعريض المريض قبل التعريف بالنفس وشرح الإجراء وأخذ الموافقة."
+          }
+        },
+        {
+          "id": "ch1_q2",
+          "refs": [
+            "Q72"
+          ],
+          "question": "What should you always do before starting a physical exam?",
+          "options": [
+            "Wash your hands",
+            "Introduce yourself",
+            "Take oral consent",
+            "All of the above"
+          ],
+          "correctIndex": 3,
+          "explanation": "الاحترافية والنظافة (غسل اليدين، التعريف بالنفس، وأخذ الموافقة الشفهية) كلها خطوات إلزامية قبل بداية أي فحص OSCE.",
+          "wrongReasons": {
+            "0": "صحيحة لكنها ليست الوحيدة المطلوبة قبل البدء.",
+            "1": "صحيحة لكنها ليست الوحيدة المطلوبة قبل البدء.",
+            "2": "صحيحة لكنها ليست الوحيدة المطلوبة قبل البدء."
+          }
+        },
+        {
+          "id": "ch1_q3",
+          "refs": [
+            "Q182"
+          ],
+          "question": "During the initial greeting, which of the following is a key component of 'professional attitude'?",
+          "options": [
+            "Starting the physical exam immediately",
+            "Keeping eye contact and attention",
+            "Avoiding the use of the patient's name",
+            "Asking leading questions right away"
+          ],
+          "correctIndex": 1,
+          "explanation": "بناء الألفة (Rapport) يبدأ بالتواصل البصري (Eye contact) والانتباه الكامل للمريض أثناء التحية.",
+          "wrongReasons": {
+            "0": "البدء الفوري بدون شرح وموافقة يخل بأخلاقيات المهنة.",
+            "2": "استخدام اسم المريض يظهر الاحترام والاهتمام وليس العكس.",
+            "3": "الأسئلة الموجهة (Leading questions) خطأ في أخذ التاريخ المرضي."
+          }
+        },
+        {
+          "id": "ch1_q4",
+          "refs": [
+            "Q112",
+            "Q183"
+          ],
+          "question": "What must you do immediately after explaining a procedure to a patient but before touching them?",
+          "options": [
+            "Wash your hands",
+            "Introduce yourself",
+            "Take oral consent",
+            "Compare both sides"
+          ],
+          "correctIndex": 2,
+          "explanation": "الموافقة الشفهية (Oral consent) ضرورة أخلاقية وقانونية للتأكد من موافقة المريض على الإجراء المحدد قبل لمسه.",
+          "wrongReasons": {
+            "0": "غسل اليدين ضروري، لكن السؤال يحدد الخطوة التالية مباشرة لشرح الإجراء وهي أخذ الموافقة.",
+            "1": "التعريف بالنفس يكون في بداية اللقاء قبل شرح الإجراء.",
+            "3": "مقارنة الجانبين جزء من خطوات الفحص نفسه بعد البدء."
+          }
+        },
+        {
+          "id": "ch1_q5",
+          "refs": [
+            "Q184"
+          ],
+          "question": "What are the final steps you should never forget at the end of an examination (closing loop)?",
+          "options": [
+            "Formulate a diagnosis and leave",
+            "Wash your hands and document",
+            "Thank the patient, reassure them, cover them, and wash your hands",
+            "Tell the patient their labs are normal"
+          ],
+          "correctIndex": 2,
+          "explanation": "الـ Closing loop تحفظ كرامة المريض والنظافة: شكر المريض + طمأنته + تغطيته + غسل اليدين (TRCW).",
+          "wrongReasons": {
+            "0": "المغادرة دون شكر وتغطية المريض إخلال بالاحترافية.",
+            "1": "ينقصها شكر المريض وطمأنته وتغطيته.",
+            "3": "لا تخبر المريض بنتائج تحاليل لم تطلع عليها."
+          }
+        },
+        {
+          "id": "ch1_q6",
+          "refs": [
+            "Q179",
+            "Q181"
+          ],
+          "question": "When exposing the chest for a respiratory examination, what are the specific anatomical boundaries that must be visible?",
+          "options": [
+            "From the neck to the umbilicus",
+            "From the neck to the waist",
+            "Only the area under the clavicles",
+            "The front of the chest only"
+          ],
+          "correctIndex": 1,
+          "explanation": "التعريض الكامل من الرقبة إلى الخصر (Neck to waist) ضروري لعدم تفويت أي علامات مثل الندبات أو الأوردة البارزة أو عدم تماثل الحركة.",
+          "wrongReasons": {
+            "0": "الحد الصحيح المذكور في المنهج هو الخصر (Waist) وليس السرة.",
+            "2": "تعريض جزئي سيخفي علامات مهمة في باقي الصدر والرقبة.",
+            "3": "يجب فحص الصدر من الأمام والخلف والجانبين وليس الأمام فقط."
+          }
+        },
+        {
+          "id": "ch1_q7",
+          "refs": [
+            "Q113"
+          ],
+          "question": "How should the patient be positioned for a chest examination?",
+          "options": [
+            "Only lying flat",
+            "Only sitting down",
+            "Lying flat or sitting down depending on the specific step",
+            "Standing up throughout"
+          ],
+          "correctIndex": 2,
+          "explanation": "وضعية المريض ديناميكية وتتغير بين الاستلقاء والجلوس حسب كل خطوة (مثلاً الجلوس لفحص الظهر).",
+          "wrongReasons": {
+            "0": "لن تتمكن من فحص ظهر المريض وهو مستلقٍ فقط.",
+            "1": "بعض خطوات الفحص الأمامي تتطلب الاستلقاء.",
+            "3": "الوقوف طوال الفحص غير مريح وغير مناسب إكلينيكياً."
+          }
+        },
+        {
+          "id": "ch1_q8",
+          "refs": [
+            "Q70"
+          ],
+          "question": "Which of the following is NOT a component of personal history?",
+          "options": [
+            "Occupation",
+            "Marital status",
+            "Duration of current pain",
+            "Residence"
+          ],
+          "correctIndex": 2,
+          "explanation": "مدة الألم الحالي (Duration of current pain) تتبع الـ Complaint أو الـ HPI وليست جزءاً من الـ Personal History.",
+          "wrongReasons": {
+            "0": "الوظيفة جزء أساسي من الـ Personal History.",
+            "1": "الحالة الاجتماعية جزء من الـ Personal History.",
+            "3": "محل الإقامة جزء أساسي من الـ Personal History."
+          }
+        },
+        {
+          "id": "ch1_q9",
+          "refs": [
+            "Q117",
+            "Q198"
+          ],
+          "question": "In personal history, why do we ask about 'Residence' and 'Canal water exposure'?",
+          "options": [
+            "To screen for Malaria",
+            "To screen for Bilharziasis (Schistosomiasis)",
+            "To screen for Tuberculosis",
+            "To determine the patient's wealth"
+          ],
+          "correctIndex": 1,
+          "explanation": "السؤال عن الإقامة والتعرض لمياه الترع في مصر يهدف للكشف عن البلهارسيا (Bilharziasis / Schistosomiasis).",
+          "wrongReasons": {
+            "0": "الملاريا تنتقل بالبعوض وليس التعرض لمياه الترع.",
+            "2": "الدرن (TB) ينتقل بالرذاذ التنفسي.",
+            "3": "الهدف طبي وبائي وليس مادياً."
+          }
+        },
+        {
+          "id": "ch1_q10",
+          "refs": [
+            "Q108",
+            "Q116",
+            "Q199"
+          ],
+          "question": "Why is 'offspring / youngest child' or 'menstrual history' important in a female rheumatology patient?",
+          "options": [
+            "To screen for recurrent miscarriages or abortions",
+            "To check for genetic inheritance only",
+            "To see if she is physically tired",
+            "It has no specific clinical clue"
+          ],
+          "correctIndex": 0,
+          "explanation": "فقدان الحمل المتكرر (Recurrent miscarriages) دليل مهم على أمراض مناعية روماتيزمية مثل Antiphospholipid syndrome.",
+          "wrongReasons": {
+            "1": "الهدف الأساسي المذكور في المنهج هو الكشف عن الإجهاض المتكرر.",
+            "2": "الإرهاق الجسدي ليس السبب الطبي لهذا السؤال.",
+            "3": "بل له دلالة تشخيصية عالية جداً في أمراض المناعة."
+          }
+        },
+        {
+          "id": "ch1_q11",
+          "refs": [
+            "Q110",
+            "Q114",
+            "Q115"
+          ],
+          "question": "What does 'HPI' stand for, and what is the most suitable way to record a 'Complaint'?",
+          "options": [
+            "Health Personal Info; using medical diagnoses",
+            "History of Present Illness; in the patient's own words plus duration (e.g., 'Cough of 3 days duration')",
+            "History of Past Interventions; writing 'patient is very sick'",
+            "High Pressure Inflation; using pathological terms"
+          ],
+          "correctIndex": 1,
+          "explanation": "HPI اختصار لـ History of Present Illness، والشكوى (Complaint) يجب أن تُكتب بكلمات المريض نفسه مع المدة الزمنية.",
+          "wrongReasons": {
+            "0": "اختصار HPI غير صحيح، ولا نكتب تشخيصات طبية في خانة الشكوى.",
+            "2": "اختصار HPI غير صحيح، وعبارة 'very sick' غير محددة طبياً.",
+            "3": "اختصار خاطئ ولا نستخدم مصطلحات مرضية معقدة بدلاً من كلام المريض."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "number": 2,
+      "title": "Cardiovascular System (CVS)",
+      "arabicTitle": "الفصل الثاني: الجهاز القلبي الوعائي (الأعراض والفحص)",
+      "coverageRefs": "Q1-Q25, Q71, Q77, Q81-Q87, Q120-Q138, Q174, Q185-Q195",
+      "studyGuide": {
+        "keyPoints": [
+          {
+            "heading": "أعراض القلب وميكانيكية النهجان (CVS Symptoms & Reflexes)",
+            "bullets": [
+              "NYHA Grades: Grade II = نهجان مع المجهود العادي (Ordinary activity مثل المشي للمحلات) | Grade III = أقل من العادي | Grade IV = وقت الراحة.",
+              "Orthopnea: نهجان عند النوم مسطحاً (بسبب زيادة الـ Venous return) ويرتاح بالجلوس (لأنه يقلل الـ Venous return).",
+              "PND (Paroxysmal Nocturnal Dyspnea): يستيقظ مختنقاً بعد 2-4 ساعات من النوم. الأحلام المزعجة (Bad dreams) تسببها عن طريق الـ Tachycardia.",
+              "Churchill-Cope reflex: احتقان أوردة الرئة يحفز الـ J-receptors (juxta-capillary baroreceptors) ← تنبيه مركز التنفس.",
+              "Hering-Breuer reflex: تنبيه مبكر لمستقبلات التمدد ← Rapid, shallow breathing.",
+              "Cheyne-Stokes breathing: فترات تنفس عميق تتبادل مع توقف تنفس (Apnoea).",
+              "Acute Cardiogenic Pulmonary Oedema (APO): طوارئ — نهجان شديد مفاجئ + Frothy blood-tinged sputum (بلغم رغوي وردي).",
+              "Low Cardiac Output: Dizziness, Syncope, Cold extremities, Easy fatigue (الـ Hemoptysis ليس منها — بل هو Pulmonary congestion).",
+              "Systemic Venous Congestion: Lower limb edema + ألم في الـ Right hypochondrium (شد كبسولة الكبد).",
+              "Typical Ischemic Pain (MI): مكانه Substernal، يحفزه Exertion/Emotion، يصاحبه Sense of impending doom (بسبب Massive sympathetic response). شبيهاته: GERD, Peptic ulcer, Pneumothorax.",
+              "Embolic symptoms: جلطات تذهب للمخ (Hemiplegia) أو الكلى (Hematuria) أو الأمعاء (Acute abdomen) | Hypertension: Headache + blurring of vision.",
+              "ميكانيكية النهجان القلبي (Pathogenesis — 3 عوامل): Mechanical (↓ lung compliance, effusions, muscle fatigue) | Nervous (Hering-Breuer + Churchill-Cope) | Chemical (↓ COP + congestion → tissue hypoxia).",
+              "ميكانيكية الـ Orthopnea (3 أسباب): ↑ Venous return + ارتفاع الحجاب الحاجز بالأحشاء + إعاقة حركة عضلات التنفس.",
+              "ميكانيكية الـ PND (4 أسباب): ↑ Venous return + سحب النشاط السمبثاوي (Withdrawal of sympathetic drive) + الكوابيس (Bad dreams → Tachycardia) + انزلاق الرأس من الوسادة (ملحوظة: المنهج يذكر 2–4 ساعات في شريحة و1–2 ساعة في أخرى).",
+              "علامات الـ APO الأربعة: Sudden severe dyspnea + Frothy blood-tinged sputum + Cyanosis + Bubbling crepitations all over the chest.",
+              "أعراض Systemic Venous Congestion الإضافية: احتقان الجهاز الهضمي (Dyspepsia, constipation, distension) + استسقاء البطن (Ascites).",
+              "تفاصيل ألم القلب الإقفاري (Typical Ischemic Pain): يسمّع في الكتفين أو الكتف الأيسر وجذر الرقبة، طابعه Burning/heavy/squeezing، يرتاح فوراً بـ Rest أو Nitroglycerin، ويصاحبه تعرق وغثيان وSense of impending doom.",
+              "أسباب الحمى في مريض القلب (Fever in Cardiac Patient): Rheumatic fever, Infective endocarditis, Acute pericarditis, MI, Pulmonary infarction, Pulmonary infection."
+            ]
+          },
+          {
+            "heading": "الفحص الموضعي للقلب (Local CVS Examination)",
+            "bullets": [
+              "Apex Beat (PMI = Point of Maximum Impulse): النبضة الوحيدة الطبيعية المرئية والمحسوسة | تمثل الـ Left Ventricle | وصفها: Lowermost & outermost | مكانها: Left 5th ICS, MCL | قطرها: ≤ 2 cm (1 ICS) | مدتها الطبيعية: تنتهي سريعاً بعد نبضة الـ Carotid (< 2/3 systole).",
+              "لو الـ Apex غير محسوسة: أول خطوة لف المريض Left lateral (ورجّعه Supine لتحديد مكانها). أسباب اختفائها: Obesity, Left pleural effusion, Emphysema, Dextrocardia (القلب يمين).",
+              "Heaves / Lifts: نبضة مستمرة ترفع الأصابع ← تتحس بـ Palm (fingers flat). لو فيه Left parasternal heave ← لازم تفحص الـ Epigastric area.",
+              "Epigastric pulsations: أسبابها RVH، Aorta، Pulsatile liver (TR) — ما عدا Left Atrial Enlargement.",
+              "Thrill: اهتزاز محسوس (murmur محسوس) ← يتحس بـ Ball of the hand (distal palm).",
+              "Palpable S2: عند الـ Base (2nd ICS) | Palpable S3 & S4: بـ Light pressure عند الـ Apex أو RV area.",
+              "Auscultation: 2nd Right ICS = Aortic area | Diaphragm = High-pitched (S1, S2) | Bell = Low-pitched (S3, S4, Mitral Stenosis).",
+              "S1 = قفل الـ AV valves | S2 = قفل الـ Semilunar valves | S4 = دائماً مرضي (Always pathological).",
+              "Opening Snap = Mitral Stenosis | Ejection systolic clicks = Systemic/Pulmonary HTN | Pericardial rub = Pericarditis | Murmur داخل القلب (سبب خلقي: VSD) | Bruit خارج القلب (مثل Carotid bruit).",
+              "في Inspection للقلب: Scars (جراحات سابقة)، Pulsations، Precordial bulge (تضخم القلب منذ الطفولة مثل RV enlargement)، وDilated veins (SVC obstruction).",
+              "كل أسباب عدم الإحساس بالـ Apex beat: Overlying rib, Barrel chest (Emphysema), Obesity, Left pleural or pericardial effusion, Left pneumothorax, Dextrocardia.",
+              "أسباب الأصوات S3 و S4: صوت S3 ناتج عن Flabby ventricular wall (قد يكون طبيعياً في الشباب)، بينما S4 ناتج عن Forceful atrial contraction (دائماً مرضي).",
+              "أسباب الـ Ejection systolic clicks الكاملة: Aortic stenosis, Pulmonary stenosis, Systemic HTN, Pulmonary HTN.",
+              "أسباب الـ Cardiac Murmurs الأربعة: (1) Valvular stenosis | (2) Valvular insufficiency/regurgitation | (3) Congenital anomaly (ASD, VSD) | (4) Increased blood flow (Anemia, Thyrotoxicosis)."
+            ]
+          }
+        ],
+        "mnemonics": [
+          {
+            "title": "الفرق بين الـ Reflexes",
+            "content": "Churchill-Cope = Congestion (J-receptors) | Hering-Breuer = Hurried (Rapid, shallow breathing)"
+          },
+          {
+            "title": "أجزاء اليد في فحص القلب",
+            "content": "Heave = Palm (flat) | Thrill = Ball of hand (near wrist) | S3/S4 = Light pressure"
+          },
+          {
+            "title": "السماعة (Diaphragm vs Bell)",
+            "content": "Bell = Low (S3, S4, MS) | Diaphragm = High (S1, S2)"
+          }
+        ],
+        "tables": [
+          {
+            "title": "مقارنة أعراض القلب الأساسية",
+            "headers": [
+              "المجموعة",
+              "الأعراض المميزة"
+            ],
+            "rows": [
+              [
+                "Pulmonary Congestion",
+                "Dyspnea, Orthopnea, PND, APO (pink frothy sputum), Hemoptysis"
+              ],
+              [
+                "Systemic Venous Congestion",
+                "Lower limb edema, Right hypochondrium pain (liver capsule stretch)"
+              ],
+              [
+                "Low Cardiac Output",
+                "Dizziness, Syncope, Cold extremities, Easy fatigue"
+              ]
+            ]
+          }
+        ]
+      },
+      "mcqs": [
+        {
+          "id": "ch2_q1",
+          "refs": [
+            "Q1"
+          ],
+          "question": "Which NYHA grade describes a patient who is comfortable at rest but experiences dyspnea during ordinary activities like walking to the shops?",
+          "options": [
+            "Grade I",
+            "Grade II",
+            "Grade III",
+            "Grade IV"
+          ],
+          "correctIndex": 1,
+          "explanation": "Grade II في مقياس NYHA تعني نهجان مع المجهود العادي (Ordinary activity).",
+          "wrongReasons": {
+            "0": "Grade I تعني لا يوجد قيد على المجهود العادي.",
+            "2": "Grade III تعني نهجان مع مجهود أقل من العادي (Less than ordinary).",
+            "3": "Grade IV تعني نهجان حتى وقت الراحة (At rest)."
+          }
+        },
+        {
+          "id": "ch2_q2",
+          "refs": [
+            "Q2"
+          ],
+          "question": "A patient wakes up gasping for air 3 hours after falling asleep. This is most likely:",
+          "options": [
+            "Orthopnea",
+            "Paroxysmal Nocturnal Dyspnea (PND)",
+            "Exertional Dyspnea",
+            "Simple snoring"
+          ],
+          "correctIndex": 1,
+          "explanation": "الـ PND يوقظ المريض فجأة مختنقاً بعد 2 إلى 4 ساعات من النوم بسبب عودة السوائل للرئة.",
+          "wrongReasons": {
+            "0": "الـ Orthopnea تحدث فور الاستلقاء مسطحاً ولا تنتظر 2-4 ساعات من النوم.",
+            "2": "الـ Exertional dyspnea تحدث مع المجهود وليس أثناء النوم.",
+            "3": "الشخير البسيط لا يسبب نوبات اختناق مفاجئة بهذا الشكل."
+          }
+        },
+        {
+          "id": "ch2_q3",
+          "refs": [
+            "Q120"
+          ],
+          "question": "'Bad dreams' can cause Paroxysmal Nocturnal Dyspnea (PND) because they lead to:",
+          "options": [
+            "Withdrawal of sympathetic drive",
+            "Tachycardia",
+            "Slipping of the head from the pillow",
+            "Lowered venous return"
+          ],
+          "correctIndex": 1,
+          "explanation": "الكوابيس تسبب تسارع ضربات القلب (Tachycardia)، مما يزيد الحمل على القلب المريض ويحفز نوبة الـ PND.",
+          "wrongReasons": {
+            "0": "الكوابيس تنشط الـ Sympathetic وليس العكس.",
+            "2": "انزلاق الرأس من الوسادة عامل مستقل عن الكوابيس.",
+            "3": "انخفاض العائد الوريدي يريح القلب ولا يسبب PND."
+          }
+        },
+        {
+          "id": "ch2_q4",
+          "refs": [
+            "Q4",
+            "Q35",
+            "Q121"
+          ],
+          "question": "Orthopnea (dyspnea when lying flat, relieved by sitting up) occurs when lying flat due to:",
+          "options": [
+            "Decreased venous return",
+            "Increased venous return to the heart",
+            "Improved lung compliance",
+            "Decreased abdominal pressure"
+          ],
+          "correctIndex": 1,
+          "explanation": "الاستلقاء يلغي تأثير الجاذبية فيتدفق الدم من الساقين للقلب (Increased venous return) مسبباً احتقان الرئة، والجلوس يعكس ذلك.",
+          "wrongReasons": {
+            "0": "نقص العائد الوريدي هو ما يحدث عند الجلوس فيريح المريض.",
+            "2": "الاستلقاء يقلل كفاءة الرئة ولا يحسنها.",
+            "3": "الضغط البطني يزداد على الحجاب الحاجز عند الاستلقاء لا يقل."
+          }
+        },
+        {
+          "id": "ch2_q5",
+          "refs": [
+            "Q81",
+            "Q185"
+          ],
+          "question": "Which mechanism describes the 'Churchill-Cope reflex' in cardiac dyspnea?",
+          "options": [
+            "Pulmonary venous congestion stimulates juxta-capillary baroreceptors (J-receptors)",
+            "High blood pressure stimulates the aorta",
+            "Lack of oxygen in tissues stimulates the brain",
+            "Stretch receptors in air passages cut off inspiration early"
+          ],
+          "correctIndex": 0,
+          "explanation": "في Churchill-Cope reflex، احتقان أوردة الرئة يحفز مستقبلات J-receptors فتنبه مركز التنفس.",
+          "wrongReasons": {
+            "1": "هذا يخص Baroreceptor reflex لضغط الدم وليس Churchill-Cope.",
+            "2": "هذا عامل كيميائي (Hypoxia) وليس رد الفعل العصبي المطلوب.",
+            "3": "هذا تعريف الـ Hering-Breuer reflex وليس Churchill-Cope."
+          }
+        },
+        {
+          "id": "ch2_q6",
+          "refs": [
+            "Q82"
+          ],
+          "question": "Abnormal early stimulation of the Hering-Breuer reflex results in:",
+          "options": [
+            "Deep, slow breathing",
+            "Rapid, shallow breathing",
+            "Cheyne-Stokes respiration",
+            "Apnoea"
+          ],
+          "correctIndex": 1,
+          "explanation": "التنبيه المبكر لمستقبلات التمدد (Hering-Breuer) يقطع الشهيق مبكراً فيجعل التنفس سريعاً وسطحياً (Rapid, shallow).",
+          "wrongReasons": {
+            "0": "التنفس يصبح سطحياً وسريعاً وليس عميقاً وبطيئاً.",
+            "2": "Cheyne-Stokes نمط دوري مختلف (تنفس عميق يتبادل مع انقطاع).",
+            "3": "لا يسبب توقفاً تاماً للتنفس بل تنفساً سريعاً وسطحياً."
+          }
+        },
+        {
+          "id": "ch2_q7",
+          "refs": [
+            "Q186"
+          ],
+          "question": "'Cheyne-Stokes breathing' is best described as:",
+          "options": [
+            "Constant rapid, shallow breaths",
+            "Only difficulty breathing when lying flat",
+            "Periods of deep breathing alternating with periods of no breathing (apnoea)",
+            "Sudden gasping 2 hours after falling asleep"
+          ],
+          "correctIndex": 2,
+          "explanation": "Cheyne-Stokes تنفس دوري تتبادل فيه فترات التنفس العميق مع فترات توقف التنفس (Apnoea) في حالات فشل القلب المتقدم.",
+          "wrongReasons": {
+            "0": "هذا ينتج عن Hering-Breuer reflex.",
+            "1": "هذا تعريف الـ Orthopnea.",
+            "3": "هذا تعريف الـ PND."
+          }
+        },
+        {
+          "id": "ch2_q8",
+          "refs": [
+            "Q6",
+            "Q187"
+          ],
+          "question": "How is 'Acute Cardiogenic Pulmonary Oedema' (APO) clinically defined?",
+          "options": [
+            "Chronic dry cough",
+            "Sudden severe dyspnea with frothy blood-tinged sputum",
+            "Chest pain relieved by antacids",
+            "Pain in the right hypochondrium"
+          ],
+          "correctIndex": 1,
+          "explanation": "الـ APO حالة طوارئ تغمر فيها السوائل الحويصلات الهوائية فجأة فتسبب نهجاناً شديداً وبلغماً رغوياً مدمماً (وردي).",
+          "wrongReasons": {
+            "0": "السعال الجاف المزمن لا يصف حالة الطوارئ الحادة APO.",
+            "2": "الألم الذي يرتاح بمضادات الحموضة سببه المعدة (GERD/Ulcer).",
+            "3": "ألم الربع العلوي الأيمن سببه احتقان الكبد في فشل القلب الأيمن."
+          }
+        },
+        {
+          "id": "ch2_q9",
+          "refs": [
+            "Q3",
+            "Q126",
+            "Q127"
+          ],
+          "question": "Which symptom is NOT a typical sign of low cardiac output?",
+          "options": [
+            "Dizziness & Easy fatigue",
+            "Syncope (fainting)",
+            "Hemoptysis (coughing blood)",
+            "Coldness of extremities"
+          ],
+          "correctIndex": 2,
+          "explanation": "الـ Hemoptysis (كحة الدم) علامة على احتقان الرئة (Pulmonary congestion) وليس نقص ضخ القلب (Low cardiac output).",
+          "wrongReasons": {
+            "0": "الدوخة والإرهاق السريع علامات كلاسيكية لنقص التروية (Low output).",
+            "1": "الإغماء ناتج عن نقص الدم الواصل للمخ (Low output).",
+            "3": "برودة الأطراف ناتجة عن ضعف ضخ الدم للأطراف (Low output)."
+          }
+        },
+        {
+          "id": "ch2_q10",
+          "refs": [
+            "Q8",
+            "Q124"
+          ],
+          "question": "Lower limb edema and right hypochondrium pain in a cardiac patient are signs of systemic venous congestion. The right hypochondrium pain is caused by:",
+          "options": [
+            "Peptic ulcer",
+            "Stretching of the liver capsule due to systemic congestion",
+            "Myocardial infarction",
+            "Gallbladder stones"
+          ],
+          "correctIndex": 1,
+          "explanation": "فشل الجانب الأيمن للقلب يسبب ارتجاع الدم للكبد وتضخمه مما يشد كبسولته الحساسة (Liver capsule stretch).",
+          "wrongReasons": {
+            "0": "قرحة المعدة تسبب ألماً في الـ Epigastrium وليست بسبب احتقان القلب.",
+            "2": "الجلطة القلبية ألمها Substernal.",
+            "3": "حصوات المرارة حالة منفصلة وليست بسبب الاحتقان الوريدي القلبي."
+          }
+        },
+        {
+          "id": "ch2_q11",
+          "refs": [
+            "Q5",
+            "Q10",
+            "Q125",
+            "Q174",
+            "Q189"
+          ],
+          "question": "Typical ischemic cardiac pain (MI) is classically located ______, precipitated by ______, and associated with:",
+          "options": [
+            "Right chest; deep breathing; dry cough",
+            "Substernal; exertion or emotion; sense of impending doom",
+            "Epigastrium only; antacids; snoring",
+            "Apex only; lying flat; wheezing"
+          ],
+          "correctIndex": 1,
+          "explanation": "ألم نقص التروية القلبي يكون خلف عظمة القص (Substernal)، يحفزه المجهود أو الانفعال، ويصاحبه شعور بالهلاك الوشيك (Sense of impending doom) بسبب استجابة سمبثاوية عنيفة.",
+          "wrongReasons": {
+            "0": "الألم القلبي ليس في الجانب الأيمن ولا يحفزه النفس العميق.",
+            "2": "ليس مقتصراً على فم المعدة ولا يرتاح بمضادات الحموضة.",
+            "3": "ليس محصوراً في قمة القلب فقط ولا يسببه الاستلقاء."
+          }
+        },
+        {
+          "id": "ch2_q12",
+          "refs": [
+            "Q9"
+          ],
+          "question": "Which non-cardiac condition can mimic cardiac chest pain?",
+          "options": [
+            "Esophageal reflux",
+            "Peptic ulcer",
+            "Pneumothorax",
+            "All of the above"
+          ],
+          "correctIndex": 3,
+          "explanation": "المريء والمعدة والرئة تشترك في مسارات عصبية مع القلب، لذا قد تشبه آلامها ألم القلب تماماً.",
+          "wrongReasons": {
+            "0": "صحيحة لكن ليست الوحيدة.",
+            "1": "صحيحة لكن ليست الوحيدة.",
+            "2": "صحيحة لكن ليست الوحيدة."
+          }
+        },
+        {
+          "id": "ch2_q13",
+          "refs": [
+            "Q7"
+          ],
+          "question": "Palpitations are defined as:",
+          "options": [
+            "Pain in the chest",
+            "Unpleasant awareness of forceful or rapid heartbeats",
+            "Difficulty breathing at night",
+            "Swelling of the lower limbs"
+          ],
+          "correctIndex": 1,
+          "explanation": "الخفقان (Palpitations) هو الإحساس غير المريح بضربات قلب سريعة أو قوية.",
+          "wrongReasons": {
+            "0": "هذا ألم الصدر (Chest pain/Angina).",
+            "2": "هذا الـ PND.",
+            "3": "هذا الـ Edema."
+          }
+        },
+        {
+          "id": "ch2_q14",
+          "refs": [
+            "Q122",
+            "Q188"
+          ],
+          "question": "'Embolic symptoms' in a cardiac patient (blood clots traveling from the heart) may present as:",
+          "options": [
+            "Cold hands only",
+            "Hemiplegia, hematuria, or acute abdomen",
+            "Headache and blurred vision",
+            "Fever and chills only"
+          ],
+          "correctIndex": 1,
+          "explanation": "الجلطات المنطلقة من القلب قد تسد شرايين المخ (Hemiplegia) أو الكلى (Hematuria) أو الأمعاء (Acute abdomen).",
+          "wrongReasons": {
+            "0": "برودة اليدين علامة على Low cardiac output.",
+            "2": "الصداع وزغللة العين علامات ارتفاع ضغط الدم (Hypertension).",
+            "3": "الحمى والرعشة علامات عدوى مثل Infective endocarditis."
+          }
+        },
+        {
+          "id": "ch2_q15",
+          "refs": [
+            "Q123"
+          ],
+          "question": "Headache and blurring of vision in a cardiac patient are symptoms suggestive of:",
+          "options": [
+            "Low cardiac output",
+            "Hypertension",
+            "Systemic venous congestion",
+            "Pulmonary congestion"
+          ],
+          "correctIndex": 1,
+          "explanation": "ارتفاع ضغط الدم الشديد يظهر في صورة صداع وزغللة في الرؤية.",
+          "wrongReasons": {
+            "0": "نقص الضخ يسبب دوخة وإغماء وليس زغللة ضغط مرتفع.",
+            "2": "الاحتقان الوريدي يسبب تورم الساقين وألم الكبد.",
+            "3": "احتقان الرئة يسبب نهجاناً وكحة دم."
+          }
+        },
+        {
+          "id": "ch2_q16",
+          "refs": [
+            "Q11",
+            "Q12",
+            "Q23",
+            "Q128",
+            "Q129",
+            "Q193"
+          ],
+          "question": "Regarding the normal Apex Beat (PMI = Point of Maximum Impulse), which statement is completely CORRECT?",
+          "options": [
+            "Represents RV; located at Right 2nd ICS; diameter > 3 cm",
+            "Only normal visible/palpable pulsation; represents LV; lowermost & outermost at Left 5th ICS MCL; diameter ≤ 2 cm",
+            "Represents Left Atrium; located at Left 2nd ICS; across 3 ribs",
+            "Located at Left 4th ICS sternal border; not measurable"
+          ],
+          "correctIndex": 1,
+          "explanation": "الـ Apex beat (PMI) هي النبضة الطبيعية الوحيدة، تمثل الـ Left Ventricle، أخفض وأبعد نقطة للخارج عند Left 5th ICS MCL، وقطرها الطبيعي ≤ 2 سم.",
+          "wrongReasons": {
+            "0": "تمثل البطين الأيسر (LV) وليس الأيمن، ومكانها 5th ICS وليس 2nd ICS.",
+            "2": "الأذين الأيسر خلفي ولا يصنع الـ Apex beat.",
+            "3": "مكانها الطبيعي عند خط منتصف الترقوة (MCL) في المسافة الخامسة اليسرى."
+          }
+        },
+        {
+          "id": "ch2_q17",
+          "refs": [
+            "Q83",
+            "Q194"
+          ],
+          "question": "When comparing the normal apex beat to the carotid pulse, the apical impulse should:",
+          "options": [
+            "Last longer than the carotid pulse",
+            "Finish quickly after the carotid impulse (< 2/3 of systole)",
+            "Occur halfway through diastole",
+            "Occur before the carotid pulse starts"
+          ],
+          "correctIndex": 1,
+          "explanation": "المدة الطبيعية للـ Apex beat قصيرة (أقل من ثلثي الانقباض) فتنتهي سريعاً بعد نبضة الـ Carotid؛ أما استمرارها لفترة أطول فمرضي (Sustained).",
+          "wrongReasons": {
+            "0": "استمرارها لفترة أطول يعني Sustained apex (مثل LVH).",
+            "2": "الـ Apex beat تحدث أثناء الانقباض (Systole) وليس الانبساط.",
+            "3": "هي متزامنة مع بداية الانقباض وتنتهي سريعاً بعد نبضة الـ Carotid."
+          }
+        },
+        {
+          "id": "ch2_q18",
+          "refs": [
+            "Q16"
+          ],
+          "question": "If you cannot feel the apex beat, what is the FIRST thing you should do?",
+          "options": [
+            "Diagnose Dextrocardia",
+            "Turn the patient to the left lateral position",
+            "Use the bell of the stethoscope",
+            "Press harder with your fingertips"
+          ],
+          "correctIndex": 1,
+          "explanation": "لف المريض على جانبه الأيسر (Left lateral) يقرب القلب من جدار الصدر؛ مع تذكر إرجاعه للاستلقاء (Supine) لتحديد مكانها بدقة.",
+          "wrongReasons": {
+            "0": "لا تشخص Dextrocardia قبل تجربة وضعية Left lateral وفحص الجانب الأيمن.",
+            "2": "السماعة للـ Auscultation وليس للإحساس بالنبضة (Palpation).",
+            "3": "الضغط العنيف لا يفيد بقدر تقريب القلب بوضعية Left lateral."
+          }
+        },
+        {
+          "id": "ch2_q19",
+          "refs": [
+            "Q17",
+            "Q71",
+            "Q138"
+          ],
+          "question": "Which of the following is a cause of an impalpable apex beat on the left side?",
+          "options": [
+            "Obesity",
+            "Left-sided pleural effusion",
+            "Emphysema (Barrel chest) or Dextrocardia (apex on the right)",
+            "All of the above"
+          ],
+          "correctIndex": 3,
+          "explanation": "أي عازل بين القلب ويدك (دهون، سوائل، هواء) يخفي الـ Apex، وكذلك في Dextrocardia يكون القلب والـ Apex على الجانب الأيمن.",
+          "wrongReasons": {
+            "0": "صحيحة لكن ليست السبب الوحيد.",
+            "1": "صحيحة لكن ليست السبب الوحيد.",
+            "2": "صحيحة لكن ليست السبب الوحيد."
+          }
+        },
+        {
+          "id": "ch2_q20",
+          "refs": [
+            "Q13",
+            "Q131",
+            "Q133"
+          ],
+          "question": "A 'heave or lift' is a sustained impulse that lifts your fingers. How do you palpate it, and what other area must you palpate if found in the left parasternal area?",
+          "options": [
+            "Fingertips; palpate the neck",
+            "The palm (with fingers flat); palpate the epigastric area",
+            "Ball of the hand; palpate the back",
+            "Back of the hand; palpate the right arm"
+          ],
+          "correctIndex": 1,
+          "explanation": "نحس الـ Heaves براحة اليد (Palm with fingers flat)، وإذا وجدت Left parasternal heave (تضخم RV) يجب فحص الـ Epigastric area أيضاً.",
+          "wrongReasons": {
+            "0": "أطراف الأصابع لتحديد موضع الـ Apex وليس الـ Heaves.",
+            "2": "Ball of the hand تُستخدم للـ Thrills وليس الـ Heaves.",
+            "3": "ظهر اليد يُستخدم لقياس درجة الحرارة وليس الـ Heaves."
+          }
+        },
+        {
+          "id": "ch2_q21",
+          "refs": [
+            "Q84"
+          ],
+          "question": "Epigastric pulsations can be caused by all of the following EXCEPT:",
+          "options": [
+            "Right Ventricular Hypertrophy (RVH)",
+            "Aortic pulsations",
+            "Left Atrial Enlargement",
+            "Pulsatile liver in Tricuspid Regurgitation"
+          ],
+          "correctIndex": 2,
+          "explanation": "الأذين الأيسر (Left Atrium) يقع في الخلف (Posterior) فلا يمكن أن يسبب نبضات في الـ Epigastrium.",
+          "wrongReasons": {
+            "0": "تضخم البطين الأيمن يسبب نبضات واضحة في الـ Epigastrium.",
+            "1": "الأورطى البطني يسبب نبضات في الـ Epigastrium.",
+            "3": "الكبد النابض في ارتجاع الصمام ثلاثي الشرفات يسبب نبضات هناك."
+          }
+        },
+        {
+          "id": "ch2_q22",
+          "refs": [
+            "Q14",
+            "Q25",
+            "Q132"
+          ],
+          "question": "What is a 'thrill' and which part of the hand is used to palpate it?",
+          "options": [
+            "Fast heartbeat; tips of fingers",
+            "Palpable vibration from turbulent blood flow; ball of the hand (distal palm)",
+            "Visible scar; back of the hand",
+            "Sound heard by stethoscope; thumb"
+          ],
+          "correctIndex": 1,
+          "explanation": "الـ Thrill هو لغط محسوس (اهتزاز ناتج عن اضطراب تدفق الدم)، وأكثر منطقة حساسة له هي Ball of the hand (distal palm).",
+          "wrongReasons": {
+            "0": "أطراف الأصابع أقل حساسية للاهتزازات عالية التردد مقارنة بـ Ball of the hand.",
+            "2": "الـ Thrill اهتزاز وليس ندبة.",
+            "3": "الـ Thrill يُحس باليد وليس بالسماعة (المسموع اسمه Murmur)."
+          }
+        },
+        {
+          "id": "ch2_q23",
+          "refs": [
+            "Q85",
+            "Q87",
+            "Q191"
+          ],
+          "question": "Where is a palpable S2 best felt, and how do you palpate pathological S3 and S4?",
+          "options": [
+            "S2 at apex; S3/S4 with heavy palm pressure",
+            "S2 at the base of the heart (2nd ICS); S3/S4 with light pressure on apex (left) or RV area (right)",
+            "S2 in epigastrium; S3/S4 while standing",
+            "S2 at mid-axillary line; S3/S4 over sternal notch"
+          ],
+          "correctIndex": 1,
+          "explanation": "S2 ناتج عن الصمامات الهلالية عند قاعدة القلب (2nd ICS)، بينما S3 و S4 ترددها منخفض فتحتاج ضغطاً خفيفاً (Light pressure) على الـ Apex أو منطقة RV.",
+          "wrongReasons": {
+            "0": "الضغط الثقيل يضيع الإحساس بأصوات S3/S4 منخفضة التردد، وS2 يُحس عند القاعدة.",
+            "2": "ليس في الـ Epigastrium ولا أثناء الوقوف.",
+            "3": "مواقع تشريحية خاطئة تماماً."
+          }
+        },
+        {
+          "id": "ch2_q24",
+          "refs": [
+            "Q18",
+            "Q134"
+          ],
+          "question": "The 'Diaphragm' vs 'Bell' of the stethoscope:",
+          "options": [
+            "Diaphragm for low-pitched (S3, S4); Bell for high-pitched (S1, S2)",
+            "Diaphragm for high-pitched sounds (S1, S2); Bell (applied lightly) for low-pitched sounds (S3, S4, Mitral Stenosis)",
+            "Bell for thrills; Diaphragm for pericardial rubs only",
+            "Both hear the exact same frequencies"
+          ],
+          "correctIndex": 1,
+          "explanation": "الـ Diaphragm للأصوات عالية التردد (S1, S2)، والـ Bell بضغط خفيف للأصوات منخفضة التردد (S3, S4 ولغط ضيق الصمام الميترالي).",
+          "wrongReasons": {
+            "0": "معكوسة تماماً.",
+            "2": "الـ Thrills تُحس باليد لا بالسماعة.",
+            "3": "لكل وجه في السماعة نطاق تردد مخصص."
+          }
+        },
+        {
+          "id": "ch2_q25",
+          "refs": [
+            "Q15",
+            "Q24",
+            "Q77",
+            "Q135"
+          ],
+          "question": "Which heart sound is ALWAYS pathological, and what causes S1 and S2?",
+          "options": [
+            "S3 is always pathological; S1 = Semilunar closure, S2 = AV closure",
+            "S4 is always pathological; S1 = AV valve closure, S2 = Semilunar valve closure",
+            "S1 is always pathological; S2 = Atrial contraction",
+            "S2 is always pathological; S1 = Aortic opening"
+          ],
+          "correctIndex": 1,
+          "explanation": "S4 دائماً مرضي (يشير لبطين متيبس)، بينما S3 قد يكون طبيعياً في الشباب. S1 من قفل الصمامات الأذينية البطينية (AV)، وS2 من قفل الهلالية (Semilunar).",
+          "wrongReasons": {
+            "0": "S3 قد يكون طبيعياً في الشباب، كما أن سببي S1 و S2 معكوسان.",
+            "2": "S1 طبيعي تماماً.",
+            "3": "S2 طبيعي تماماً."
+          }
+        },
+        {
+          "id": "ch2_q26",
+          "refs": [
+            "Q22"
+          ],
+          "question": "The 2nd Right Intercostal Space is known as the:",
+          "options": [
+            "Aortic area",
+            "Pulmonary area",
+            "Mitral area",
+            "Tricuspid area"
+          ],
+          "correctIndex": 0,
+          "explanation": "المسافة الوربية الثانية اليمنى (2nd Right ICS) هي منطقة سماع الصمام الأورطي (Aortic area).",
+          "wrongReasons": {
+            "1": "الـ Pulmonary area تقع في الـ 2nd Left ICS.",
+            "2": "الـ Mitral area تقع عند الـ Apex (Left 5th ICS MCL).",
+            "3": "الـ Tricuspid area تقع عند Left lower sternal border."
+          }
+        },
+        {
+          "id": "ch2_q27",
+          "refs": [
+            "Q19",
+            "Q21",
+            "Q86",
+            "Q192",
+            "Q195"
+          ],
+          "question": "Match each additional heart sound to its classic diagnosis: Opening Snap / Ejection Systolic Click / Pericardial Rub:",
+          "options": [
+            "Aortic stenosis / Mitral stenosis / Heart failure",
+            "Mitral stenosis / Systemic or Pulmonary Hypertension / Pericarditis",
+            "Pericarditis / ASD / Hypertension",
+            "Heart failure / Pericardial effusion / Valvular stenosis"
+          ],
+          "correctIndex": 1,
+          "explanation": "Opening snap = ضيق الصمام الميترالي (MS) | Ejection systolic clicks = ارتفاع الضغط الجهازي أو الرئوي (HTN) | Pericardial rub = التهاب التامور (Pericarditis).",
+          "wrongReasons": {
+            "0": "الترتيب خاطئ؛ الـ Opening snap خاص بالميترالي والـ Rub خاص بالتهاب التامور.",
+            "2": "توزيع خاطئ للأصوات.",
+            "3": "توزيع خاطئ للأصوات."
+          }
+        },
+        {
+          "id": "ch2_q28",
+          "refs": [
+            "Q20",
+            "Q136",
+            "Q137"
+          ],
+          "question": "Turbulence outside the heart is called a ______, and a 'Congenital Anomaly' cause of a heart murmur is:",
+          "options": [
+            "Thrill; Anemia",
+            "Click; Mitral Stenosis",
+            "Bruit; Ventricular Septal Defect (VSD)",
+            "Rub; Aortic Regurgitation"
+          ],
+          "correctIndex": 2,
+          "explanation": "اضطراب الدم خارج القلب يُسمى Bruit (مثل Carotid bruit)، ومن الأسباب الخلقية للغط القلب وجود ثقب بين البطينين (VSD).",
+          "wrongReasons": {
+            "0": "الـ Thrill اهتزاز محسوس باليد، والأنيميا سبب وظيفي غير خلقي.",
+            "1": "الـ Click صوت انفتاح صمام، وضيق الميترالي غالباً مكتسب (روماتيزمي).",
+            "3": "الـ Rub صوت احتكاك التهابي."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": "Respiratory System",
+      "arabicTitle": "الفصل الثالث: الجهاز التنفسي (الأعراض والفحص الموضعي)",
+      "coverageRefs": "Q26-Q50, Q73-Q76, Q78, Q88-Q94, Q105, Q109, Q139-Q150, Q175-Q180, Q196, Q197, Q200-Q208 (100% incl. Q92)",
+      "studyGuide": {
+        "keyPoints": [
+          {
+            "heading": "أعراض الصدر والتاريخ المرضي (Respiratory History)",
+            "bullets": [
+              "Dyspnea: إحساس غير مريح بالتنفس. سبب Miscellaneous مهم: Anemia.",
+              "Hemoptysis: دم مع الكحة من الجهاز التنفسي (الفرق عن Hematemesis = قيء دموي من المعدة).",
+              "تحليل البلغم (Expectoration): Amount, Color, Odor, Posture, Diurnal variation, Frequency — ولا يشمل وجود bubbles.",
+              "Dry hacking cough: في بدايات Heart failure أو Viral infection.",
+              "Toxic symptoms: فقدان الوزن والشهية (TB أو أورام).",
+              "Mediastinal symptoms: بحة صوت (Hoarseness)، صعوبة بلع (Dysphagia)، وانسداد الوريد الأجوف العلوي (SVC obstruction: تورم واحمرار الوجه Facial suffusion + أوردة بارزة على الصدر).",
+              "أهم عادة: Smoking | أهم دواء نسأل عنه في الصدر: Corticosteroids (لأنها تخفي أعراض الالتهاب والعدوى)."
+            ]
+          },
+          {
+            "heading": "الفحص الموضعي للصدر (Inspection, Percussion & Auscultation)",
+            "bullets": [
+              "Inspection: ننظر Tangentially من طرف السرير (Foot of bed) لمقارنة الحركة والتماثل والشكل. الجانب المريض = الأقل حركة (Less mobile side). Working ala nasi = علامة Respiratory distress.",
+              "أشكال الصدر: الطبيعي Elliptical (AP < Transverse) | Barrel chest = Emphysema/COPD | Pectus Excavatum = غائر (Funnel) | Pectus Carinatum = بارز (Pigeon) | Kyphosis = تحدب الظهر للأمام.",
+              "الزاوية تحت الضلعية (Subcostal angle): طبيعياً 70–110° (تتسع في Emphysema).",
+              "المناطق: Mammary area (فوق الثدي) | Suprascapular area (فوق شوكة لوح الكتف في الظهر).",
+              "تقنية الـ Percussion: نضرب على الـ Distal Interphalangeal (DIP) joint للإصبع الملامس للصدر.",
+              "Angle of Louis: مقابل للضلع الثاني (2nd rib) وتحته مباشرة 2nd ICS.",
+              "Kronig's Isthmus: شريط رنين فوق الكتف يمثل Lung apex؛ حده الجانبي خط يصل بين medial 2/3 of clavicle و lateral 2/3 of scapular spine.",
+              "Traube's Area: أسفل يسار الصدر، طبيعياً Tympanic (هواء المعدة). يصبح Dull في: Splenomegaly, Full stomach, Left pleural effusion (وليس Splenectomy).",
+              "Tidal Percussion: على الـ Right MCL لتحديد Upper liver border وحركته (يتحول من Dull إلى Resonant مع الشهيق العميق).",
+              "Bare Area of Heart: في 4th/5th ICS left parasternal line، طبيعياً Dull.",
+              "أصوات الـ Percussion: Dull = Pneumonia/Effusion | Stony Dull = Pleural Effusion | Hyper-resonant = Pneumothorax أو Emphysema.",
+              "TVF (باليد والمريض يقول 99 أو 44) يقابلها بالسماعة Vocal Resonance.",
+              "أصوات التنفس: Vesicular (ناعم على الأطراف) | Bronchial (خشن + Silent interval + زفير أعلى، طبيعي فوق Trachea/substernal notch) | Bronchovesicular (متوسط فوق الشعب الكبيرة).",
+              "الأصوات المضافة: Crepitations/Crackles = Inspiratory (Parenchymal) | Rhonchi/Wheezes = Expiratory (Airway) | Pleural rub = التهاب الغشاء البلوري (احتكاك جلد).",
+              "مناطق الصدر الـ 9: أمامية (Supraclavicular, Infraclavicular, Mammary, Inframammary) | جانبية (Upper & Lower axillary) | خلفية (Suprascapular, Interscapular upper/lower, Infrascapular).",
+              "قواعد الـ Percussion (خفيف vs ثقيل): الحركة من الرسغ (Wrist) ونطرق مرتين على مفصل DIP. Light percussion للـ Intercostal spaces وBare area وTraube's area | Heavy percussion للـ Tidal percussion (الكبد) وKronig's isthmus.",
+              "كل أسباب Dullness في Traube's space: Gastric cancer, Full stomach, Splenomegaly, Left pleural effusion, Massive pericardial effusion — ما عدا Splenectomy.",
+              "فخ Palpation vs Auscultation: باللمس (Palpation) نفحص Respiratory movements, Pulsations, TVF فقط — أما الـ Adventitious sounds والـ Vocal resonance فبالسماعة (Auscultation).",
+              "تقنية الـ Auscultation: المريض مسترخٍ ويتنفس بشكل طبيعي وفمه مفتوح (Mouth open)، نقارن الجانبين ونسمع دورة تنفس كاملة على الأقل في كل مكان. Bronchovesicular يُسمع طبيعياً في 1st & 2nd ICS من الأمام وبين لوحي الكتف من الخلف."
+            ]
+          }
+        ],
+        "mnemonics": [
+          {
+            "title": "أشكال تشوهات الصدر",
+            "content": "Excavatum = Excavated hole (غائر/Funnel) | Carinatum = Pigeon (بارز للخارج)"
+          },
+          {
+            "title": "الأصوات المضافة في الصدر",
+            "content": "Crepitations = Inspiratory (سوائل في الحويصلات) | Rhonchi/Wheezes = Expiratory (ضيق في الشعب)"
+          }
+        ],
+        "tables": [
+          {
+            "title": "ملخص علامات الـ Percussion الذهبية",
+            "headers": [
+              "المكان / الصوت",
+              "الطبيعي أو الدلالة"
+            ],
+            "rows": [
+              [
+                "Angle of Louis",
+                "مقابل 2nd rib وتحته 2nd ICS"
+              ],
+              [
+                "Kronig's Isthmus",
+                "Resonant (Lung apex فوق الكتف)"
+              ],
+              [
+                "Traube's Space",
+                "Tympanic (يصبح Dull مع Splenomegaly / Full stomach / Left effusion)"
+              ],
+              [
+                "Bare Area of Heart",
+                "Dull (4th/5th ICS left parasternal)"
+              ],
+              [
+                "Stony Dullness",
+                "Pleural Effusion"
+              ],
+              [
+                "Hyper-resonance",
+                "Pneumothorax أو Emphysema"
+              ]
+            ]
+          }
+        ]
+      },
+      "mcqs": [
+        {
+          "id": "ch3_q1",
+          "refs": [
+            "Q26",
+            "Q31"
+          ],
+          "question": "Dyspnea is defined as ______, and a 'Miscellaneous' (non-cardiac, non-pulmonary) cause of it is:",
+          "options": [
+            "Pain while breathing; COPD",
+            "Abnormally uncomfortable awareness of breathing; Anemia",
+            "Rapid breathing only; Pneumonia",
+            "Coughing with phlegm; Heart failure"
+          ],
+          "correctIndex": 1,
+          "explanation": "الـ Dyspnea هي الإحساس غير المريح بالتنفس، والأنيميا سبب متنوع (Miscellaneous) لأن القلب والرئة سليمين لكن لا توجد كرات دم كافية لحمل الأكسجين.",
+          "wrongReasons": {
+            "0": "الألم أثناء التنفس هو Pleuritic pain، والـ COPD سبب رئوي.",
+            "2": "التنفس السريع فقط اسمه Tachypnea، والالتهاب الرئوي سبب رئوي.",
+            "3": "فشل القلب سبب قلبي وليس Miscellaneous."
+          }
+        },
+        {
+          "id": "ch3_q2",
+          "refs": [
+            "Q27"
+          ],
+          "question": "'Hemoptysis' refers to blood coming from the:",
+          "options": [
+            "Stomach (vomited)",
+            "Respiratory tract (coughed)",
+            "Nose (dripped)",
+            "Bowel (rectal)"
+          ],
+          "correctIndex": 1,
+          "explanation": "الـ Hemoptysis هو خروج دم مع السعال من الجهاز التنفسي.",
+          "wrongReasons": {
+            "0": "الدم المقيأ من المعدة يسمى Hematemesis.",
+            "2": "نزيف الأنف يسمى Epistaxis.",
+            "3": "الدم من الشرج يسمى Hematochezia أو Melena."
+          }
+        },
+        {
+          "id": "ch3_q3",
+          "refs": [
+            "Q29",
+            "Q196"
+          ],
+          "question": "When analyzing expectoration (sputum), which factor is NOT listed as a required analysis point?",
+          "options": [
+            "Relation to posture and amount",
+            "Color and odor",
+            "Diurnal variation and frequency",
+            "The presence of bubbles"
+          ],
+          "correctIndex": 3,
+          "explanation": "المطلوب في تحليل البلغم: الكمية، اللون، الرائحة، التغير اليومي (Diurnal)، التكرار، وعلاقته بالوضعية — وليس وجود فقاعات.",
+          "wrongReasons": {
+            "0": "الكمية وعلاقته بالوضعية (مثل Bronchiectasis) مطلوبة.",
+            "1": "اللون والرائحة (مثل خراج الرئة) مطلوبة.",
+            "2": "التغير اليومي والتكرار من النقاط الأساسية المطلوبة."
+          }
+        },
+        {
+          "id": "ch3_q4",
+          "refs": [
+            "Q32"
+          ],
+          "question": "A dry, hacking cough is often associated with:",
+          "options": [
+            "Bronchiectasis",
+            "Early heart failure or viral infection",
+            "Lung abscess",
+            "Chronic bronchitis"
+          ],
+          "correctIndex": 1,
+          "explanation": "الكحة الجافة (بدون بلغم) مميزة لبدايات فشل القلب أو العدوى الفيروسية.",
+          "wrongReasons": {
+            "0": "Bronchiectasis يتميز ببلغم غزير جداً.",
+            "2": "خراج الرئة يسبب بلغماً صديدياً كريه الرائحة.",
+            "3": "التهاب الشعب المزمن يتميز بسعال منتج للبلغم."
+          }
+        },
+        {
+          "id": "ch3_q5",
+          "refs": [
+            "Q30"
+          ],
+          "question": "'Toxic symptoms' in a respiratory patient include:",
+          "options": [
+            "Cough and wheeze",
+            "Loss of weight and appetite",
+            "Hemoptysis and chest pain",
+            "Blue lips and fingers"
+          ],
+          "correctIndex": 1,
+          "explanation": "الأعراض السمية (فقدان الوزن والشهية) تشير لعدوى مزمنة مثل الدرن (TB) أو أورام.",
+          "wrongReasons": {
+            "0": "أعراض موضعية في الشعب الهوائية.",
+            "2": "أعراض صدرية موضعية وليست سمية عامة.",
+            "3": "هذا تعريف الزرقة (Cyanosis)."
+          }
+        },
+        {
+          "id": "ch3_q6",
+          "refs": [
+            "Q33",
+            "Q105",
+            "Q109",
+            "Q197"
+          ],
+          "question": "Mediastinal symptoms include hoarseness, dysphagia, and facial suffusion (swelling) with dilated chest veins. The latter specifically indicates:",
+          "options": [
+            "Heart failure",
+            "Superior Vena Cava (SVC) obstruction",
+            "Asthma",
+            "Pneumonia"
+          ],
+          "correctIndex": 1,
+          "explanation": "انسداد الوريد الأجوف العلوي (SVC) بكتلة في المنصف (Mediastinum) يمنع تصريف الدم من الرأس فيتورم الوجه وتتوسع أوردة الصدر.",
+          "wrongReasons": {
+            "0": "فشل القلب يسبب تورماً في الساقين وليس احتقاناً معزولاً في الوجه مع أوردة صدر بارزة.",
+            "2": "الربو يسبب ضيقاً في الشعب وتزييقاً (Wheezing).",
+            "3": "الالتهاب الرئوي لا يسبب انسداد SVC."
+          }
+        },
+        {
+          "id": "ch3_q7",
+          "refs": [
+            "Q34",
+            "Q200"
+          ],
+          "question": "Which habit is of highest importance in respiratory history, and which drug must you ask about because it suppresses/masks symptoms?",
+          "options": [
+            "Spicy food; Insulin",
+            "Smoking; Corticosteroids",
+            "Playing sports; Vitamins",
+            "Drinking water; Statins"
+          ],
+          "correctIndex": 1,
+          "explanation": "التدخين هو عامل الخطر الأول لأمراض الصدر، والكورتيزون (Corticosteroids) يثبط الالتهاب فيخفي أعراض أمراض خطيرة.",
+          "wrongReasons": {
+            "0": "الطعام الحار والإنسولين ليسا المقصودين.",
+            "2": "الرياضة والفيتامينات لا تخفي أعراض الصدر.",
+            "3": "الماء والستاتين غير مرتبطين بإخفاء أعراض الصدر."
+          }
+        },
+        {
+          "id": "ch3_q8",
+          "refs": [
+            "Q93",
+            "Q139"
+          ],
+          "question": "When inspecting the chest 'tangentially' from the foot of the bed, you compare ______, and the 'diseased' side is the:",
+          "options": [
+            "Skin color; more mobile side",
+            "Movement, symmetry, and shape; less mobile side",
+            "Heart rate; side with more hair",
+            "Tracheal position; side with higher subcostal angle"
+          ],
+          "correctIndex": 1,
+          "explanation": "النظر من طرف السرير يقارن الحركة والتماثل والشكل، والجانب المصاب بالمرض (سوائل، هواء، انكماش) هو دائماً الأقل حركة (Less mobile).",
+          "wrongReasons": {
+            "0": "الجانب السليم هو الأكثر حركة وليس المريض.",
+            "2": "ليست علامة إكلينيكية للفحص من طرف السرير.",
+            "3": "موضع القصبة الهوائية يُفحص باللمس (Palpation) من الرقبة."
+          }
+        },
+        {
+          "id": "ch3_q9",
+          "refs": [
+            "Q180"
+          ],
+          "question": "What is the significance of 'working ala nasi' (flaring nostrils)?",
+          "options": [
+            "A sign of being happy",
+            "A sign of respiratory distress",
+            "A normal finding in children",
+            "A sign of a heart murmur"
+          ],
+          "correctIndex": 1,
+          "explanation": "اتساع فتحتي الأنف مع التنفس (Working ala nasi) علامة واضحة على صعوبة التنفس (Respiratory distress).",
+          "wrongReasons": {
+            "0": "لا علاقة لها بالحالة المزاجية.",
+            "2": "علامة مرضية تدل على ضيق التنفس حتى في الأطفال.",
+            "3": "ليست علامة للغط القلب."
+          }
+        },
+        {
+          "id": "ch3_q10",
+          "refs": [
+            "Q36",
+            "Q37",
+            "Q140"
+          ],
+          "question": "The normal chest shape (AP diameter < transverse diameter) is ______, while a 'Barrel Chest' (increased AP diameter) indicates:",
+          "options": [
+            "Circular; Pneumonia",
+            "Elliptical; Chronic obstructive lung disease (Emphysema)",
+            "Sunken; Scoliosis",
+            "Pigeon-shaped; Heart attack"
+          ],
+          "correctIndex": 1,
+          "explanation": "الصدر الطبيعي بيضاوي (Elliptical) أعرض مما هو عميق، أما الصدر البرميلي (Barrel) فيحدث بسبب احتباس الهواء في الـ Emphysema/COPD.",
+          "wrongReasons": {
+            "0": "الدائري هو البرميلي المرضي وليس الطبيعي.",
+            "2": "الغائر هو Pectus excavatum.",
+            "3": "صدر الحمامة هو Pectus carinatum."
+          }
+        },
+        {
+          "id": "ch3_q11",
+          "refs": [
+            "Q38",
+            "Q76",
+            "Q141",
+            "Q175"
+          ],
+          "question": "Match Pectus Excavatum / Pectus Carinatum / Kyphosis:",
+          "options": [
+            "Pigeon chest / Funnel chest / Lateral curvature",
+            "Funnel chest (sunken sternum) / Pigeon chest (protruding sternum) / Forward rounding of the back (hunchback)",
+            "Barrel chest / Flat chest / Straight spine",
+            "Curved spine / Sunken chest / Pigeon chest"
+          ],
+          "correctIndex": 1,
+          "explanation": "Excavatum = غائر (Funnel)، Carinatum = بارز (Pigeon)، وKyphosis = تحدب الظهر للأمام (Hunchback).",
+          "wrongReasons": {
+            "0": "معكوسة بين Excavatum و Carinatum، والانحناء الجانبي اسمه Scoliosis.",
+            "2": "تعاريف خاطئة للتشوهات.",
+            "3": "توزيع خاطئ للمصطلحات."
+          }
+        },
+        {
+          "id": "ch3_q12",
+          "refs": [
+            "Q39",
+            "Q142",
+            "Q201"
+          ],
+          "question": "What is the normal range of the Subcostal Angle (formed by ribs at bottom of sternum)?",
+          "options": [
+            "30–50 degrees",
+            "70–110 degrees",
+            "150–180 degrees",
+            "Exactly 90 degrees only"
+          ],
+          "correctIndex": 1,
+          "explanation": "الزاوية تحت الضلعية طبيعياً بين 70 و 110 درجة، وتتسع في حالات انتفاخ الرئة (Emphysema).",
+          "wrongReasons": {
+            "0": "أضيق من المعدل الطبيعي.",
+            "2": "واسعة جداً (مرضية).",
+            "3": "الطبيعي هو مدى (70–110) وليس 90 درجة فقط."
+          }
+        },
+        {
+          "id": "ch3_q13",
+          "refs": [
+            "Q177",
+            "Q178"
+          ],
+          "question": "Where are the 'Mammary Area' and 'Suprascapular Area' located?",
+          "options": [
+            "Above clavicle / Under the ribs",
+            "Over the breast tissue / Above the spine of the scapula on the back",
+            "In the axilla / In the front of the chest",
+            "Between scapulae / Under the armpit"
+          ],
+          "correctIndex": 1,
+          "explanation": "الـ Mammary area فوق نسيج الثدي (أمامي)، والـ Suprascapular area فوق شوكة لوح الكتف (خلفي).",
+          "wrongReasons": {
+            "0": "فوق الترقوة هي Supraclavicular area.",
+            "2": "الـ Suprascapular منطقة خلفية وليست أمامية.",
+            "3": "بين لوحي الكتف هي Interscapular area."
+          }
+        },
+        {
+          "id": "ch3_q14",
+          "refs": [
+            "Q48",
+            "Q74",
+            "Q88",
+            "Q130",
+            "Q190"
+          ],
+          "question": "The 'Angle of Louis' (sternal angle) is opposite which rib, and identifies which intercostal space directly below it?",
+          "options": [
+            "1st rib / 1st ICS",
+            "2nd rib / 2nd ICS",
+            "4th rib / 4th ICS",
+            "5th rib / 5th ICS"
+          ],
+          "correctIndex": 1,
+          "explanation": "زاوية لويس (Angle of Louis) تقابل الضلع الثاني (2nd rib)، وتحته مباشرة تقع المسافة الوربية الثانية (2nd ICS) وهي نقطة البداية للعد.",
+          "wrongReasons": {
+            "0": "الضلع الأول يقع أسفل الترقوة وليس عند زاوية لويس.",
+            "2": "المسافة الرابعة تُعد نزولاً بعد الثانية.",
+            "3": "المسافة الخامسة مكان الـ Apex وتُعد نزولاً من الثانية."
+          }
+        },
+        {
+          "id": "ch3_q15",
+          "refs": [
+            "Q203"
+          ],
+          "question": "Which part of the finger do you strike during chest percussion?",
+          "options": [
+            "The base of the finger",
+            "The distal interphalangeal (DIP) joint (near the nail)",
+            "The fingernail directly",
+            "The palm of the hand"
+          ],
+          "correctIndex": 1,
+          "explanation": "الضرب يكون على مفصل الـ DIP للإصبع الملامس للصدر لنقل الاهتزاز بوضوح لتجويف الصدر.",
+          "wrongReasons": {
+            "0": "قاعدة الإصبع لا تنقل الاهتزاز بنفس الكفاءة.",
+            "2": "الضرب على الظفر مباشرة يسبب ألماً وصوتاً غير دقيق.",
+            "3": "لا نستخدم راحة اليد في الـ Percussion."
+          }
+        },
+        {
+          "id": "ch3_q16",
+          "refs": [
+            "Q89",
+            "Q90",
+            "Q146",
+            "Q204"
+          ],
+          "question": "'Kronig's Isthmus' represents the resonance of the ______, and its lateral boundary joins the medial 2/3 of the clavicle to the:",
+          "options": [
+            "Lung base; mid-axillary line",
+            "Lung apex (top of shoulder); lateral 2/3 of the scapular spine",
+            "Middle lobe; 7th cervical spine",
+            "Mediastinum; Angle of Louis"
+          ],
+          "correctIndex": 1,
+          "explanation": "Kronig's isthmus شريط رنين فوق الكتف يمثل قمة الرئة (Lung apex)، وحده الجانبي يصل بين الثلثين الإنسيين للترقوة والثلثين الوحشيين لشوكة لوح الكتف.",
+          "wrongReasons": {
+            "0": "يمثل القمة وليس القاعدة.",
+            "2": "المعالم المذكورة خاطئة.",
+            "3": "لا يخص المنصف ولا زاوية لويس."
+          }
+        },
+        {
+          "id": "ch3_q17",
+          "refs": [
+            "Q41",
+            "Q42",
+            "Q143",
+            "Q205"
+          ],
+          "question": "Traube's area (left lower chest) is normally ______. Dullness here can be caused by all of the following EXCEPT:",
+          "options": [
+            "Dull; Full stomach",
+            "Tympanic; Splenectomy (spleen removal)",
+            "Resonant; Splenomegaly",
+            "Stony dull; Left pleural effusion"
+          ],
+          "correctIndex": 1,
+          "explanation": "منطقة Traube طبيعياً Tympanic لوجود هواء المعدة، وأي كتلة أو سائل (تضخم الطحال، معدة ممتلئة، انصباب أيسر) يجعلها Dull؛ أما استئصال الطحال (Splenectomy) فلا يضيف كتلة فلا يسبب Dullness.",
+          "wrongReasons": {
+            "0": "طبيعياً هي Tympanic وليست Dull، والمعدة الممتلئة تسبب Dullness فعلاً.",
+            "2": "طبيعياً هي Tympanic، وتضخم الطحال يسبب Dullness فعلاً.",
+            "3": "طبيعياً هي Tympanic، والانصباب البلوري الأيسر يسبب Dullness فعلاً."
+          }
+        },
+        {
+          "id": "ch3_q18",
+          "refs": [
+            "Q91",
+            "Q144",
+            "Q202"
+          ],
+          "question": "'Tidal Percussion' is performed on the Right Midclavicular line specifically to:",
+          "options": [
+            "Find the heart's bare area",
+            "Confirm the upper liver border and its movement with deep inspiration",
+            "Find the spleen border",
+            "Measure heart size"
+          ],
+          "correctIndex": 1,
+          "explanation": "نحدد الحد العلوي للكبد (Dull) ثم نطلب من المريض شهيقاً عميقاً؛ تحول الصوت إلى Resonant يثبت نزول الرئة وحركة الكبد.",
+          "wrongReasons": {
+            "0": "الـ Bare area على الجانب الأيسر للقلب.",
+            "2": "الطحال على الجانب الأيسر.",
+            "3": "لا تُستخدم لقياس حجم القلب."
+          }
+        },
+        {
+          "id": "ch3_q19",
+          "refs": [
+            "Q43",
+            "Q94",
+            "Q145"
+          ],
+          "question": "The 'Bare Area' of the heart is located at ______ and its normal percussion note is:",
+          "options": [
+            "2nd ICS right side; Resonant",
+            "4th and 5th ICS left parasternal line; Dull",
+            "2nd ICS left side; Tympanic",
+            "Axilla; Hyper-resonant"
+          ],
+          "correctIndex": 1,
+          "explanation": "منطقة القلب المكشوفة (غير مغطاة بالرئة) تقع في المسافتين 4 و 5 على يسار القص، وصوتها الطبيعي Dull.",
+          "wrongReasons": {
+            "0": "2nd Right ICS هي منطقة الصمام الأورطي.",
+            "2": "الموقع والصوت خاطئان.",
+            "3": "الإبط لا علاقة له بـ Bare area."
+          }
+        },
+        {
+          "id": "ch3_q20",
+          "refs": [
+            "Q40",
+            "Q50",
+            "Q78",
+            "Q176"
+          ],
+          "question": "Match percussion notes: 'Dull' / 'Stony Dullness' / 'Hyper-resonance':",
+          "options": [
+            "Normal lung / Asthma / Pneumonia",
+            "Solid tissue or fluid (Pneumonia/Effusion) / Pleural Effusion / Pneumothorax or Emphysema",
+            "Pneumothorax / Broken rib / Lung cancer",
+            "Empty space / Pneumonia / Pleural effusion"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dull = نسيج صلب أو سائل (Pneumonia/Effusion) | Stony dull = العلامة الكلاسيكية للـ Pleural Effusion | Hyper-resonance = هواء زائد (Pneumothorax أو Emphysema).",
+          "wrongReasons": {
+            "0": "الرئة الطبيعية Resonant وليست Dull.",
+            "2": "الـ Pneumothorax يعطي Hyper-resonance وليس Dull.",
+            "3": "الـ Pleural effusion يعطي Stony dullness وليس Hyper-resonance."
+          }
+        },
+        {
+          "id": "ch3_q21",
+          "refs": [
+            "Q49",
+            "Q75",
+            "Q207"
+          ],
+          "question": "'Vocal Resonance' is to auscultation what ______ is to palpation (feeling chest while patient says '99' or '44'):",
+          "options": [
+            "Tracheal position",
+            "Chest movement",
+            "Tactile Vocal Fremitus (TVF)",
+            "Subcostal angle"
+          ],
+          "correctIndex": 2,
+          "explanation": "كلاهما يفحص انتقال اهتزازات صوت المريض عبر الرئة لجدار الصدر: TVF باليد (Palpation)، وVocal Resonance بالسماعة (Auscultation).",
+          "wrongReasons": {
+            "0": "موضع القصبة الهوائية لا يفحص اهتزازات الصوت.",
+            "1": "حركة الصدر تفحص تمدد الرئة وليس الصوت.",
+            "3": "الزاوية تحت الضلعية تُقاس بالتأمل واللمس لشكل القفص الصدري."
+          }
+        },
+        {
+          "id": "ch3_q22",
+          "refs": [
+            "Q44",
+            "Q45",
+            "Q147",
+            "Q148",
+            "Q206"
+          ],
+          "question": "Which breath sound is normal at lung periphery (gentle rustling), and which has a 'silent interval' with louder expiration (normal over trachea/substernal notch)?",
+          "options": [
+            "Bronchial / Vesicular",
+            "Vesicular / Bronchial",
+            "Bronchovesicular / Absent",
+            "Absent / Vesicular"
+          ],
+          "correctIndex": 1,
+          "explanation": "Vesicular صوت ناعم طبيعي على أطراف الرئة، بينما Bronchial خشن وله فجوة صامتة (Silent interval) وزفيره أعلى وطبيعي فوق القصبة الهوائية (Substernal notch) فقط.",
+          "wrongReasons": {
+            "0": "معكوسة تماماً.",
+            "2": "Bronchovesicular صوت متوسط فوق الشعب الكبيرة.",
+            "3": "غياب الصوت علامة مرضية دائماً."
+          }
+        },
+        {
+          "id": "ch3_q23",
+          "refs": [
+            "Q46",
+            "Q47",
+            "Q149",
+            "Q150"
+          ],
+          "question": "'Crepitations' (Crackles) vs 'Rhonchi' (Wheezes):",
+          "options": [
+            "Crepitations = Expiratory (Airway); Rhonchi = Inspiratory (Parenchymal)",
+            "Crepitations = Inspiratory (Parenchymal); Rhonchi = Expiratory (Airway)",
+            "Both are only palpable",
+            "Both occur only while holding breath"
+          ],
+          "correctIndex": 1,
+          "explanation": "الـ Crepitations (طقطقة الحويصلات المليئة بالسوائل) تسمع في الشهيق (Inspiratory/Parenchymal)، والـ Rhonchi (تزييق الشعب الضيقة) تسمع في الزفير (Expiratory/Airway).",
+          "wrongReasons": {
+            "0": "معكوسة تماماً.",
+            "2": "كلاهما أصوات تُسمع بالسماعة (Adventitious breath sounds).",
+            "3": "تحدث أثناء حركة الهواء في التنفس وليس عند حبسه."
+          }
+        },
+        {
+          "id": "ch3_q24",
+          "refs": [
+            "Q208"
+          ],
+          "question": "'Pleural rub' is an adventitious sound (sounds like rubbing leather). What does it indicate?",
+          "options": [
+            "Fluid in the air sacs",
+            "Narrowed airways (wheezing)",
+            "Inflammation of the lung's lining (pleura)",
+            "A broken rib"
+          ],
+          "correctIndex": 2,
+          "explanation": "صوت احتكاك طبقتي الغشاء البلوري الملتهب والخشِن ببعضهما (Pleurisy).",
+          "wrongReasons": {
+            "0": "السوائل في الحويصلات تعطي Crepitations.",
+            "1": "ضيق الشعب يعطي Rhonchi/Wheezes.",
+            "3": "كسر الضلع لا يسبب Pleural rub."
+          }
+        },
+        {
+          "id": "ch3_q25",
+          "refs": [
+            "Q92"
+          ],
+          "question": "A \"Bronchovesicular\" breath sound is normally heard in which location?",
+          "options": [
+            "1st and 2nd intercostal spaces anteriorly and between scapulae posteriorly",
+            "Over the trachea only",
+            "At the very bottom of the lungs",
+            "In the axilla"
+          ],
+          "correctIndex": 0,
+          "explanation": "صوت الـ Bronchovesicular متوسط بين الـ Vesicular الناعم والـ Bronchial الخشن، ويُسمع طبيعياً حيث تكون الشعب الهوائية الكبيرة قريبة من جدار الصدر (1st & 2nd ICS أمامياً وبين لوحي الكتف خلفياً).",
+          "wrongReasons": {
+            "1": "فوق القصبة الهوائية (Trachea) يُسمع صوت Bronchial وليس Bronchovesicular.",
+            "2": "عند أطراف وقواعد الرئة يُسمع صوت Vesicular ناعم.",
+            "3": "في الإبط (أطراف الرئة) يُسمع صوت Vesicular."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "number": 4,
+      "title": "Rheumatology & Musculoskeletal (MSK) Examination",
+      "arabicTitle": "الفصل الرابع: الروماتيزم وفحص الجهاز الحركي والمفاصل",
+      "coverageRefs": "Q51-Q69, Q95-Q103, Q106, Q118, Q151-Q169, Q209-Q220, Q225",
+      "studyGuide": {
+        "keyPoints": [
+          {
+            "heading": "قواعد التفريق الذهبية في تاريخ المفاصل (Joint Logic)",
+            "bullets": [
+              "Articular pain (داخل المفصل): يقيد الحركة في كل الاتجاهات (Active & Passive ROM في All planes).",
+              "Non-articular pain (خارج المفصل مثل Tendonitis): يقيد الحركة النشطة فقط (Active ROM only) بينما الطبيب يقدر يحركه (Passive سليم).",
+              "Inflammatory (مثل RA): تيبس صباحي > 1 ساعة + يتحسن مع الحركة (لأن الحركة تضخ السائل الالتهابي خارج المفصل).",
+              "Mechanical (مثل OA): تيبس صباحي < 30 دقيقة (أو < 15 دقيقة) + يسوء مع الحركة والمجهود.",
+              "المدة والعدد: Chronic = أكثر من 6 أسابيع (> 6 weeks) | Monoarthritis = مفصل واحد | Oligoarthritis = 2–4 مفاصل | Polyarthritis = أكثر من 4 مفاصل.",
+              "الأنماط (Patterns): Migratory (متنقل من مفصل لآخر) = Rheumatic Fever | Additive (تراكمي) = Rheumatoid Arthritis | Intermittent (نوبات وتختفي تماماً في نفس المفصل) = Acute Gout | Symmetry = Rheumatoid Arthritis.",
+              "النمط الرابع في التسلسل (Sequence): Unchanged from onset (لا ينتقل لمفاصل أخرى) = Degenerative / OA."
+            ]
+          },
+          {
+            "heading": "علامات وأفكار الامتحان (High-Yield Clues)",
+            "bullets": [
+              "Cardinal signs of inflammation (تفرق Arthritis عن Arthralgia): Redness, Hotness, Swelling, Loss of function (+ Pain كلاسيكياً).",
+              "المفصل المستثنى دائماً في الروماتويد (Spared in RA): هو الـ DIP (المفصل القريب من الظفر)؛ لو متأثر فكر في Osteoarthritis.",
+              "مفصل واحد أحمر وساخن جداً مع حرارة ورعشة: أول تشخيص تفكر فيه Septic Arthritis (حالة طوارئ جراحية).",
+              "Gout (النقرس): الدواء الفخ المسبب له هو Diuretics (مثل Hydrochlorothiazide) لأنها ترفع حمض اليوريك.",
+              "Proximal muscle weakness (Myositis): المريض لا يستطيع تسريح شعره (عضلات الكتف) أو صعود السلم (عضلات الحوض).",
+              "Constitutional symptoms: Fever, malaise, weight loss | Extra-articular: Skin rashes, lung/heart issues | Jaw claudication: ألم عضلات الفك أثناء المضغ (Giant Cell Arteritis).",
+              "أدلة إضافية من الشرائح: Septic arthritis ابحث عن Portal of entry (جرح جلد، صدر، بول، إسهال) أو مفصل صناعي | Gout يرتبط بـ Alcohol, Renal calculi, HTN, Obesity | اليد في OA بها Heberden's nodes (DIP) و Bouchard's nodes (PIP)."
+            ]
+          },
+          {
+            "heading": "فحوصات وحركات الـ MSK والأرقام المطلوبة",
+            "bullets": [
+              "GALS screening: Gait, Arms, Legs, Spine.",
+              "Metacarpal Squeeze Test: للكشف عن التهاب مفاصل MCP (Early RA) | Metatarsal Squeeze Test: للكشف عن التهاب مفاصل MTP في القدم.",
+              "Power Grip: المريض يقبض بأصابعه بقوة حول أصابعك | Precision Pinch: يلمس طرف السبابة بالإبهام.",
+              "Prayer Position (الكفين مع بعض): يفحص Wrist Extension.",
+              "Supination: راحة اليد لأعلى (شايل طبق Soup) | Pronation: راحة اليد لأسفل (لاعب Pro بينطط الكورة).",
+              "TMJ (مفصل الفك): نضع الأصابع أمام الـ Tragus of the ear.",
+              "Ankle: Dorsiflexion = 20° | Plantar flexion = 30°.",
+              "Subtalar joint: Passively Evert 10° و Invert 20° (مع الكاحل في وضع محايد).",
+              "Spine: Lumbar flexion (Schober's) = لمس أصابع القدم بدون ثني الركبة | Lateral lumbar flexion = Slide your hand down your leg | Thoracolumbar rotation = المريض جالس (Sitting down) لتثبيت الحوض ويلف ينظر فوق كتفه.",
+              "Elbow (الكوع): المعالم العظمية الثلاثة (Medial epicondyle, Lateral epicondyle, Olecranon apex) تصنع مثلث متساوي الأضلاع (Equilateral triangle) عند ثني 90°، وخط مستقيم عند الفرد. مدى الحركة: Flexion/Extension 0–150° | Supination/Pronation 0–90° (والكوع مثني 90°).",
+              "Shoulder (الكتف): اليدين خلف الرأس مع الكوعين للخارج = Flexion, Abduction, External rotation | الوصول باليدين خلف الظهر للأعلى = Extension, Adduction, Internal rotation.",
+              "Knee (الركبة): مدى الحركة Flexion/Extension 0–150° | نضع اليد على الركبة أثناء فردها للإحساس بالـ Crepitus (خشونة)."
+            ]
+          }
+        ],
+        "mnemonics": [
+          {
+            "title": "Supination vs Pronation",
+            "content": "Supination = شايل طبق Soup (Palms UP) | Pronation = لاعب Pro بينطط الكورة (Palms DOWN)"
+          },
+          {
+            "title": "أنماط المفاصل (M-A-I)",
+            "content": "Migratory = Rheumatic Fever | Additive = RA | Intermittent = Gout"
+          },
+          {
+            "title": "أرقام القدم (10 - 20 - 20 - 30)",
+            "content": "Subtalar: Evert 10° / Invert 20° | Ankle: Dorsiflexion 20° / Plantar flexion 30°"
+          }
+        ],
+        "tables": [
+          {
+            "title": "مقارنة Inflammatory (RA) vs Mechanical (OA)",
+            "headers": [
+              "وجه المقارنة",
+              "Inflammatory (RA)",
+              "Mechanical (OA)"
+            ],
+            "rows": [
+              [
+                "Morning Stiffness",
+                "> 1 hour",
+                "< 30 minutes (< 15 min)"
+              ],
+              [
+                "Effect of Activity",
+                "Improves with movement",
+                "Worsens with activity"
+              ],
+              [
+                "DIP Joints",
+                "Spared (سليمة)",
+                "Affected (مصابة)"
+              ],
+              [
+                "Pattern",
+                "Symmetrical & Additive",
+                "Asymmetrical / Wear & tear"
+              ],
+              [
+                "Effect of Rest",
+                "Worsens (يسوء مع الراحة)",
+                "Improves (يرتاح بالراحة)"
+              ],
+              [
+                "Fatigue",
+                "Significant (واضح)",
+                "Minimal (بسيط)"
+              ],
+              [
+                "Systemic Manifestations",
+                "++ (موجودة)",
+                "--- (غير موجودة)"
+              ],
+              [
+                "Response to Cortisone",
+                "Improve (يتحسن)",
+                "No effect (لا يتأثر)"
+              ]
+            ]
+          }
+        ]
+      },
+      "mcqs": [
+        {
+          "id": "ch4_q1",
+          "refs": [
+            "Q95",
+            "Q151",
+            "Q152",
+            "Q209"
+          ],
+          "question": "What is the primary difference between 'Articular' and 'Non-articular' (e.g., tendonitis) pain?",
+          "options": [
+            "Articular restricts ONLY active ROM; Non-articular restricts both",
+            "Articular restricts BOTH active and passive ROM in ALL planes; Non-articular restricts ONLY active ROM",
+            "Articular only hurts at night",
+            "Non-articular is always associated with fever"
+          ],
+          "correctIndex": 1,
+          "explanation": "لو المشكلة داخل المفصل نفسه (Articular)، الحركة تتقيد في كل الاتجاهات (Active & Passive). لو المشكلة في وتر خارج المفصل (Non-articular)، المريض لا يستطيع تحريكه (Active) لكن الطبيب يحركه بدون ألم (Passive).",
+          "wrongReasons": {
+            "0": "معكوسة تماماً.",
+            "2": "التوقيت الليلي ليس هو الفارق التشخيصي بينهما.",
+            "3": "الحمى ليست شرطاً في الألم خارج المفصل."
+          }
+        },
+        {
+          "id": "ch4_q2",
+          "refs": [
+            "Q51",
+            "Q153"
+          ],
+          "question": "Morning stiffness lasting > 1 hour vs < 30 minutes is characteristic of:",
+          "options": [
+            "Mechanical (OA) vs Inflammatory (RA)",
+            "Inflammatory arthritis (RA) vs Mechanical joint disease (OA)",
+            "Muscle strain vs Septic arthritis",
+            "Bone fracture vs Rheumatic fever"
+          ],
+          "correctIndex": 1,
+          "explanation": "التيبس الصباحي > ساعة يعني التهاب (RA) لتجمع السوائل ليلاً، بينما < 30 دقيقة يعني تآكل ميكانيكي (OA).",
+          "wrongReasons": {
+            "0": "معكوسة تماماً.",
+            "2": "لا تخص الشد العضلي أو التهاب المفصل الصديدي.",
+            "3": "الكسور لا تُشخص بمدة التيبس الصباحي."
+          }
+        },
+        {
+          "id": "ch4_q3",
+          "refs": [
+            "Q52",
+            "Q67",
+            "Q160"
+          ],
+          "question": "How does activity/movement affect 'Inflammatory' vs 'Mechanical' joint pain?",
+          "options": [
+            "Inflammatory worsens with movement; Mechanical improves",
+            "Inflammatory improves with movement; Mechanical worsens with activity",
+            "Both disappear with rest",
+            "Neither has any relationship to activity"
+          ],
+          "correctIndex": 1,
+          "explanation": "في الالتهاب (RA) الحركة تحسن الألم لأنها تساعد في تصريف السائل الالتهابي، أما في التآكل (OA) فكثرة الاستخدام تزيد الاحتكاك والألم.",
+          "wrongReasons": {
+            "0": "معكوسة تماماً.",
+            "2": "الألم الالتهابي يسوء مع الراحة الطويلة (التيبس الصباحي).",
+            "3": "العلاقة بالحركة أهم سؤال للتفرقة بينهما."
+          }
+        },
+        {
+          "id": "ch4_q4",
+          "refs": [
+            "Q210"
+          ],
+          "question": "How is 'Chronic Onset' defined in rheumatology?",
+          "options": [
+            "Pain lasting more than 2 days",
+            "Pain lasting more than 2 weeks",
+            "Pain lasting more than 6 weeks",
+            "Pain that never goes away"
+          ],
+          "correctIndex": 2,
+          "explanation": "الحد الفاصل في الروماتيزم للتعريف بالمرض المزمن (Chronic) هو استمرار الأعراض لأكثر من 6 أسابيع (> 6 weeks) مثل RA.",
+          "wrongReasons": {
+            "0": "يومان مدة حادة جداً (Acute).",
+            "1": "أسبوعان لا يزالان في النطاق الحاد.",
+            "3": "التعريف الطبي يعتمد على رقم محدد وهو 6 أسابيع."
+          }
+        },
+        {
+          "id": "ch4_q5",
+          "refs": [
+            "Q53",
+            "Q156"
+          ],
+          "question": "'Monoarthritis' vs 'Oligoarthritis' refers to the involvement of how many joints?",
+          "options": [
+            "1 joint vs 2–4 joints",
+            "2–4 joints vs > 4 joints",
+            "1 joint vs > 4 joints",
+            "Only the spine vs 2 joints"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mono = مفصل واحد (1)، Oligo = قليل (2–4 مفاصل)، وPoly = أكثر من 4 مفاصل.",
+          "wrongReasons": {
+            "1": "أكثر من 4 مفاصل تُسمى Polyarthritis.",
+            "2": "Oligo تعني 2–4 مفاصل وليس > 4.",
+            "3": "لا تقتصر على العمود الفقري."
+          }
+        },
+        {
+          "id": "ch4_q6",
+          "refs": [
+            "Q54",
+            "Q154",
+            "Q212"
+          ],
+          "question": "A 'Migratory' (fleeting) pattern of arthritis — where pain disappears in one joint and reappears in another — is classic for:",
+          "options": [
+            "Osteoarthritis",
+            "Gout",
+            "Rheumatic Fever",
+            "Rheumatoid Arthritis"
+          ],
+          "correctIndex": 2,
+          "explanation": "النمط المتنقل (Migratory/Fleeting) حيث يهدأ مفصل ويبدأ آخر هو العلامة الكلاسيكية للحمى الروماتيزمية (Rheumatic Fever).",
+          "wrongReasons": {
+            "0": "الـ OA ليس متنقلاً.",
+            "1": "النقرس نمطه متقطع (Intermittent).",
+            "3": "الروماتويد نمطه تراكمي (Additive)."
+          }
+        },
+        {
+          "id": "ch4_q7",
+          "refs": [
+            "Q63",
+            "Q155"
+          ],
+          "question": "'Additive pattern' (new joints affected while old ones remain painful) is most commonly seen in:",
+          "options": [
+            "Gout",
+            "Trauma",
+            "Rheumatoid Arthritis (RA)",
+            "Rheumatic Fever"
+          ],
+          "correctIndex": 2,
+          "explanation": "النمط التراكمي (Additive) يعني إضافة مفاصل جديدة مع استمرار التهاب القديمة، وهو نمط الروماتويد (RA).",
+          "wrongReasons": {
+            "0": "النقرس يأتي في نوبات متقطعة (Intermittent).",
+            "1": "الإصابات (Trauma) تؤثر على المفصل المصاب فقط.",
+            "3": "الحمى الروماتيزمية نمطها متنقل (Migratory)."
+          }
+        },
+        {
+          "id": "ch4_q8",
+          "refs": [
+            "Q211"
+          ],
+          "question": "Which pattern describes 'attacks of remission and exacerbation in the same joint' (hallmark of acute gouty arthritis)?",
+          "options": [
+            "Additive pattern",
+            "Intermittent pattern",
+            "Migratory pattern",
+            "Unchanged pattern"
+          ],
+          "correctIndex": 1,
+          "explanation": "النمط المتقطع (Intermittent) حيث يشفى المفصل تماماً بين النوبات هو العلامة المميزة للنقرس الحاد (Acute Gout).",
+          "wrongReasons": {
+            "0": "التراكمي لا يشفى فيه المفصل القديم بل تضاف إليه مفاصل جديدة.",
+            "2": "المتنقل ينتقل لمفاصل مختلفة.",
+            "3": "لا يصف نوبات التحسن والانتكاس."
+          }
+        },
+        {
+          "id": "ch4_q9",
+          "refs": [
+            "Q55",
+            "Q97",
+            "Q213"
+          ],
+          "question": "Which of the following are the 'cardinal signs' of inflammation in a joint (differentiating arthritis from arthralgia)?",
+          "options": [
+            "Swelling, redness, hotness, and loss of function",
+            "Numbness, tingling, and coldness",
+            "Bruising, bleeding, and bone growth",
+            "Stiffness and hair loss only"
+          ],
+          "correctIndex": 0,
+          "explanation": "وجود الاحمرار، السخونة، التورم، وفقدان الوظيفة (إضافة للألم كلاسيكياً) يثبت وجود التهاب (Arthritis) وليس مجرد ألم (Arthralgia).",
+          "wrongReasons": {
+            "1": "التنميل والبرودة علامات أعصاب أو أوعية دموية.",
+            "2": "الكدمات والنزيف علامات إصابة أو سيولة دم.",
+            "3": "ليست من العلامات الأربع الأساسية للالتهاب."
+          }
+        },
+        {
+          "id": "ch4_q10",
+          "refs": [
+            "Q56",
+            "Q158"
+          ],
+          "question": "Acute monoarthritis in a 'very red, hot, warm, and painful' joint with fever and chills should FIRST make you think of:",
+          "options": [
+            "Septic arthritis (surgical emergency)",
+            "Osteoarthritis",
+            "Chronic RA",
+            "Fibromyalgia"
+          ],
+          "correctIndex": 0,
+          "explanation": "مفصل واحد ساخن جداً وأحمر مع حرارة ورعشة = التهاب مفصل صديدي (Septic arthritis) حتى يثبت العكس، وهي حالة طوارئ لمنع تدمير المفصل.",
+          "wrongReasons": {
+            "1": "الـ OA مزمن ولا يسبب سخونة شديدة وحمى ورعشة.",
+            "2": "الـ RA مزمن ومتعدد المفاصل ومتماثل.",
+            "3": "الـ Fibromyalgia ألم عضلي منتشر بدون التهاب مفصلي صديدي."
+          }
+        },
+        {
+          "id": "ch4_q11",
+          "refs": [
+            "Q59",
+            "Q69",
+            "Q157",
+            "Q215"
+          ],
+          "question": "'Symmetry' is a major clue for Rheumatoid Arthritis (RA), and which joint is classically SPARED in RA?",
+          "options": [
+            "Wrist",
+            "MCP (knuckles)",
+            "DIP (distal joint closest to fingernail)",
+            "PIP (middle finger joint)"
+          ],
+          "correctIndex": 2,
+          "explanation": "الروماتويد يصيب المفاصل القريبة بشكل متماثل (Wrist, MCP, PIP) ويستثني دائماً الـ DIP؛ فإذا أُصيب الـ DIP فكر في Osteoarthritis.",
+          "wrongReasons": {
+            "0": "الرسغ (Wrist) من أكثر المفاصل إصابة في RA.",
+            "1": "الـ MCP من المفاصل الأساسية المصابة في RA.",
+            "3": "الـ PIP من المفاصل الأساسية المصابة في RA."
+          }
+        },
+        {
+          "id": "ch4_q12",
+          "refs": [
+            "Q62",
+            "Q106",
+            "Q159"
+          ],
+          "question": "Which medication is crucial to ask about in a patient with a suspected 'hot, red joint' like Gout?",
+          "options": [
+            "Antibiotics",
+            "Diuretics (like Hydrochlorothiazide)",
+            "Paracetamol",
+            "Insulin"
+          ],
+          "correctIndex": 1,
+          "explanation": "مدرات البول (Diuretics) فخ امتحان شهير لأنها تقلل إخراج حمض اليوريك فترفع نسبته في الدم وتفجر نوبة نقرس.",
+          "wrongReasons": {
+            "0": "المضادات الحيوية ليست سبباً لنوبات النقرس.",
+            "2": "الباراسيتامول لا يرفع حمض اليوريك.",
+            "3": "الإنسولين ليس الدواء المقصود."
+          }
+        },
+        {
+          "id": "ch4_q13",
+          "refs": [
+            "Q103",
+            "Q118"
+          ],
+          "question": "In rheumatology history, 'Constitutional symptoms' vs 'Extra-articular manifestations' include:",
+          "options": [
+            "Joint swelling vs Morning stiffness",
+            "Fever, malaise, weight loss vs Skin rashes or lung/heart issues",
+            "Wrist pain vs Precision pinch",
+            "Cold skin vs Muscle strain"
+          ],
+          "correctIndex": 1,
+          "explanation": "الأعراض العامة (Constitutional) هي الحمى والتعب وفقدان الوزن، أما الأعراض خارج المفصل (Extra-articular) فتشمل الطفح الجلدي وتأثر الرئة أو القلب.",
+          "wrongReasons": {
+            "0": "تورم المفصل والتيبس أعراض مفصلية (Articular).",
+            "2": "ليست أعراضاً جهازية أو خارج المفصل.",
+            "3": "لا تمثل التصنيفين المذكورين."
+          }
+        },
+        {
+          "id": "ch4_q14",
+          "refs": [
+            "Q214"
+          ],
+          "question": "'Jaw Claudication' is a specific rheumatological complaint. What does it mean?",
+          "options": [
+            "Toothache",
+            "Pain in the jaw muscles while chewing",
+            "Inability to open the mouth",
+            "Clicking sounds in the ear"
+          ],
+          "correctIndex": 1,
+          "explanation": "الـ Jaw claudication هو ألم في عضلات الفك أثناء المضغ بسبب نقص التروية في التهاب الشرايين (Giant Cell Arteritis).",
+          "wrongReasons": {
+            "0": "ليس مجرد ألم أسنان.",
+            "2": "عدم القدرة على فتح الفم هو Trismus.",
+            "3": "الطقطقة قد تحدث في مشاكل TMJ وليست Jaw claudication."
+          }
+        },
+        {
+          "id": "ch4_q15",
+          "refs": [
+            "Q65"
+          ],
+          "question": "A patient who cannot comb their hair or climb stairs likely has:",
+          "options": [
+            "Distal muscle weakness",
+            "Proximal muscle weakness (Myositis)",
+            "Skin rash",
+            "Nerve damage in the toes"
+          ],
+          "correctIndex": 1,
+          "explanation": "تسريح الشعر يحتاج عضلات الكتف القريبة، وصعود السلم يحتاج عضلات الحوض القريبة ← ضعف العضلات القريبة (Proximal weakness / Myositis).",
+          "wrongReasons": {
+            "0": "الضعف البعيد (Distal) يؤثر على مسك القلم أو فك الأزرار.",
+            "2": "الطفح الجلدي لا يفسر ضعف العضلات الميكانيكي.",
+            "3": "تلف أعصاب الأصابع لا يمنع تسريح الشعر."
+          }
+        },
+        {
+          "id": "ch4_q16",
+          "refs": [
+            "Q60"
+          ],
+          "question": "'GALS' screening stands for Gait, Arms, Legs, and:",
+          "options": [
+            "Stomach",
+            "Spine",
+            "Sight",
+            "Strength"
+          ],
+          "correctIndex": 1,
+          "explanation": "فحص المسح السريع للجهاز الحركي: Gait, Arms, Legs, Spine.",
+          "wrongReasons": {
+            "0": "البطن ليست جزءاً من فحص الجهاز الحركي.",
+            "2": "البصر ليس حرف S في GALS.",
+            "3": "حرف S يرمز للعمود الفقري (Spine)."
+          }
+        },
+        {
+          "id": "ch4_q17",
+          "refs": [
+            "Q57",
+            "Q96",
+            "Q161",
+            "Q225"
+          ],
+          "question": "The 'Metacarpal Squeeze Test' vs 'Metatarsal Squeeze Test' screen for inflammation (early RA) in which joints?",
+          "options": [
+            "Wrist vs Ankle",
+            "MCP joints (knuckles of hand) vs MTP joints (feet)",
+            "Elbow vs Knee",
+            "DIP joints vs Heel bone"
+          ],
+          "correctIndex": 1,
+          "explanation": "الضغط العرضي على مفاصل الـ MCP في اليد أو الـ MTP في القدم يكون مؤلماً جداً في حالة التهاب الغشاء الزلالي (Synovitis) في بدايات الروماتويد.",
+          "wrongReasons": {
+            "0": "لا يفحصان الرسغ ولا الكاحل.",
+            "2": "لا علاقة لهما بالكوع أو الركبة.",
+            "3": "مفاصل DIP مستثناة في RA."
+          }
+        },
+        {
+          "id": "ch4_q18",
+          "refs": [
+            "Q64",
+            "Q98",
+            "Q162"
+          ],
+          "question": "How do you test 'Power Grip' vs 'Precision Pinch'?",
+          "options": [
+            "Spread fingers vs Wave hello",
+            "Close fingers tightly around examiner's fingers vs Touch tip of index finger to thumb",
+            "Pinch thumb and index vs Squeeze a ball",
+            "Move wrist in a circle vs Lift heavy weight"
+          ],
+          "correctIndex": 1,
+          "explanation": "الـ Power grip تختبر قوة القبضة بإغلاق الأصابع بقوة حول أصابع الفاحص، والـ Precision pinch تختبر الدقة بلمس طرف السبابة بالإبهام.",
+          "wrongReasons": {
+            "0": "حركات لا تقيس قوة القبضة ولا الدقة.",
+            "2": "معكوسة في الترتيب.",
+            "3": "تدوير الرسغ لا يفحص الـ Power grip."
+          }
+        },
+        {
+          "id": "ch4_q19",
+          "refs": [
+            "Q68",
+            "Q163"
+          ],
+          "question": "The 'Prayer Position' (palms together) tests the range of motion of:",
+          "options": [
+            "Wrist flexion",
+            "Wrist extension",
+            "Elbow flexion",
+            "Shoulder rotation"
+          ],
+          "correctIndex": 1,
+          "explanation": "ضم الكفين معاً (Prayer position) يختبر مدى فرد الرسغ (Wrist extension)، وعكسها Reverse prayer (Phalen's) للـ flexion.",
+          "wrongReasons": {
+            "0": "الـ Wrist flexion تُختبر بالـ Reverse prayer.",
+            "2": "لا تختبر مدى حركة الكوع.",
+            "3": "لا تختبر دوران الكتف."
+          }
+        },
+        {
+          "id": "ch4_q20",
+          "refs": [
+            "Q58",
+            "Q100",
+            "Q165",
+            "Q220"
+          ],
+          "question": "When examining the elbow, 'Supination' vs 'Pronation' refer to:",
+          "options": [
+            "Palms down vs Palms up",
+            "Turning palms UP (holding a bowl of soup) vs Turning palms DOWN (dribbling a basketball)",
+            "Straightening arm vs Bending arm",
+            "Shrugging shoulders vs Touching shoulder"
+          ],
+          "correctIndex": 1,
+          "explanation": "Supination = راحة اليد لأعلى (زي طبق الـ Soup)، وPronation = راحة اليد لأسفل (زي لاعب الـ Pro بينطط الكورة).",
+          "wrongReasons": {
+            "0": "معكوسة تماماً.",
+            "2": "الفرد والثني هما Extension و Flexion.",
+            "3": "لا علاقة لهما بحركة الكتف."
+          }
+        },
+        {
+          "id": "ch4_q21",
+          "refs": [
+            "Q102",
+            "Q164",
+            "Q219"
+          ],
+          "question": "To examine the Temporomandibular Joint (TMJ), where do you place your fingers?",
+          "options": [
+            "Behind the neck",
+            "In front of the tragus of the ear",
+            "On the chin",
+            "On the forehead"
+          ],
+          "correctIndex": 1,
+          "explanation": "نضع الأصابع مباشرة أمام الـ Tragus (النتوء الغضروفي الصغير للأذن) لنحس حركة مفصل الفك مع الفتح والإغلاق.",
+          "wrongReasons": {
+            "0": "خلف الرقبة لا يقع مفصل الفك.",
+            "2": "الذقن بعيد عن مفصل الـ TMJ.",
+            "3": "الجبهة لا علاقة لها بمفصل الفك."
+          }
+        },
+        {
+          "id": "ch4_q22",
+          "refs": [
+            "Q216"
+          ],
+          "question": "When testing the ankle, what are the normal degrees for 'Dorsiflexion' and 'Plantar flexion'?",
+          "options": [
+            "Dorsiflexion (20°) and Plantar flexion (30°)",
+            "Dorsiflexion (90°) and Plantar flexion (90°)",
+            "Dorsiflexion (10°) and Plantar flexion (10°)",
+            "No specific degrees are required"
+          ],
+          "correctIndex": 0,
+          "explanation": "المدى الطبيعي للكاحل في المنهج: Dorsiflexion (رفع الأصابع لأعلى) = 20°، وPlantar flexion (توجيهها لأسفل) = 30°.",
+          "wrongReasons": {
+            "1": "90 درجة غير ممكنة تشريحياً للكاحل.",
+            "2": "أقل من المعدل الطبيعي المذكور في المنهج.",
+            "3": "الأرقام مطلوبة وموضع سؤال مباشر في البنك."
+          }
+        },
+        {
+          "id": "ch4_q23",
+          "refs": [
+            "Q99",
+            "Q166",
+            "Q217"
+          ],
+          "question": "How do you examine the 'Subtalar joints' of the foot?",
+          "options": [
+            "Dorsiflex and plantarflex the ankle",
+            "Passively evert (10°) and invert (20°) the joint with the ankle in neutral",
+            "Squeeze the toes",
+            "Rotate the knee"
+          ],
+          "correctIndex": 1,
+          "explanation": "مفصل تحت الكاحل (Subtalar) مسؤول عن إمالة القدم للجانبين: Eversion 10° و Inversion 20° بشكل سلبي (Passively).",
+          "wrongReasons": {
+            "0": "هذه حركات مفصل الكاحل (Ankle) وليس الـ Subtalar.",
+            "2": "الضغط على الأصابع هو Metatarsal squeeze test.",
+            "3": "تدوير الركبة لا يفحص القدم."
+          }
+        },
+        {
+          "id": "ch4_q24",
+          "refs": [
+            "Q61",
+            "Q66",
+            "Q167",
+            "Q169",
+            "Q218"
+          ],
+          "question": "In the spine exam, what are the instructions for 'Lumbar Flexion (Schober's)' vs 'Lateral Lumbar Flexion'?",
+          "options": [
+            "Lean back vs Sit down and turn around",
+            "Try to touch your toes without bending knees vs Slide your hand down your leg",
+            "Slide hand down leg vs Touch toes",
+            "Twist torso vs Lie flat"
+          ],
+          "correctIndex": 1,
+          "explanation": "ثني الظهر للأمام (Lumbar flexion) = محاولة لمس أصابع القدم دون ثني الركبة، والثني الجانبي (Lateral) = تحريك اليد لأسفل على جانب الساق.",
+          "wrongReasons": {
+            "0": "الانحناء للخلف هو Extension، والجلوس والالتفاف هو Rotation.",
+            "2": "معكوسة في الترتيب.",
+            "3": "لا يمثلان الحركتين المطلوبتين."
+          }
+        },
+        {
+          "id": "ch4_q25",
+          "refs": [
+            "Q101",
+            "Q168"
+          ],
+          "question": "'Thoracolumbar rotation' is best examined while the patient is:",
+          "options": [
+            "Standing",
+            "Sitting down (and turning to look over their shoulder)",
+            "Lying flat",
+            "Walking"
+          ],
+          "correctIndex": 1,
+          "explanation": "الجلوس (Sitting down) يثبت الحوض تماماً، فيضمن أن الدوران ناتج عن العمود الفقري وليس عن مفاصل الفخذين.",
+          "wrongReasons": {
+            "0": "أثناء الوقوف سيلف الحوض والوركان مع المريض فيعطي نتيجة خادعة.",
+            "2": "لا يمكن فحص الدوران الصدري القطني بفاعلية أثناء الاستلقاء.",
+            "3": "المشي يفحص الـ Gait وليس الـ Thoracolumbar rotation."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "title": "Clinical Diagnosis, Synthesis & Red Flags",
+      "arabicTitle": "الفصل الخامس: صياغة التشخيص الخماسي، العلامات الخطيرة والحالات الكلاسيكية",
+      "coverageRefs": "Q28, Q73, Q79, Q80, Q104, Q107, Q119, Q170-Q173, Q221-Q224",
+      "studyGuide": {
+        "keyPoints": [
+          {
+            "heading": "تركيبة التشخيص الخماسي (5-Part Diagnosis Structure)",
+            "bullets": [
+              "1. Etiological: السبب (مثل: Smoking-related).",
+              "2. Anatomical: العضو أو النسيج المصاب (مثل: Bronchial/Lung involvement أو Mitral valve).",
+              "3. Pathological: التغير المرضي (مثل: Chronic inflammation).",
+              "4. Functional: كفاءة وظيفة العضو (مثل: With / No respiratory failure أو Heart failure).",
+              "5. Complications: المضاعفات (مثل: Cor pulmonale).",
+              "مثال ثانٍ من ملف الكلية: \"Viral bronchopneumonia complicated by lung abscess and respiratory failure\" (Viral = Etiological، Bronchopneumonia = Anatomical/Pathological، Lung abscess = Complication، Respiratory failure = Functional)."
+            ]
+          },
+          {
+            "heading": "العلامات العامة والحالات الكلاسيكية (Red Flags & Cases)",
+            "bullets": [
+              "Cyanosis (الزرقة): نقص تشبع الأكسجين في الدم (Central في الشفاه، Peripheral في الأظافر).",
+              "Clubbing of fingers: فقدان الزاوية الطبيعية للظفر — يحدث في: Chronic lung disease، Cyanotic heart disease، وInfective endocarditis.",
+              "حالة 1 (PE): تاريخ جلطة ساق (DVT) + ألم صدر مفاجئ + Hemoptysis = Pulmonary Embolism.",
+              "حالة 2 (OA): سيدة 65 سنة + سمنة + ألم ركبة مزمن يزيد بالحركة + تيبس < 15 دقيقة = Osteoarthritis.",
+              "حالة 3 (Gout): رجل 55 سنة + سمنة + بياخد Diuretics + ألم حاد جداً في 1st MTP أو الكاحل وصل للذروة في 8 ساعات = Gout.",
+              "حالة 4 (RA): سيدة 30 سنة + تورم متماثل في اليدين لـ 3 شهور + تيبس صباحي ساعة = Rheumatoid Arthritis."
+            ]
+          }
+        ],
+        "mnemonics": [
+          {
+            "title": "أجزاء التشخيص الخمسة (E-A-P-F-C)",
+            "content": "Etiological → Anatomical → Pathological → Functional → Complications"
+          }
+        ],
+        "tables": [
+          {
+            "title": "مثال تطبيقي: COPD complicated by Cor Pulmonale with no respiratory failure",
+            "headers": [
+              "العبارة",
+              "الجزء في التشخيص"
+            ],
+            "rows": [
+              [
+                "Smoking-related",
+                "Etiological"
+              ],
+              [
+                "Bronchial / Lung involvement",
+                "Anatomical"
+              ],
+              [
+                "Chronic inflammation",
+                "Pathological"
+              ],
+              [
+                "With no respiratory failure",
+                "Functional"
+              ],
+              [
+                "Cor pulmonale",
+                "Complications"
+              ]
+            ]
+          }
+        ]
+      },
+      "mcqs": [
+        {
+          "id": "ch5_q1",
+          "refs": [
+            "Q221"
+          ],
+          "question": "What is the required 5-part structure for a complete clinical diagnosis according to the sources?",
+          "options": [
+            "Etiological, Anatomical, Pathological, Functional, and Complications",
+            "Name, Age, Sex, Residence, and Occupation",
+            "Inspection, Palpation, Percussion, Auscultation, and Summary",
+            "Acute, Chronic, Inflammatory, Mechanical, and Treatment"
+          ],
+          "correctIndex": 0,
+          "explanation": "التشخيص الكامل يتكون من 5 أجزاء بالترتيب: السبب، المكان التشريحي، الباثولوجي، الوظيفة، والمضاعفات (EAPFC).",
+          "wrongReasons": {
+            "1": "هذه مكونات الـ Personal History.",
+            "2": "هذه خطوات الفحص الإكلينيكي (Physical Exam).",
+            "3": "هذه أوصاف لأمراض المفاصل وليست صيغة التشخيص."
+          }
+        },
+        {
+          "id": "ch5_q2",
+          "refs": [
+            "Q80",
+            "Q107"
+          ],
+          "question": "In a formal diagnosis (e.g., for a COPD patient), what does the 'Anatomical' component refer to?",
+          "options": [
+            "The cause (e.g., Smoking-related)",
+            "The structure affected (e.g., Bronchial/Lung involvement or Mitral valve)",
+            "Chronic Inflammation",
+            "Cor Pulmonale"
+          ],
+          "correctIndex": 1,
+          "explanation": "الجزء التشريحي (Anatomical) يحدد العضو أو النسيج المصاب بدقة (الشعب الهوائية/الرئة أو الصمام الميترالي).",
+          "wrongReasons": {
+            "0": "التدخين هو الجزء السببي (Etiological).",
+            "2": "الالتهاب المزمن هو الجزء الباثولوجي (Pathological).",
+            "3": "Cor pulmonale هي المضاعفات (Complications)."
+          }
+        },
+        {
+          "id": "ch5_q3",
+          "refs": [
+            "Q104",
+            "Q119",
+            "Q222"
+          ],
+          "question": "In the diagnosis 'Chronic obstructive pulmonary disease complicated by cor pulmonale with no respiratory failure,' which part is 'Functional'?",
+          "options": [
+            "Chronic obstructive pulmonary disease",
+            "Cor pulmonale",
+            "With no respiratory failure",
+            "Smoking-related"
+          ],
+          "correctIndex": 2,
+          "explanation": "الجزء الوظيفي (Functional) يصف كفاءة أداء العضو لوظيفته، أي وجود أو عدم وجود فشل تنفسي (With / No respiratory failure).",
+          "wrongReasons": {
+            "0": "هذا اسم المرض الأساسي.",
+            "1": "Cor pulmonale تمثل المضاعفات (Complications).",
+            "3": "التدخين يمثل السبب (Etiological)."
+          }
+        },
+        {
+          "id": "ch5_q4",
+          "refs": [
+            "Q73"
+          ],
+          "question": "Cyanosis (bluish skin seen in lips or fingernails) indicates:",
+          "options": [
+            "Low red blood cells",
+            "Low oxygen saturation in the blood",
+            "High blood pressure",
+            "Liver failure"
+          ],
+          "correctIndex": 1,
+          "explanation": "الزرقة (Cyanosis) تعني نقص تشبع الدم بالأكسجين (Central في الشفاه، Peripheral في الأظافر).",
+          "wrongReasons": {
+            "0": "نقص كرات الدم الحمراء يسبب شحوباً (Pallor) وليس زرقة.",
+            "2": "ارتفاع الضغط لا يسبب زرقة.",
+            "3": "فشل الكبد يسبب صفراء (Jaundice)."
+          }
+        },
+        {
+          "id": "ch5_q5",
+          "refs": [
+            "Q79"
+          ],
+          "question": "Clubbing of the fingers (loss of normal nail bed angle) is a sign found in:",
+          "options": [
+            "Chronic lung disease",
+            "Cyanotic heart disease",
+            "Infective endocarditis",
+            "All of the above"
+          ],
+          "correctIndex": 3,
+          "explanation": "تعجر الأصابع (Clubbing) يحدث في أمراض الرئة المزمنة، أمراض القلب المزرقة، والتهاب شغاف القلب المعدي (IE).",
+          "wrongReasons": {
+            "0": "صحيحة لكن ليست السبب الوحيد.",
+            "1": "صحيحة لكن ليست السبب الوحيد.",
+            "2": "صحيحة لكن ليست السبب الوحيد."
+          }
+        },
+        {
+          "id": "ch5_q6",
+          "refs": [
+            "Q28",
+            "Q173",
+            "Q223"
+          ],
+          "question": "Case: A patient with a history of DVT (leg clot) suddenly develops chest pain and hemoptysis. Most likely diagnosis?",
+          "options": [
+            "Tuberculosis",
+            "Pulmonary Embolism (PE)",
+            "Myocardial Infarction",
+            "Pneumonia"
+          ],
+          "correctIndex": 1,
+          "explanation": "تحرك جلطة من أوردة الساق (DVT) لتسد شرايين الرئة يسبب جلطة رئوية (PE) بألم صدر مفاجئ وكحة دم.",
+          "wrongReasons": {
+            "0": "الدرن مرض مزمن مصحوب بفقدان وزن وليس مفاجئاً بعد DVT.",
+            "2": "الجلطة القلبية لا ترتبط بتاريخ DVT مع Hemoptysis كصورة كلاسيكية.",
+            "3": "الالتهاب الرئوي يسبب حمى وبلغماً صديدياً وليس قصة DVT."
+          }
+        },
+        {
+          "id": "ch5_q7",
+          "refs": [
+            "Q170",
+            "Q172"
+          ],
+          "question": "Compare two classic cases: (1) 65yo overweight lady with knee pain worse with activity & stiffness < 15 min vs (2) 30yo woman with 3-month bilateral hand swelling & 1-hr morning stiffness:",
+          "options": [
+            "(1) RA / (2) OA",
+            "(1) Osteoarthritis (OA) / (2) Rheumatoid Arthritis (RA)",
+            "(1) Gout / (2) Septic arthritis",
+            "(1) Septic arthritis / (2) Gout"
+          ],
+          "correctIndex": 1,
+          "explanation": "الحالة الأولى تيبس قصير (< 15 دقيقة) وألم يزيد بالحركة = OA. الحالة الثانية سيدة شابة + تورم متماثل في اليدين 3 شهور + تيبس ساعة = RA.",
+          "wrongReasons": {
+            "0": "معكوسة تماماً.",
+            "2": "لا توجد صفات النقرس الحاد ولا التهاب المفصل الصديدي.",
+            "3": "لا توجد حمى حادة أو نوبة نقرس."
+          }
+        },
+        {
+          "id": "ch5_q8",
+          "refs": [
+            "Q171",
+            "Q224"
+          ],
+          "question": "Case: A 55-year-old obese man on diuretics presents with severe pain in his big toe (1st MTP) or ankle that reached peak intensity in 8 hours, with a history of a previous similar attack. Diagnosis?",
+          "options": [
+            "Rheumatoid Arthritis",
+            "Gout (Crystalline Arthritis)",
+            "Osteoarthritis",
+            "Septic arthritis"
+          ],
+          "correctIndex": 1,
+          "explanation": "بداية سريعة جداً (< 12 ساعة) في مفصل 1st MTP أو الكاحل + سمنة + مدرات بول + نوبة سابقة مشابهة = الحالة الكلاسيكية للنقرس (Gout).",
+          "wrongReasons": {
+            "0": "الـ RA مزمن ومتماثل وليس نوبة حادة خلال 8 ساعات.",
+            "2": "الـ OA مزمن ولا يصل لذروة ألم شديدة خلال 8 ساعات.",
+            "3": "تاريخ نوبة سابقة مشابهة في مفصل آخر مع استخدام Diuretics يرجح النقرس بقوة."
+          }
+        }
+      ]
+    }
+  ],
+  "comprehensiveExam": {
+    "id": "final_comprehensive",
+    "title": "Comprehensive General Exam (65 Questions)",
+    "arabicTitle": "الامتحان الشامل — أسئلة عامة ومجمعة على المنهج كله (65 سؤال)",
+    "description": "يتكون من 15 سؤال Hard Tricks & Nuances مخصصين + 50 سؤال مختار من الـ 5 شباتر (المجموع 65 سؤال). في Antigravity ادمج extraHardQuestions مع الأسئلة المحددة في includeFromChapters واعملها Shuffle.",
+    "totalQuestions": 65,
+    "includeFromChapters": [
+      "ch1_q1",
+      "ch1_q4",
+      "ch1_q5",
+      "ch1_q6",
+      "ch1_q8",
+      "ch1_q9",
+      "ch2_q1",
+      "ch2_q2",
+      "ch2_q4",
+      "ch2_q7",
+      "ch2_q8",
+      "ch2_q9",
+      "ch2_q10",
+      "ch2_q11",
+      "ch2_q14",
+      "ch2_q16",
+      "ch2_q18",
+      "ch2_q20",
+      "ch2_q24",
+      "ch2_q27",
+      "ch3_q1",
+      "ch3_q2",
+      "ch3_q6",
+      "ch3_q8",
+      "ch3_q10",
+      "ch3_q11",
+      "ch3_q12",
+      "ch3_q15",
+      "ch3_q18",
+      "ch3_q20",
+      "ch3_q22",
+      "ch3_q25",
+      "ch4_q1",
+      "ch4_q2",
+      "ch4_q3",
+      "ch4_q6",
+      "ch4_q7",
+      "ch4_q8",
+      "ch4_q10",
+      "ch4_q11",
+      "ch4_q15",
+      "ch4_q17",
+      "ch4_q19",
+      "ch4_q20",
+      "ch5_q1",
+      "ch5_q2",
+      "ch5_q4",
+      "ch5_q5",
+      "ch5_q6",
+      "ch5_q8"
+    ],
+    "extraHardQuestions": [
+      {
+        "id": "hard_q1",
+        "refs": [
+          "Q81",
+          "Q82",
+          "Q185"
+        ],
+        "question": "EXAM TRAP: Compare Churchill-Cope reflex vs Hering-Breuer reflex in cardiac dyspnea:",
+        "options": [
+          "Churchill-Cope causes rapid shallow breathing; Hering-Breuer stimulates J-receptors",
+          "Churchill-Cope is triggered by pulmonary venous congestion stimulating J-receptors; Hering-Breuer early stimulation causes rapid, shallow breathing",
+          "Both cause Cheyne-Stokes respiration",
+          "Both are baroreceptor reflexes in the aorta"
+        ],
+        "correctIndex": 1,
+        "explanation": "فخ شهير: Churchill-Cope = احتقان وريدي يحفز J-receptors، أما Hering-Breuer = مستقبلات تمدد تقطع الشهيق مبكراً فتسبب Rapid, shallow breathing.",
+        "wrongReasons": {
+          "0": "معكوسة تماماً بين الـ Reflexes.",
+          "2": "Cheyne-Stokes نمط تنفس دوري مستقل عنهما.",
+          "3": "مستقبلات الأورطى تخص ضغط الدم وليست هذين المنعكسين."
+        }
+      },
+      {
+        "id": "hard_q2",
+        "refs": [
+          "Q120"
+        ],
+        "question": "EXAM TRAP: By what exact mechanism do 'bad dreams' trigger Paroxysmal Nocturnal Dyspnea (PND)?",
+        "options": [
+          "Withdrawal of sympathetic drive",
+          "Tachycardia increasing workload on a failing heart",
+          "Decreased venous return",
+          "Bronchospasm"
+        ],
+        "correctIndex": 1,
+        "explanation": "الأحلام المزعجة تسبب تسارع نبض القلب (Tachycardia) مما يرهق القلب المريض ويفجر أزمة التنفس الليلية.",
+        "wrongReasons": {
+          "0": "الكوابيس تزيد النشاط السمبثاوي لا تسحبه.",
+          "2": "انخفاض العائد الوريدي يريح القلب.",
+          "3": "الميكانيكية المذكورة في المنهج هي Tachycardia."
+        }
+      },
+      {
+        "id": "hard_q3",
+        "refs": [
+          "Q84"
+        ],
+        "question": "EXAM TRAP: Epigastric pulsations can be caused by all of the following EXCEPT:",
+        "options": [
+          "Right Ventricular Hypertrophy (RVH)",
+          "Aortic pulsations",
+          "Left Atrial Enlargement",
+          "Pulsatile liver in Tricuspid Regurgitation"
+        ],
+        "correctIndex": 2,
+        "explanation": "الأذين الأيسر يقع خلف القلب (Posterior) فلا يصل للـ Epigastrium أبداً.",
+        "wrongReasons": {
+          "0": "تضخم RV يسبب نبضاً في الـ Epigastrium.",
+          "1": "الأورطى يسبب نبضاً في الـ Epigastrium.",
+          "3": "الكبد النابض في TR يسبب نبضاً هناك."
+        }
+      },
+      {
+        "id": "hard_q4",
+        "refs": [
+          "Q83",
+          "Q194"
+        ],
+        "question": "EXAM TRAP: If the apical impulse finishes 'quickly after the carotid impulse' (< 2/3 of systole), this indicates:",
+        "options": [
+          "Normal duration",
+          "Sustained abnormal apex",
+          "LV hypertrophy",
+          "Heart failure"
+        ],
+        "correctIndex": 0,
+        "explanation": "طبيعياً مدة الـ Apex beat قصيرة وتنتهي سريعاً بعد نبضة الـ Carotid؛ لو طالت تبقى Sustained ومرضية.",
+        "wrongReasons": {
+          "1": "الـ Sustained يستمر لفترة أطول من ثلثي الانقباض.",
+          "2": "تضخم البطين الأيسر يجعل النبضة Sustained (طويلة).",
+          "3": "المدة القصيرة هي الصفة الطبيعية."
+        }
+      },
+      {
+        "id": "hard_q5",
+        "refs": [
+          "Q85",
+          "Q87",
+          "Q191"
+        ],
+        "question": "EXAM TRAP: How do you palpate pathological S3/S4, and where is a palpable S2 felt?",
+        "options": [
+          "Heavy palm pressure for S3/S4; S2 at apex",
+          "Light pressure over apex/RV area for S3/S4; S2 at base of heart (2nd ICS)",
+          "Standing position for S3/S4; S2 in epigastrium",
+          "Sternal notch for S3/S4; S2 at mid-axillary line"
+        ],
+        "correctIndex": 1,
+        "explanation": "S3 و S4 أصوات منخفضة التردد تحتاج لمسة خفيفة (Light pressure)، بينما S2 يُحس عند قاعدة القلب (2nd ICS).",
+        "wrongReasons": {
+          "0": "الضغط الثقيل يضيع S3/S4، وS2 ليس عند الـ Apex.",
+          "2": "مواقع ووضعيات خاطئة.",
+          "3": "مواقع تشريحية خاطئة."
+        }
+      },
+      {
+        "id": "hard_q6",
+        "refs": [
+          "Q48",
+          "Q130",
+          "Q190"
+        ],
+        "question": "PRECISION CHECK: The Angle of Louis (sternal angle) lies directly opposite which rib, and what lies directly below it?",
+        "options": [
+          "1st rib; 1st ICS",
+          "2nd rib; 2nd intercostal space",
+          "3rd rib; 3rd ICS",
+          "5th rib; apex beat"
+        ],
+        "correctIndex": 1,
+        "explanation": "زاوية لويس تقابل الضلع الثاني (2nd rib)، وتحته مباشرة تقع المسافة الوربية الثانية (2nd ICS).",
+        "wrongReasons": {
+          "0": "الضلع الأول أعلى ومختفٍ تحت الترقوة.",
+          "2": "الضلع الثالث أسفل منها.",
+          "3": "الضلع الخامس بعيد جداً عن زاوية لويس."
+        }
+      },
+      {
+        "id": "hard_q7",
+        "refs": [
+          "Q90"
+        ],
+        "question": "EXAM TRAP: What is the exact lateral boundary of Kronig's Isthmus?",
+        "options": [
+          "Line joining medial 2/3 of clavicle to lateral 2/3 of scapular spine",
+          "Mid-axillary line",
+          "7th cervical spine to Angle of Louis",
+          "Midclavicular line"
+        ],
+        "correctIndex": 0,
+        "explanation": "الحد الجانبي لـ Kronig's Isthmus هو الخط الواصل بين الثلثين الإنسيين للترقوة والثلثين الوحشيين لشوكة لوح الكتف.",
+        "wrongReasons": {
+          "1": "خط الإبط الأوسط بعيد عن قمة الرئة.",
+          "2": "معالم خاطئة.",
+          "3": "خط منتصف الترقوة لا يحدد Kronig's Isthmus."
+        }
+      },
+      {
+        "id": "hard_q8",
+        "refs": [
+          "Q143"
+        ],
+        "question": "EXAM TRAP: Dullness in Traube's space can be caused by all of the following EXCEPT:",
+        "options": [
+          "Splenomegaly",
+          "Full stomach",
+          "Splenectomy (spleen removal)",
+          "Left pleural effusion"
+        ],
+        "correctIndex": 2,
+        "explanation": "إزالة الطحال (Splenectomy) لا تضع كتلة صلبة مكان هواء المعدة، لذا لا تسبب Dullness في Traube's space.",
+        "wrongReasons": {
+          "0": "تضخم الطحال يملأ المنطقة ويجعلها Dull.",
+          "1": "المعدة الممتلئة بالطعام/السوائل تجعلها Dull.",
+          "3": "الانصباب البلوري الأيسر يجعلها Dull."
+        }
+      },
+      {
+        "id": "hard_q9",
+        "refs": [
+          "Q196",
+          "Q200"
+        ],
+        "question": "EXAM TRAP: In respiratory history, which sputum feature is NOT required to analyze, and which medication masks chest symptoms?",
+        "options": [
+          "Odor; Insulin",
+          "Presence of bubbles; Corticosteroids",
+          "Diurnal variation; Vitamins",
+          "Relation to posture; Statins"
+        ],
+        "correctIndex": 1,
+        "explanation": "وجود الفقاعات غير مطلوب في تحليل البلغم (المطلوب: amount, color, odor, diurnal, frequency, posture)، والكورتيزون (Corticosteroids) يخفي أعراض الأمراض الصدرية.",
+        "wrongReasons": {
+          "0": "الرائحة مطلوبة في التحليل، والإنسولين لا يخفي أعراض الصدر.",
+          "2": "التغير اليومي مطلوب في التحليل.",
+          "3": "العلاقة بالوضعية مطلوبة في التحليل."
+        }
+      },
+      {
+        "id": "hard_q10",
+        "refs": [
+          "Q108",
+          "Q116",
+          "Q199"
+        ],
+        "question": "EXAM TRAP: Why is asking about 'offspring / youngest child' and 'menstrual history' high-yield in female rheumatology patients?",
+        "options": [
+          "To assess financial burden",
+          "To screen for recurrent miscarriages/abortions (e.g., Antiphospholipid syndrome)",
+          "To check menopause only",
+          "To estimate physical fatigue"
+        ],
+        "correctIndex": 1,
+        "explanation": "الإجهاض المتكرر علامة ذهبية لأمراض مناعية روماتيزمية مثل Antiphospholipid syndrome.",
+        "wrongReasons": {
+          "0": "السبب طبي تشخيصي وليس مادياً.",
+          "2": "ليس فقط للتحقق من انقطاع الطمث.",
+          "3": "الإرهاق ليس هو الدلالة التشخيصية المقصودة."
+        }
+      },
+      {
+        "id": "hard_q11",
+        "refs": [
+          "Q62",
+          "Q106",
+          "Q159"
+        ],
+        "question": "EXAM TRAP: Which drug class is a classic exam-trick trigger for an acute Gout attack?",
+        "options": [
+          "Antibiotics",
+          "Diuretics (e.g., Hydrochlorothiazide)",
+          "Paracetamol",
+          "Statins"
+        ],
+        "correctIndex": 1,
+        "explanation": "مدرات البول (Diuretics) تغير إخراج حمض اليوريك فتؤدي لترسب البلورات وتفجير نوبة النقرس.",
+        "wrongReasons": {
+          "0": "المضادات الحيوية لا تحفز النقرس.",
+          "2": "الباراسيتامول لا يسبب النقرس.",
+          "3": "الستاتين ليست المحفز الكلاسيكي."
+        }
+      },
+      {
+        "id": "hard_q12",
+        "refs": [
+          "Q216",
+          "Q217"
+        ],
+        "question": "NUMBERS TRAP: Match normal degrees for Ankle (Dorsiflexion / Plantar flexion) and Subtalar (Eversion / Inversion):",
+        "options": [
+          "Ankle 10°/10°; Subtalar 20°/30°",
+          "Ankle 20°/30°; Subtalar 10°/20°",
+          "Ankle 90°/90°; Subtalar 45°/45°",
+          "Ankle 30°/20°; Subtalar 20°/10°"
+        ],
+        "correctIndex": 1,
+        "explanation": "احفظها بالتسلسل: Subtalar (Evert 10° / Invert 20°)، وAnkle (Dorsiflex 20° / Plantarflex 30°).",
+        "wrongReasons": {
+          "0": "أرقام معكوسة وخاطئة.",
+          "2": "درجات مبالغ فيها وغير صحيحة تشريحياً.",
+          "3": "الأرقام معكوسة داخل كل مفصل."
+        }
+      },
+      {
+        "id": "hard_q13",
+        "refs": [
+          "Q101",
+          "Q168"
+        ],
+        "question": "EXAM TRAP: Why must 'Thoracolumbar rotation' be examined while the patient is SITTING DOWN?",
+        "options": [
+          "To prevent dizziness",
+          "To stabilize the pelvis so rotation comes from the spine rather than the hips",
+          "Because lumbar flexion is tested sitting",
+          "To relax the knee joints"
+        ],
+        "correctIndex": 1,
+        "explanation": "الجلوس يثبت الحوض، فلو المريض واقف هيلف بحوضه ووركيه ويديك قراءة غلط لحركة العمود الفقري.",
+        "wrongReasons": {
+          "0": "السبب ميكانيكي لتثبيت الحوض وليس الدوخة.",
+          "2": "الـ Lumbar flexion تُختبر والـ patient واقف يلمس أصابع قدمه.",
+          "3": "لا علاقة لها بإرخاء الركبتين."
+        }
+      },
+      {
+        "id": "hard_q14",
+        "refs": [
+          "Q214"
+        ],
+        "question": "EXAM TRAP: 'Jaw Claudication' (pain in jaw muscles while chewing) is a critical clue for which rheumatological vascular condition?",
+        "options": [
+          "Rheumatoid Arthritis",
+          "Giant Cell Arteritis (blood vessel inflammation)",
+          "Osteoarthritis of TMJ",
+          "Gout"
+        ],
+        "correctIndex": 1,
+        "explanation": "ألم عضلات الفك أثناء المضغ ناتج عن نقص الدم بسبب التهاب الشرايين الصدغية (Giant Cell Arteritis).",
+        "wrongReasons": {
+          "0": "الـ RA لا يسبب Jaw claudication كعلامة مميزة.",
+          "2": "الـ OA في الـ TMJ يسبب ألماً وطقطقة في المفصل وليس Claudication في العضلات.",
+          "3": "النقرس لا يظهر كـ Jaw claudication."
+        }
+      },
+      {
+        "id": "hard_q15",
+        "refs": [
+          "Q104",
+          "Q222"
+        ],
+        "question": "EXAM TRAP: In 'COPD complicated by cor pulmonale with no respiratory failure', match 'Cor pulmonale' and 'With no respiratory failure':",
+        "options": [
+          "Anatomical and Etiological",
+          "Complications and Functional",
+          "Pathological and Anatomical",
+          "Functional and Complications"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cor pulmonale هي المضاعفات (Complications)، وWith no respiratory failure هي الحالة الوظيفية (Functional).",
+        "wrongReasons": {
+          "0": "ليسا تشريحياً ولا سببياً.",
+          "2": "ليسا باثولوجياً ولا تشريحياً.",
+          "3": "الترتيب معكوس بينهما."
+        }
+      }
+    ]
+  }
+}
