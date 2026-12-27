@@ -44,7 +44,9 @@
               "Personal History (تفاصيل إضافية من ملف الكلية): الاسم (على الأقل 3 أسماء)، العادات (Smoking, Alcohol, Addiction, NSAID abuse)، تربية الطيور والحيوانات الأليفة (Pets/birds breeding في الصدر).",
               "فخ الـ Complaint في الامتحان: لازم بكلمات المريض نفسه + المدة؛ مثلاً \"Shortness of breath of 3 days duration\" وليس مصطلح طبي زي \"Dyspnea of 3 days duration\".",
               "قواعد الـ HPI: نبدأ بآخر مرة كان المريض سليم تماماً (Last time completely free)، ثم نسرد القصة بترتيب زمني بدون Leading questions في البداية، ونحلل الأعراض الإيجابية (Onset, course, duration, aggravating, relieving, associated).",
-              "Past & Drug & Family History: في الـ Past اسأل عن Tartar emetic injection (بلهارسيا)، DVT، TB، نقل دم. في الـ Drug اسأل تحديداً عن Corticosteroids, NSAIDs, Antibiotics, Contraceptive pill. في الـ Family اسأل عن Consanguinity ووفاة قريب درجة أولى < 60 سنة بسبب أورام/Polyps، وTB وAsthma."
+              "Past & Drug & Family History: في الـ Past اسأل عن Tartar emetic injection (بلهارسيا)، DVT، TB، نقل دم. في الـ Drug اسأل تحديداً عن Corticosteroids, NSAIDs, Antibiotics, Contraceptive pill. في الـ Family اسأل عن Consanguinity ووفاة قريب درجة أولى < 60 سنة بسبب أورام/Polyps، وTB وAsthma.",
+              "Review of Systems (ROS — الـ 6 أجهزة الأساسية): نسأل عن الأعراض الرئيسية في General, Cardiological, Gastrointestinal, Genitourinary, CNS, Musculoskeletal.",
+              "Social History (في الـ Rheumatology): الوظيفة ونوع المجهود، التمارين (Exercise)، تاريخ الرياضة والإصابات (Sport history)، والقدرة على الحركة (Mobility: aids, transfers, number of stairs in home)."
             ]
           },
           {
@@ -325,6 +327,20 @@
             "3": "اختصار خاطئ ولا نستخدم مصطلحات مرضية معقدة بدلاً من كلام المريض."
           }
         }
+      ],
+      "quickRead": [
+        "ترتيب البداية (WIPE): Greet → Introduce yourself (Eye contact) → Explain → Oral consent (قبل اللمس) → Wash hands.",
+        "تعريض الصدر: من Neck to waist | الوضعية: Lying flat أو Sitting down حسب الخطوة.",
+        "النهاية (TRCW Closing Loop): Thank → Reassure → Cover → Wash hands.",
+        "Personal History: Name (3 أسماء), Age, Sex, Occupation, Marital/Offspring, Residence, Habits (Smoking/Alcohol/NSAIDs), Pets/Birds — ولا تشمل Duration of current pain.",
+        "Residence / Canal water / Tartar emetic ← Bilharziasis (Schistosomiasis).",
+        "Offspring / Youngest child / Menstrual history (في الروماتيزم) ← Recurrent miscarriages (Antiphospholipid syndrome).",
+        "Complaint: بكلمات المريض + المدة (\"Shortness of breath of 3 days duration\" وليس \"Dyspnea\").",
+        "HPI: ابدأ من Last time completely free ← تسلسل زمني بدون Leading questions في البداية.",
+        "Drug History: اسأل خصيصاً عن Corticosteroids, NSAIDs, Antibiotics, Contraceptive pill.",
+        "Family History Red Flag: وفاة قريب درجة أولى < 60 سنة بسبب Malignancy/Polyps + Consanguinity + TB + Asthma.",
+        "الـ 3 أسئلة المبدئية للروماتيزم (Screening): ألم/تيبس مفاصل أو ظهر؟ بتلبس لوحدك؟ بتطلع وتنزل السلم بسهولة؟",
+        "General Exam: Appearance, Built, Complexion (Cyanosis/Pallor/Jaundice), Conscious level, Decubitus, Facies (Working ala nasi), Vitals, Hands (Clubbing/Tremors), LL edema, LNs, Neck veins."
       ]
     },
     {
@@ -355,7 +371,10 @@
               "علامات الـ APO الأربعة: Sudden severe dyspnea + Frothy blood-tinged sputum + Cyanosis + Bubbling crepitations all over the chest.",
               "أعراض Systemic Venous Congestion الإضافية: احتقان الجهاز الهضمي (Dyspepsia, constipation, distension) + استسقاء البطن (Ascites).",
               "تفاصيل ألم القلب الإقفاري (Typical Ischemic Pain): يسمّع في الكتفين أو الكتف الأيسر وجذر الرقبة، طابعه Burning/heavy/squeezing، يرتاح فوراً بـ Rest أو Nitroglycerin، ويصاحبه تعرق وغثيان وSense of impending doom.",
-              "أسباب الحمى في مريض القلب (Fever in Cardiac Patient): Rheumatic fever, Infective endocarditis, Acute pericarditis, MI, Pulmonary infarction, Pulmonary infection."
+              "أسباب الحمى في مريض القلب (Fever in Cardiac Patient): Rheumatic fever, Infective endocarditis, Acute pericarditis, MI, Pulmonary infarction, Pulmonary infection.",
+              "تحليل ألم الصدر (Precordial pain — 7 نقاط): Site, Radiation, Character, Precipitating factors, Relieving factors, Duration, Relation to respiration & associated symptoms.",
+              "تحليل الخفقان (Palpitations — 5 نقاط): Onset, Offset, Duration, Relation to exercise, Regularity.",
+              "أسباب ألم الصدر الإضافية (Cardiac vs Non-cardiac): قلبية (Angina, MI, Aortic dissection, Pericarditis, Myocarditis, Mitral valve prolapse) | غير قلبية (GERD/Esophagitis, Peptic ulcer, Gallbladder, Osteochondritis/Cervical disc, Pneumonia, PE, Pneumothorax, Anxiety)."
             ]
           },
           {
@@ -374,7 +393,9 @@
               "كل أسباب عدم الإحساس بالـ Apex beat: Overlying rib, Barrel chest (Emphysema), Obesity, Left pleural or pericardial effusion, Left pneumothorax, Dextrocardia.",
               "أسباب الأصوات S3 و S4: صوت S3 ناتج عن Flabby ventricular wall (قد يكون طبيعياً في الشباب)، بينما S4 ناتج عن Forceful atrial contraction (دائماً مرضي).",
               "أسباب الـ Ejection systolic clicks الكاملة: Aortic stenosis, Pulmonary stenosis, Systemic HTN, Pulmonary HTN.",
-              "أسباب الـ Cardiac Murmurs الأربعة: (1) Valvular stenosis | (2) Valvular insufficiency/regurgitation | (3) Congenital anomaly (ASD, VSD) | (4) Increased blood flow (Anemia, Thyrotoxicosis)."
+              "أسباب الـ Cardiac Murmurs الأربعة: (1) Valvular stenosis | (2) Valvular insufficiency/regurgitation | (3) Congenital anomaly (ASD, VSD) | (4) Increased blood flow (Anemia, Thyrotoxicosis).",
+              "مناطق فحص القلب الأربعة (4 Main Areas): (1) Apex / LV (Left 5th ICS MCL) | (2) RV area (Left sternal border 3rd–5th ICS) | (3) Pulmonary area (2nd Left ICS) | (4) Aortic area (2nd Right ICS).",
+              "توقيت الـ Apex beat مع الأصوات: ترتفع سريعاً وتصل للذروة عند S1 وتختفي سريعاً بحيث يُسمع S2 بعدها بفترة."
             ]
           }
         ],
@@ -1013,6 +1034,24 @@
             "3": "الـ Rub صوت احتكاك التهابي."
           }
         }
+      ],
+      "quickRead": [
+        "NYHA Grades: I (> ordinary) | II (Ordinary activity) | III (< ordinary) | IV (At rest).",
+        "Orthopnea: نهجان مع النوم مسطحاً (↑ Venous return + ارتفاع الحجاب الحاجز) ويرتاح بالجلوس.",
+        "PND: يصحى مختنقاً بعد 2–4 ساعات من النوم | Bad dreams تسببها عبر Tachycardia.",
+        "Reflexes: Churchill-Cope = Congestion يحفز J-receptors | Hering-Breuer = Stretch receptors ← Rapid, shallow breathing.",
+        "Cheyne-Stokes: فترات تنفس عميق تتبادل مع توقف تنفس (Apnoea).",
+        "APO (طوارئ): Sudden severe dyspnea + Frothy pink blood-tinged sputum + Cyanosis + Bubbling crepitations.",
+        "Low Cardiac Output: Dizziness, Syncope, Easy fatigue, Cold extremities, Pallor (وليس Hemoptysis).",
+        "Systemic Venous Congestion: LL edema + Right hypochondrium pain (Liver capsule stretch) + Ascites + GI congestion.",
+        "Typical Ischemic Pain (MI): Substernal ← يضرب في الكتف/الرقبة ← يحفزه Exertion/Emotion ← يرتاح بـ Rest/Nitroglycerin ← Sense of impending doom.",
+        "Embolic: Hemiplegia / Hematuria / Acute abdomen | HTN: Headache + Blurring of vision.",
+        "Apex Beat (PMI): الوحيدة الطبيعية | LV | Lowermost & outermost | Left 5th ICS MCL | ≤ 2 cm (1 ICS) | < 2/3 systole (تنتهي سريعاً بعد Carotid).",
+        "لو Apex مش محسوسة: أول خطوة لف المريض Left lateral (ورجّعه Supine لتحديد مكانها). أسباب اختفائها: Obesity, Rib, Emphysema, Left effusion/pneumothorax, Dextrocardia.",
+        "أجزاء اليد: Heave = Palm (flat) ولو Left parasternal افحص Epigastrium | Thrill = Ball of hand (distal palm) | S3/S4 = Light pressure | S2 = Base (2nd ICS).",
+        "Epigastric pulsations: RVH, Aorta, Pulsatile liver (TR) — ما عدا Left Atrial Enlargement.",
+        "السماعة: Diaphragm = High (S1=AV, S2=Semilunar) | Bell (light) = Low (S3=Flabby wall, S4=Always pathological, Mitral stenosis).",
+        "الأصوات المضافة: Opening snap = MS | Ejection click = AS/PS/HTN | Pericardial rub = Pericarditis | Murmur (جوه القلب: VSD/ASD/Anemia) vs Bruit (بره القلب: Carotid)."
       ]
     },
     {
@@ -1056,7 +1095,10 @@
               "قواعد الـ Percussion (خفيف vs ثقيل): الحركة من الرسغ (Wrist) ونطرق مرتين على مفصل DIP. Light percussion للـ Intercostal spaces وBare area وTraube's area | Heavy percussion للـ Tidal percussion (الكبد) وKronig's isthmus.",
               "كل أسباب Dullness في Traube's space: Gastric cancer, Full stomach, Splenomegaly, Left pleural effusion, Massive pericardial effusion — ما عدا Splenectomy.",
               "فخ Palpation vs Auscultation: باللمس (Palpation) نفحص Respiratory movements, Pulsations, TVF فقط — أما الـ Adventitious sounds والـ Vocal resonance فبالسماعة (Auscultation).",
-              "تقنية الـ Auscultation: المريض مسترخٍ ويتنفس بشكل طبيعي وفمه مفتوح (Mouth open)، نقارن الجانبين ونسمع دورة تنفس كاملة على الأقل في كل مكان. Bronchovesicular يُسمع طبيعياً في 1st & 2nd ICS من الأمام وبين لوحي الكتف من الخلف."
+              "تقنية الـ Auscultation: المريض مسترخٍ ويتنفس بشكل طبيعي وفمه مفتوح (Mouth open)، نقارن الجانبين ونسمع دورة تنفس كاملة على الأقل في كل مكان. Bronchovesicular يُسمع طبيعياً في 1st & 2nd ICS من الأمام وبين لوحي الكتف من الخلف.",
+              "نقاط الـ Inspection الـ 8 للصدر: (1) Shape (طبيعي Elliptical) | (2) Symmetry | (3) Skin (Scars, Dilated veins, Rash) | (4) Subcostal angle (70–110°) | (5) Spine deformity (Kyphosis, Scoliosis, Kyphoscoliosis) | (6) Special signs (Intercostal tube, Facial suffusion) | (7) Movement (RR & Type) | (8) Pulsations (Apical/Epigastric). ونقف على يمين المريض للتعليق على الجلد والنبضات.",
+              "الـ Palpation في الصدر تفحص: موضع القصبة الهوائية (Trachea)، حركة الصدر (Chest movement)، النبضات (Pulsations)، وTVF.",
+              "نقاط الـ Auscultation الأربعة في الصدر: (1) Equality of breath sounds intensity | (2) Type of breath sounds | (3) Adventitious sounds | (4) Voice sounds (Vocal resonance)."
             ]
           }
         ],
@@ -1648,6 +1690,25 @@
             "3": "في الإبط (أطراف الرئة) يُسمع صوت Vesicular."
           }
         }
+      ],
+      "quickRead": [
+        "Dyspnea: إحساس غير مريح بالتنفس | سبب Miscellaneous مهم: Anemia.",
+        "Hemoptysis = دم مع الكحة (رئة) vs Hematemesis = قيء دموي (معدة).",
+        "تحليل البلغم (Expectoration): Amount, Color, Odor, Posture, Diurnal, Frequency — ولا يشمل Bubbles.",
+        "Dry hacking cough = Early heart failure أو Viral | Toxic symptoms (وزن/شهية) = TB أو أورام.",
+        "Mediastinal symptoms: Hoarseness, Dysphagia, و SVC obstruction (Facial suffusion + Dilated chest veins).",
+        "أهم عادة: Smoking | أهم دواء يخفي أعراض الصدر: Corticosteroids.",
+        "Inspection: من Foot of bed (Tangentially) | الجانب المريض = Less mobile | Working ala nasi = Respiratory distress.",
+        "أشكال الصدر: الطبيعي Elliptical | Barrel = Emphysema | Excavatum = Funnel (غائر) | Carinatum = Pigeon (بارز) | Kyphosis = تحدب للأمام.",
+        "Subcostal angle: طبيعياً 70–110° | Angle of Louis: مقابل 2nd rib وتحته 2nd ICS.",
+        "Percussion: نضرب مرتين من الرسغ على DIP joint | Light (ICS, Bare area, Traube) vs Heavy (Tidal liver, Kronig).",
+        "Kronig's Isthmus = Lung apex فوق الكتف (الحد الجانبي: medial 2/3 clavicle → lateral 2/3 scapular spine).",
+        "Traube's Space: طبيعياً Tympanic | يصبح Dull مع Splenomegaly, Full stomach, Gastric cancer, Left pleural/pericardial effusion — ما عدا Splenectomy.",
+        "Tidal Percussion (Rt MCL): Upper liver border يتحول من Dull → Resonant مع الشهيق | Bare area of heart: 4th/5th ICS left parasternal (Dull).",
+        "أصوات Percussion: Dull (Pneumonia/Effusion) | Stony Dull (Pleural Effusion) | Hyper-resonant (Pneumothorax/Emphysema).",
+        "Palpation = Trachea, Movement, Pulsations, TVF (99/44) | Auscultation (فم مفتوح) = Vocal resonance + Breath & Adventitious sounds.",
+        "أصوات التنفس: Vesicular (أطراف) | Bronchial (خشن + Silent interval فوق Trachea) | Bronchovesicular (1st–2nd ICS أمامياً وبين لوحي الكتف خلفياً).",
+        "الأصوات المضافة: Crepitations = Inspiratory (Parenchymal) | Rhonchi/Wheezes = Expiratory (Airway) | Pleural rub = احتكاك جلد (Pleurisy)."
       ]
     },
     {
@@ -1679,7 +1740,8 @@
               "Gout (النقرس): الدواء الفخ المسبب له هو Diuretics (مثل Hydrochlorothiazide) لأنها ترفع حمض اليوريك.",
               "Proximal muscle weakness (Myositis): المريض لا يستطيع تسريح شعره (عضلات الكتف) أو صعود السلم (عضلات الحوض).",
               "Constitutional symptoms: Fever, malaise, weight loss | Extra-articular: Skin rashes, lung/heart issues | Jaw claudication: ألم عضلات الفك أثناء المضغ (Giant Cell Arteritis).",
-              "أدلة إضافية من الشرائح: Septic arthritis ابحث عن Portal of entry (جرح جلد، صدر، بول، إسهال) أو مفصل صناعي | Gout يرتبط بـ Alcohol, Renal calculi, HTN, Obesity | اليد في OA بها Heberden's nodes (DIP) و Bouchard's nodes (PIP)."
+              "أدلة إضافية من الشرائح: Septic arthritis ابحث عن Portal of entry (جرح جلد، صدر، بول، إسهال) أو مفصل صناعي | Gout يرتبط بـ Alcohol, Renal calculi, HTN, Obesity | اليد في OA بها Heberden's nodes (DIP) و Bouchard's nodes (PIP).",
+              "التاريخ المرضي والعائلي في الـ Rheumatology: اسأل عن Gout, Trauma, Head & neck surgery, Autoimmune disease, Similar condition في العائلة."
             ]
           },
           {
@@ -1696,7 +1758,9 @@
               "Spine: Lumbar flexion (Schober's) = لمس أصابع القدم بدون ثني الركبة | Lateral lumbar flexion = Slide your hand down your leg | Thoracolumbar rotation = المريض جالس (Sitting down) لتثبيت الحوض ويلف ينظر فوق كتفه.",
               "Elbow (الكوع): المعالم العظمية الثلاثة (Medial epicondyle, Lateral epicondyle, Olecranon apex) تصنع مثلث متساوي الأضلاع (Equilateral triangle) عند ثني 90°، وخط مستقيم عند الفرد. مدى الحركة: Flexion/Extension 0–150° | Supination/Pronation 0–90° (والكوع مثني 90°).",
               "Shoulder (الكتف): اليدين خلف الرأس مع الكوعين للخارج = Flexion, Abduction, External rotation | الوصول باليدين خلف الظهر للأعلى = Extension, Adduction, Internal rotation.",
-              "Knee (الركبة): مدى الحركة Flexion/Extension 0–150° | نضع اليد على الركبة أثناء فردها للإحساس بالـ Crepitus (خشونة)."
+              "Knee (الركبة): مدى الحركة Flexion/Extension 0–150° | نضع اليد على الركبة أثناء فردها للإحساس بالـ Crepitus (خشونة).",
+              "قائمة فحص أي مفصل بالعين (Inspection): Swelling, Deformity, Nodule, Muscle wasting, Skin abnormality, Nail abnormality (مع ملاحظة ضمور Supra/Infraspinous fossae في الكتف، وRheumatoid nodules مع Bursitis في الكاحل).",
+              "قائمة فحص أي مفصل باللمس (Palpation): Tenderness, Temperature, Swelling (+ Crepitus في الركبة، وSqueeze test في اليد والقدم)."
             ]
           }
         ],
@@ -2305,6 +2369,24 @@
             "3": "المشي يفحص الـ Gait وليس الـ Thoracolumbar rotation."
           }
         }
+      ],
+      "quickRead": [
+        "Articular (داخل المفصل): يقيد Active & Passive ROM في All planes | Non-articular (Tendonitis): يقيد Active ONLY.",
+        "Inflammatory (RA): تيبس > 1 hr + يتحسن بالحركة + يسوء بالراحة + Fatigue واضح + يستجيب للكورتيزون + DIP Spared.",
+        "Mechanical (OA): تيبس < 30 min (< 15 min) + يسوء بالحركة + يرتاح بالراحة + لا يستجيب للكورتيزون + DIP Affected (Heberden's) & PIP (Bouchard's).",
+        "المدة والعدد: Chronic > 6 weeks | Mono = 1 | Oligo = 2–4 | Poly > 4 joints.",
+        "الأنماط (Sequence): Migratory = Rheumatic Fever | Additive + Symmetry = RA | Intermittent = Acute Gout | Unchanged = OA.",
+        "Cardinal signs of inflammation (Arthritis vs Arthralgia): Redness, Hotness, Swelling, Loss of function (+ Pain كلاسيكياً).",
+        "مفصل واحد أحمر وساخن + حرارة ورعشة ← أول تشخيص Septic Arthritis (طوارئ جراحية، ابحث عن Portal of entry).",
+        "فخ النقرس (Gout): الدواء المحفز هو Diuretics (Hydrochlorothiazide / Furosemide).",
+        "Proximal muscle weakness (Myositis): مش قادر يسرح شعره (كتف) أو يطلع سلم (حوض).",
+        "Jaw claudication = ألم عضلات الفك مع المضغ (Giant Cell Arteritis) | Constitutional = Fever/Malaise/Weight loss.",
+        "GALS = Gait, Arms, Legs, Spine | Squeeze tests: Metacarpal (MCP) و Metatarsal (MTP) للـ Early RA.",
+        "Hand & Wrist: Power grip (قبضة على أصابعك) | Precision pinch (سبابة وإبهام) | Prayer = Wrist Extension | Reverse Prayer = Wrist Flexion.",
+        "Elbow: مثلث متساوي الأضلاع عند 90° وخط مستقيم عند الفرد | Flex/Ext 0–150° | Supination (Soup = UP) & Pronation (Pro = DOWN) 0–90°.",
+        "Shoulder: خلف الرأس (Flexion/Abduction/Ext rotation) | خلف الظهر (Extension/Adduction/Int rotation) | Knee: 0–150° + Crepitus.",
+        "TMJ: الأصابع أمام الـ Tragus | Ankle: Dorsiflex 20° / Plantarflex 30° | Subtalar: Passively Evert 10° / Invert 20°.",
+        "Spine: Lumbar flexion (لمس القدم بدون ثني الركبة) | Lateral (Slide hand down leg) | Thoracolumbar rotation = Sitting down لتثبيت الحوض."
       ]
     },
     {
@@ -2544,6 +2626,17 @@
             "3": "تاريخ نوبة سابقة مشابهة في مفصل آخر مع استخدام Diuretics يرجح النقرس بقوة."
           }
         }
+      ],
+      "quickRead": [
+        "التشخيص الخماسي (E-A-P-F-C): 1. Etiological (السبب) → 2. Anatomical (العضو) → 3. Pathological (الباثولوجي) → 4. Functional (كفاءة الوظيفة) → 5. Complications (المضاعفات).",
+        "مثال 1 (COPD): Smoking (Etiological) | Bronchial/Lung (Anatomical) | Chronic inflammation (Pathological) | With no respiratory failure (Functional) | Cor pulmonale (Complications).",
+        "مثال 2 (Pneumonia): Viral (Etiological) | Bronchopneumonia (Anatomical/Pathological) | Respiratory failure (Functional) | Lung abscess (Complications).",
+        "Cyanosis: نقص تشبع الأكسجين (Central في الشفاه، Peripheral في الأظافر).",
+        "Clubbing of fingers: يحدث في Chronic lung disease، Cyanotic heart disease، و Infective endocarditis.",
+        "حالة PE: تاريخ DVT + ألم صدر مفاجئ + Hemoptysis = Pulmonary Embolism.",
+        "حالة OA: سيدة 65 سنة + سمنة + ألم ركبة يزيد بالحركة + تيبس < 15 دقيقة = Osteoarthritis.",
+        "حالة Gout: رجل 55 سنة + سمنة + Diuretics + ألم حاد في 1st MTP/الكاحل (ذروة في 8 ساعات) + نوبة سابقة = Gout.",
+        "حالة RA: سيدة 30 سنة + تورم متماثل باليدين 3 شهور + تيبس صباحي ساعة = Rheumatoid Arthritis."
       ]
     }
   ],
