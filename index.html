@@ -1522,6 +1522,20 @@
     updateTopControls();
     renderNav();
     renderMain();
+
+    // Silent visit counter (total sessions + unique devices)
+    (function trackVisit() {
+      try {
+        if (!sessionStorage.getItem('mti_ece_session_counted')) {
+          sessionStorage.setItem('mti_ece_session_counted', '1');
+          fetch('https://countapi.mileshilliard.com/api/v1/hit/kingr09-ece-visits').catch(() => {});
+        }
+        if (!localStorage.getItem('mti_ece_unique_counted')) {
+          localStorage.setItem('mti_ece_unique_counted', '1');
+          fetch('https://countapi.mileshilliard.com/api/v1/hit/kingr09-ece-unique').catch(() => {});
+        }
+      } catch (e) {}
+    })();
   </script>
 </body>
 </html>
