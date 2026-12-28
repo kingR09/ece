@@ -326,6 +326,26 @@
             "2": "اختصار HPI غير صحيح، وعبارة 'very sick' غير محددة طبياً.",
             "3": "اختصار خاطئ ولا نستخدم مصطلحات مرضية معقدة بدلاً من كلام المريض."
           }
+        },
+        {
+          "id": "ch1_q12",
+          "refs": [
+            "Past Exam"
+          ],
+          "question": "A smoker male patient presented with dyspnea since 3 days. Choose the most suitable way to record his Chief Complaint:",
+          "options": [
+            "Dyspnea of 3 days duration",
+            "Sudden shortness of breath",
+            "Cough of 3 days duration",
+            "Shortness of breath of 3 days duration"
+          ],
+          "correctIndex": 3,
+          "explanation": "سؤال امتحان سنين سابقة بالنص! الشكوى الرئيسية (Complaint) لازم تتكتب بكلام المريض نفسه (Shortness of breath مش المصطلح الطبي Dyspnea) + المدة الزمنية (of 3 days duration).",
+          "wrongReasons": {
+            "0": "فخ شهير! Dyspnea مصطلح طبي وليس كلمات المريض نفسه.",
+            "1": "ينقصها المدة الزمنية (3 days duration)، وكلمة Sudden غير مذكورة في الحالة.",
+            "2": "المريض يشتكي من ضيق تنفس وليس كحة."
+          }
         }
       ],
       "quickRead": [
@@ -461,6 +481,7 @@
         {
           "id": "ch2_q2",
           "refs": [
+            "Past Exam",
             "Q2"
           ],
           "question": "A patient wakes up gasping for air 3 hours after falling asleep. This is most likely:",
@@ -501,6 +522,7 @@
         {
           "id": "ch2_q4",
           "refs": [
+            "Past Exam",
             "Q4",
             "Q35",
             "Q121"
@@ -643,11 +665,14 @@
             "0": "قرحة المعدة تسبب ألماً في الـ Epigastrium وليست بسبب احتقان القلب.",
             "2": "الجلطة القلبية ألمها Substernal.",
             "3": "حصوات المرارة حالة منفصلة وليست بسبب الاحتقان الوريدي القلبي."
-          }
+          },
+          "image": "images/cvs_systemic_edema.jpg",
+          "imageCaption": "ECE.pdf (p.111) — Mechanisms of Systemic Edema & Congestion"
         },
         {
           "id": "ch2_q11",
           "refs": [
+            "Past Exam",
             "Q5",
             "Q10",
             "Q125",
@@ -753,6 +778,7 @@
         {
           "id": "ch2_q16",
           "refs": [
+            "Past Exam",
             "Q11",
             "Q12",
             "Q23",
@@ -773,7 +799,9 @@
             "0": "تمثل البطين الأيسر (LV) وليس الأيمن، ومكانها 5th ICS وليس 2nd ICS.",
             "2": "الأذين الأيسر خلفي ولا يصنع الـ Apex beat.",
             "3": "مكانها الطبيعي عند خط منتصف الترقوة (MCL) في المسافة الخامسة اليسرى."
-          }
+          },
+          "image": "images/cvs_apex_palpation.jpg",
+          "imageCaption": "ECE.pdf (p.133) — Palpating the Apical Impulse (PMI)"
         },
         {
           "id": "ch2_q17",
@@ -814,11 +842,14 @@
             "0": "لا تشخص Dextrocardia قبل تجربة وضعية Left lateral وفحص الجانب الأيمن.",
             "2": "السماعة للـ Auscultation وليس للإحساس بالنبضة (Palpation).",
             "3": "الضغط العنيف لا يفيد بقدر تقريب القلب بوضعية Left lateral."
-          }
+          },
+          "image": "images/cvs_apex_left_lateral.jpg",
+          "imageCaption": "ECE.pdf (p.133) — Maneuver for Impalpable Apex Beat"
         },
         {
           "id": "ch2_q19",
           "refs": [
+            "Past Exam",
             "Q17",
             "Q71",
             "Q138"
@@ -841,6 +872,7 @@
         {
           "id": "ch2_q20",
           "refs": [
+            "Past Exam",
             "Q13",
             "Q131",
             "Q133"
@@ -858,7 +890,10 @@
             "0": "أطراف الأصابع لتحديد موضع الـ Apex وليس الـ Heaves.",
             "2": "Ball of the hand تُستخدم للـ Thrills وليس الـ Heaves.",
             "3": "ظهر اليد يُستخدم لقياس درجة الحرارة وليس الـ Heaves."
-          }
+          },
+          "image": "images/cvs_hand_palpation_zones.jpg",
+          "imageCaption": "ECE.pdf (p.128) — Parts of the Hand Used in Cardiac Palpation",
+          "expImage": "images/cvs_hand_palpation_zones_labeled.jpg"
         },
         {
           "id": "ch2_q21",
@@ -900,7 +935,10 @@
             "0": "أطراف الأصابع أقل حساسية للاهتزازات عالية التردد مقارنة بـ Ball of the hand.",
             "2": "الـ Thrill اهتزاز وليس ندبة.",
             "3": "الـ Thrill يُحس باليد وليس بالسماعة (المسموع اسمه Murmur)."
-          }
+          },
+          "image": "images/cvs_thrill_palpation.jpg",
+          "imageCaption": "ECE.pdf (p.127) — Precordial Palpation for Thrills",
+          "expImage": "images/cvs_hand_palpation_zones_labeled.jpg"
         },
         {
           "id": "ch2_q23",
@@ -943,11 +981,15 @@
             "0": "معكوسة تماماً.",
             "2": "الـ Thrills تُحس باليد لا بالسماعة.",
             "3": "لكل وجه في السماعة نطاق تردد مخصص."
-          }
+          },
+          "image": "images/cvs_stethoscope.jpg",
+          "imageCaption": "ECE.pdf (p.139) — Parts of the Stethoscope (Diaphragm vs Bell)",
+          "expImage": "images/cvs_stethoscope_labeled.jpg"
         },
         {
           "id": "ch2_q25",
           "refs": [
+            "Past Exam",
             "Q15",
             "Q24",
             "Q77",
@@ -971,6 +1013,7 @@
         {
           "id": "ch2_q26",
           "refs": [
+            "Past Exam",
             "Q22"
           ],
           "question": "The 2nd Right Intercostal Space is known as the:",
@@ -986,7 +1029,10 @@
             "1": "الـ Pulmonary area تقع في الـ 2nd Left ICS.",
             "2": "الـ Mitral area تقع عند الـ Apex (Left 5th ICS MCL).",
             "3": "الـ Tricuspid area تقع عند Left lower sternal border."
-          }
+          },
+          "image": "images/cvs_auscultation_areas.jpg",
+          "imageCaption": "ECE.pdf (p.140) — Main Cardiac Auscultation Areas (1–5)",
+          "expImage": "images/cvs_auscultation_areas_labeled.jpg"
         },
         {
           "id": "ch2_q27",
@@ -1173,6 +1219,7 @@
         {
           "id": "ch3_q2",
           "refs": [
+            "Past Exam",
             "Q27"
           ],
           "question": "'Hemoptysis' refers to blood coming from the:",
@@ -1272,7 +1319,9 @@
             "0": "فشل القلب يسبب تورماً في الساقين وليس احتقاناً معزولاً في الوجه مع أوردة صدر بارزة.",
             "2": "الربو يسبب ضيقاً في الشعب وتزييقاً (Wheezing).",
             "3": "الالتهاب الرئوي لا يسبب انسداد SVC."
-          }
+          },
+          "image": "images/resp_dilated_veins.jpg",
+          "imageCaption": "ECE.pdf (p.95) — Clinical Sign: Dilated Veins Over Anterior Chest"
         },
         {
           "id": "ch3_q7",
@@ -1298,6 +1347,7 @@
         {
           "id": "ch3_q8",
           "refs": [
+            "Past Exam",
             "Q93",
             "Q139"
           ],
@@ -1314,7 +1364,9 @@
             "0": "الجانب السليم هو الأكثر حركة وليس المريض.",
             "2": "ليست علامة إكلينيكية للفحص من طرف السرير.",
             "3": "موضع القصبة الهوائية يُفحص باللمس (Palpation) من الرقبة."
-          }
+          },
+          "image": "images/resp_chest_expansion.jpg",
+          "imageCaption": "ECE.pdf (p.77) — Examining Anterior Chest Expansion"
         },
         {
           "id": "ch3_q9",
@@ -1339,6 +1391,7 @@
         {
           "id": "ch3_q10",
           "refs": [
+            "Past Exam",
             "Q36",
             "Q37",
             "Q140"
@@ -1356,11 +1409,15 @@
             "0": "الدائري هو البرميلي المرضي وليس الطبيعي.",
             "2": "الغائر هو Pectus excavatum.",
             "3": "صدر الحمامة هو Pectus carinatum."
-          }
+          },
+          "image": "images/resp_normal_vs_barrel.jpg",
+          "imageCaption": "ECE.pdf (p.74) — Chest Wall Shape & AP-to-Transverse Diameter",
+          "expImage": "images/resp_chest_deformities_labeled.jpg"
         },
         {
           "id": "ch3_q11",
           "refs": [
+            "Past Exam",
             "Q38",
             "Q76",
             "Q141",
@@ -1379,7 +1436,10 @@
             "0": "معكوسة بين Excavatum و Carinatum، والانحناء الجانبي اسمه Scoliosis.",
             "2": "تعاريف خاطئة للتشوهات.",
             "3": "توزيع خاطئ للمصطلحات."
-          }
+          },
+          "image": "images/resp_pectus_deformities.jpg",
+          "imageCaption": "ECE.pdf (p.74) — Anterior Chest Wall Deformities",
+          "expImage": "images/resp_chest_deformities_labeled.jpg"
         },
         {
           "id": "ch3_q12",
@@ -1401,7 +1461,9 @@
             "0": "أضيق من المعدل الطبيعي.",
             "2": "واسعة جداً (مرضية).",
             "3": "الطبيعي هو مدى (70–110) وليس 90 درجة فقط."
-          }
+          },
+          "image": "images/resp_subcostal_angle.jpg",
+          "imageCaption": "ECE.pdf (p.75) — Subcostal Angle Assessment"
         },
         {
           "id": "ch3_q13",
@@ -1446,7 +1508,9 @@
             "0": "الضلع الأول يقع أسفل الترقوة وليس عند زاوية لويس.",
             "2": "المسافة الرابعة تُعد نزولاً بعد الثانية.",
             "3": "المسافة الخامسة مكان الـ Apex وتُعد نزولاً من الثانية."
-          }
+          },
+          "expImage": "images/resp_angle_of_louis_labeled.jpg",
+          "imageCaption": "ECE.pdf (p.81) — Sternal Angle (Angle of Louis) & 2nd Costal Cartilage"
         },
         {
           "id": "ch3_q15",
@@ -1466,11 +1530,14 @@
             "0": "قاعدة الإصبع لا تنقل الاهتزاز بنفس الكفاءة.",
             "2": "الضرب على الظفر مباشرة يسبب ألماً وصوتاً غير دقيق.",
             "3": "لا نستخدم راحة اليد في الـ Percussion."
-          }
+          },
+          "image": "images/resp_percussion_finger.jpg",
+          "imageCaption": "ECE.pdf (p.81) — Chest Percussion Finger Technique"
         },
         {
           "id": "ch3_q16",
           "refs": [
+            "Past Exam",
             "Q89",
             "Q90",
             "Q146",
@@ -1489,7 +1556,9 @@
             "0": "يمثل القمة وليس القاعدة.",
             "2": "المعالم المذكورة خاطئة.",
             "3": "لا يخص المنصف ولا زاوية لويس."
-          }
+          },
+          "image": "images/resp_kronig_isthmus.jpg",
+          "imageCaption": "ECE.pdf (p.84) — Percussing Kronig's Isthmus (Lung Apex)"
         },
         {
           "id": "ch3_q17",
@@ -1512,7 +1581,9 @@
             "0": "طبيعياً هي Tympanic وليست Dull، والمعدة الممتلئة تسبب Dullness فعلاً.",
             "2": "طبيعياً هي Tympanic، وتضخم الطحال يسبب Dullness فعلاً.",
             "3": "طبيعياً هي Tympanic، والانصباب البلوري الأيسر يسبب Dullness فعلاً."
-          }
+          },
+          "image": "images/resp_traube_space.jpg",
+          "imageCaption": "ECE.pdf (p.83) — Anatomical Boundaries of Traube's Space"
         },
         {
           "id": "ch3_q18",
@@ -1539,6 +1610,7 @@
         {
           "id": "ch3_q19",
           "refs": [
+            "Past Exam",
             "Q43",
             "Q94",
             "Q145"
@@ -1556,7 +1628,9 @@
             "0": "2nd Right ICS هي منطقة الصمام الأورطي.",
             "2": "الموقع والصوت خاطئان.",
             "3": "الإبط لا علاقة له بـ Bare area."
-          }
+          },
+          "image": "images/resp_bare_area.jpg",
+          "imageCaption": "ECE.pdf (p.82) — Bare Area of the Heart (Surface Anatomy)"
         },
         {
           "id": "ch3_q20",
@@ -1606,6 +1680,7 @@
         {
           "id": "ch3_q22",
           "refs": [
+            "Past Exam",
             "Q44",
             "Q45",
             "Q147",
@@ -1625,7 +1700,10 @@
             "0": "معكوسة تماماً.",
             "2": "Bronchovesicular صوت متوسط فوق الشعب الكبيرة.",
             "3": "غياب الصوت علامة مرضية دائماً."
-          }
+          },
+          "image": "images/resp_breath_sounds_waves.jpg",
+          "imageCaption": "ECE.pdf (p.87) — Breath Sounds Waveforms (Inspiration vs Expiration)",
+          "expImage": "images/resp_breath_sounds_labeled.jpg"
         },
         {
           "id": "ch3_q23",
@@ -1673,6 +1751,7 @@
         {
           "id": "ch3_q25",
           "refs": [
+            "Past Exam",
             "Q92"
           ],
           "question": "A \"Bronchovesicular\" breath sound is normally heard in which location?",
@@ -1688,7 +1767,57 @@
             "1": "فوق القصبة الهوائية (Trachea) يُسمع صوت Bronchial وليس Bronchovesicular.",
             "2": "عند أطراف وقواعد الرئة يُسمع صوت Vesicular ناعم.",
             "3": "في الإبط (أطراف الرئة) يُسمع صوت Vesicular."
-          }
+          },
+          "image": "images/resp_breath_sounds_waves.jpg",
+          "imageCaption": "ECE.pdf (p.87) — Breath Sounds Waveforms",
+          "expImage": "images/resp_breath_sounds_labeled.jpg"
+        },
+        {
+          "id": "ch3_q26",
+          "refs": [
+            "Past Exam"
+          ],
+          "question": "What is the abnormality seen in this patient?",
+          "options": [
+            "Abnormal chest expansion",
+            "Dilated veins",
+            "Barrel-shaped chest",
+            "Pectus carinatum",
+            "Pectus excavatum"
+          ],
+          "correctIndex": 1,
+          "explanation": "سؤال صورة من امتحانات السنين السابقة بالنص! الصورة تُظهر أوردة متوسعة بارزة على جدار الصدر الأمامي (Dilated veins) وهي علامة كلاسيكية لانسداد الوريد الأجوف العلوي (SVC obstruction).",
+          "wrongReasons": {
+            "0": "حركة الصدر تُقيّم ديناميكياً أثناء التنفس وليست من صورة ثابتة كهذه.",
+            "2": "الصدر البرميلي يتميز بزيادة القطر الأمامي الخلفي للصدر.",
+            "3": "Pectus carinatum هو بروز عظمة القص للأمام (صدر الحمامة).",
+            "4": "Pectus excavatum هو غور عظمة القص للداخل (الصدر القمعي)."
+          },
+          "image": "images/resp_dilated_veins.jpg",
+          "imageCaption": "Past Exam / ECE.pdf (p.95) — Anterior Chest Inspection"
+        },
+        {
+          "id": "ch3_q27",
+          "refs": [
+            "Past Exam"
+          ],
+          "question": "Identify the anterior chest wall deformity shown in this image:",
+          "options": [
+            "Normal elliptical chest",
+            "Barrel-shaped chest",
+            "Pectus carinatum (Pigeon chest)",
+            "Pectus excavatum (Funnel chest)"
+          ],
+          "correctIndex": 2,
+          "explanation": "سؤال صورة من امتحانات السنين السابقة: بروز عظمة القص للأمام في المنظر الجانبي والمقطع العرضي هو Pectus Carinatum (صدر الحمامة / Pigeon chest).",
+          "wrongReasons": {
+            "0": "الصدر الطبيعي بيضاوي (Elliptical) بدون بروز في عظمة القص.",
+            "1": "الصدر البرميلي مستدير بزيادة القطر الأمامي الخلفي كله وليس بروزاً حاداً لعظمة القص.",
+            "3": "Pectus excavatum عكسه تماماً (عظمة القص غائرة للداخل)."
+          },
+          "image": "images/resp_pectus_carinatum.jpg",
+          "imageCaption": "Past Exam / ECE.pdf (p.74) — Chest Wall Deformity",
+          "expImage": "images/resp_chest_deformities_labeled.jpg"
         }
       ],
       "quickRead": [
@@ -1835,6 +1964,7 @@
         {
           "id": "ch4_q1",
           "refs": [
+            "Past Exam",
             "Q95",
             "Q151",
             "Q152",
@@ -1858,6 +1988,7 @@
         {
           "id": "ch4_q2",
           "refs": [
+            "Past Exam",
             "Q51",
             "Q153"
           ],
@@ -1879,23 +2010,24 @@
         {
           "id": "ch4_q3",
           "refs": [
+            "Past Exam",
             "Q52",
             "Q67",
             "Q160"
           ],
-          "question": "How does activity/movement affect 'Inflammatory' vs 'Mechanical' joint pain?",
+          "question": "In Inflammatory (e.g., RA) vs Mechanical (e.g., OA) joint disease, how do activity, rest, and cortisone affect the pain?",
           "options": [
-            "Inflammatory worsens with movement; Mechanical improves",
-            "Inflammatory improves with movement; Mechanical worsens with activity",
-            "Both disappear with rest",
-            "Neither has any relationship to activity"
+            "Inflammatory worsens with activity and has no response to cortisone; Mechanical improves with activity",
+            "Inflammatory improves with activity, worsens with rest, and improves with cortisone; Mechanical worsens with activity, improves with rest, and has no response to cortisone",
+            "Both improve with rest and respond equally to cortisone",
+            "Neither is affected by activity or rest"
           ],
           "correctIndex": 1,
-          "explanation": "في الالتهاب (RA) الحركة تحسن الألم لأنها تساعد في تصريف السائل الالتهابي، أما في التآكل (OA) فكثرة الاستخدام تزيد الاحتكاك والألم.",
+          "explanation": "جدول المقارنة الشهير في امتحانات السنين السابقة: Inflammatory (RA) يتحسن بالحركة ويسوء بالراحة ويستجيب للكورتيزون (Improve) مع Fatigue وSystemic manifestations (++)، بينما Mechanical (OA) يسوء بالحركة ويرتاح بالراحة ولا يستجيب للكورتيزون (No effect).",
           "wrongReasons": {
-            "0": "معكوسة تماماً.",
-            "2": "الألم الالتهابي يسوء مع الراحة الطويلة (التيبس الصباحي).",
-            "3": "العلاقة بالحركة أهم سؤال للتفرقة بينهما."
+            "0": "معكوسة تماماً بين الالتهابي والميكانيكي.",
+            "2": "الميكانيكي (OA) لا يستجيب للكورتيزون، والالتهابي يسوء بالراحة.",
+            "3": "العلاقة بالحركة والراحة والكورتيزون من أهم الفروق التشخيصية في الامتحان."
           }
         },
         {
@@ -1921,27 +2053,29 @@
         {
           "id": "ch4_q5",
           "refs": [
+            "Past Exam",
             "Q53",
             "Q156"
           ],
-          "question": "'Monoarthritis' vs 'Oligoarthritis' refers to the involvement of how many joints?",
+          "question": "How are arthritis patterns classified by the number of joints involved at onset (Mono / Oligo / Polyarthritis)?",
           "options": [
-            "1 joint vs 2–4 joints",
-            "2–4 joints vs > 4 joints",
-            "1 joint vs > 4 joints",
-            "Only the spine vs 2 joints"
+            "Monoarthritis = 1 joint (think Septic arthritis / Gout first); Oligoarthritis = 2–4 joints; Polyarthritis = > 4 joints (usually RA)",
+            "Monoarthritis = 1–2 joints; Oligoarthritis = 3–5 joints; Polyarthritis = > 10 joints",
+            "Monoarthritis = > 4 joints; Oligoarthritis = 1 joint; Polyarthritis = 2–4 joints",
+            "Monoarthritis = small joints only; Polyarthritis = large joints only"
           ],
           "correctIndex": 0,
-          "explanation": "Mono = مفصل واحد (1)، Oligo = قليل (2–4 مفاصل)، وPoly = أكثر من 4 مفاصل.",
+          "explanation": "سؤال سنين سابقة مباشر: Monoarthritis (مفصل واحد — أول ما تفكر فيه Septic arthritis وGout)، Oligoarthritis (2–4 مفاصل)، Polyarthritis (أكثر من 4 مفاصل — غالباً Rheumatoid Arthritis).",
           "wrongReasons": {
-            "1": "أكثر من 4 مفاصل تُسمى Polyarthritis.",
-            "2": "Oligo تعني 2–4 مفاصل وليس > 4.",
-            "3": "لا تقتصر على العمود الفقري."
+            "1": "الأرقام القياسية في المنهج هي 1 / 2–4 / > 4 مفاصل.",
+            "2": "التصنيف معكوس تماماً.",
+            "3": "التصنيف يعتمد على عدد المفاصل وليس حجمها."
           }
         },
         {
           "id": "ch4_q6",
           "refs": [
+            "Past Exam",
             "Q54",
             "Q154",
             "Q212"
@@ -1964,6 +2098,7 @@
         {
           "id": "ch4_q7",
           "refs": [
+            "Past Exam",
             "Q63",
             "Q155"
           ],
@@ -1985,6 +2120,7 @@
         {
           "id": "ch4_q8",
           "refs": [
+            "Past Exam",
             "Q211"
           ],
           "question": "Which pattern describes 'attacks of remission and exacerbation in the same joint' (hallmark of acute gouty arthritis)?",
@@ -2066,7 +2202,9 @@
             "0": "الرسغ (Wrist) من أكثر المفاصل إصابة في RA.",
             "1": "الـ MCP من المفاصل الأساسية المصابة في RA.",
             "3": "الـ PIP من المفاصل الأساسية المصابة في RA."
-          }
+          },
+          "image": "images/msk_ra_hands_symmetry.jpg",
+          "imageCaption": "ECE.pdf (p.27) — Hand Inspection in Rheumatoid Arthritis"
         },
         {
           "id": "ch4_q12",
@@ -2174,6 +2312,7 @@
         {
           "id": "ch4_q17",
           "refs": [
+            "Past Exam",
             "Q57",
             "Q96",
             "Q161",
@@ -2192,11 +2331,14 @@
             "0": "لا يفحصان الرسغ ولا الكاحل.",
             "2": "لا علاقة لهما بالكوع أو الركبة.",
             "3": "مفاصل DIP مستثناة في RA."
-          }
+          },
+          "image": "images/msk_squeeze_tests.jpg",
+          "imageCaption": "ECE.pdf (p.28 & p.44) — Metacarpal (Left) & Metatarsal (Right) Squeeze Tests"
         },
         {
           "id": "ch4_q18",
           "refs": [
+            "Past Exam",
             "Q64",
             "Q98",
             "Q162"
@@ -2214,7 +2356,9 @@
             "0": "حركات لا تقيس قوة القبضة ولا الدقة.",
             "2": "معكوسة في الترتيب.",
             "3": "تدوير الرسغ لا يفحص الـ Power grip."
-          }
+          },
+          "image": "images/msk_grip_and_pinch.jpg",
+          "imageCaption": "ECE.pdf (p.30 & p.31) — Power Grip (Left) & Precision Pinch (Right)"
         },
         {
           "id": "ch4_q19",
@@ -2235,7 +2379,9 @@
             "0": "الـ Wrist flexion تُختبر بالـ Reverse prayer.",
             "2": "لا تختبر مدى حركة الكوع.",
             "3": "لا تختبر دوران الكتف."
-          }
+          },
+          "image": "images/msk_prayer_position.jpg",
+          "imageCaption": "ECE.pdf (p.32) — Wrist Examination: Prayer Position"
         },
         {
           "id": "ch4_q20",
@@ -2258,7 +2404,9 @@
             "0": "معكوسة تماماً.",
             "2": "الفرد والثني هما Extension و Flexion.",
             "3": "لا علاقة لهما بحركة الكتف."
-          }
+          },
+          "image": "images/msk_elbow_supination_pronation.jpg",
+          "imageCaption": "ECE.pdf (p.37) — Elbow Movement: Supination & Pronation"
         },
         {
           "id": "ch4_q21",
@@ -2300,7 +2448,9 @@
             "1": "90 درجة غير ممكنة تشريحياً للكاحل.",
             "2": "أقل من المعدل الطبيعي المذكور في المنهج.",
             "3": "الأرقام مطلوبة وموضع سؤال مباشر في البنك."
-          }
+          },
+          "image": "images/msk_ankle_dorsi_plantar.jpg",
+          "imageCaption": "ECE.pdf (p.45) — Ankle Dorsiflexion & Plantar Flexion"
         },
         {
           "id": "ch4_q23",
@@ -2322,7 +2472,9 @@
             "0": "هذه حركات مفصل الكاحل (Ankle) وليس الـ Subtalar.",
             "2": "الضغط على الأصابع هو Metatarsal squeeze test.",
             "3": "تدوير الركبة لا يفحص القدم."
-          }
+          },
+          "image": "images/msk_subtalar_inversion_eversion.jpg",
+          "imageCaption": "ECE.pdf (p.45) — Passive Subtalar Joint Examination"
         },
         {
           "id": "ch4_q24",
@@ -2368,6 +2520,50 @@
             "2": "لا يمكن فحص الدوران الصدري القطني بفاعلية أثناء الاستلقاء.",
             "3": "المشي يفحص الـ Gait وليس الـ Thoracolumbar rotation."
           }
+        },
+        {
+          "id": "ch4_q26",
+          "refs": [
+            "Past Exam"
+          ],
+          "question": "Look at the shoulder examination maneuver shown in the image (putting arms down and reaching up behind the back). Which combined movements does it test?",
+          "options": [
+            "Flexion, abduction, and external rotation",
+            "Extension, adduction, and full internal rotation",
+            "Pure abduction and elevation",
+            "Pronation and supination"
+          ],
+          "correctIndex": 1,
+          "explanation": "سؤال صورة من امتحانات السنين السابقة! وضع اليدين خلف الظهر لأعلى يختبر (Extension, adduction, and full internal rotation)، بينما وضع اليدين خلف الرأس يختبر (Flexion, abduction, and external rotation).",
+          "wrongReasons": {
+            "0": "هذه الحركات تُختبر بوضع اليدين خلف الرأس (Behind the head) وليس خلف الظهر.",
+            "2": "حركة ناقصة ولا تصف الفحص المركب الموضح بالصورة.",
+            "3": "الـ Pronation والـ Supination تخص مفصل الكوع/الساعد وليس الكتف."
+          },
+          "image": "images/msk_shoulder_behind_back.jpg",
+          "imageCaption": "Past Exam / ECE.pdf (p.40) — Shoulder Range of Movement"
+        },
+        {
+          "id": "ch4_q27",
+          "refs": [
+            "Past Exam"
+          ],
+          "question": "The wrist examination maneuver shown in the image (placing the backs of both hands together) demonstrates the range of which movement?",
+          "options": [
+            "Wrist extension (dorsiflexion)",
+            "Wrist flexion",
+            "Ulnar deviation",
+            "Power grip"
+          ],
+          "correctIndex": 1,
+          "explanation": "سؤال صورة من امتحانات السنين السابقة! وضع ظهر اليدين معاً (Reverse Prayer) يختبر مدى انثناء الرسغ (Flexion of wrists)، بينما وضع الكفين معاً (Prayer position) يختبر فرد الرسغ (Extension / Dorsiflexion).",
+          "wrongReasons": {
+            "0": "فرد الرسغ (Dorsiflexion / Extension) يُختبر بوضعية الـ Prayer (الكفين معاً).",
+            "2": "الانحراف الزندي حركة جانبية وليست هذه الوضعية.",
+            "3": "Power grip يُختبر بغلق الأصابع بقوة حول أصابع الفاحص."
+          },
+          "image": "images/msk_wrist_flexion.jpg",
+          "imageCaption": "Past Exam / ECE.pdf (p.33) — Wrist Examination Maneuver"
         }
       ],
       "quickRead": [
@@ -2603,7 +2799,9 @@
             "0": "معكوسة تماماً.",
             "2": "لا توجد صفات النقرس الحاد ولا التهاب المفصل الصديدي.",
             "3": "لا توجد حمى حادة أو نوبة نقرس."
-          }
+          },
+          "image": "images/case_ra_hands.jpg",
+          "imageCaption": "ECE.pdf (p.21) — Clinical Case: Bilateral Hand Joint Swelling"
         },
         {
           "id": "ch5_q8",
@@ -2624,7 +2822,9 @@
             "0": "الـ RA مزمن ومتماثل وليس نوبة حادة خلال 8 ساعات.",
             "2": "الـ OA مزمن ولا يصل لذروة ألم شديدة خلال 8 ساعات.",
             "3": "تاريخ نوبة سابقة مشابهة في مفصل آخر مع استخدام Diuretics يرجح النقرس بقوة."
-          }
+          },
+          "image": "images/case_gout_foot.jpg",
+          "imageCaption": "ECE.pdf (p.20) — Clinical Case: Acute Red, Swollen Foot/Ankle Joint"
         }
       ],
       "quickRead": [
@@ -2652,7 +2852,7 @@
       "ch1_q5",
       "ch1_q6",
       "ch1_q8",
-      "ch1_q9",
+      "ch1_q12",
       "ch2_q1",
       "ch2_q2",
       "ch2_q4",
@@ -2667,7 +2867,7 @@
       "ch2_q20",
       "ch2_q24",
       "ch2_q27",
-      "ch3_q1",
+      "ch3_q19",
       "ch3_q2",
       "ch3_q6",
       "ch3_q8",
@@ -2675,19 +2875,19 @@
       "ch3_q11",
       "ch3_q12",
       "ch3_q15",
-      "ch3_q18",
+      "ch3_q26",
       "ch3_q20",
       "ch3_q22",
       "ch3_q25",
       "ch4_q1",
       "ch4_q2",
       "ch4_q3",
-      "ch4_q6",
+      "ch4_q27",
       "ch4_q7",
       "ch4_q8",
       "ch4_q10",
       "ch4_q11",
-      "ch4_q15",
+      "ch4_q26",
       "ch4_q17",
       "ch4_q19",
       "ch4_q20",
@@ -2824,11 +3024,14 @@
           "0": "الضلع الأول أعلى ومختفٍ تحت الترقوة.",
           "2": "الضلع الثالث أسفل منها.",
           "3": "الضلع الخامس بعيد جداً عن زاوية لويس."
-        }
+        },
+        "expImage": "images/resp_angle_of_louis_labeled.jpg",
+        "imageCaption": "ECE.pdf (p.81) — Sternal Angle (Angle of Louis) & 2nd Costal Cartilage"
       },
       {
         "id": "hard_q7",
         "refs": [
+          "Past Exam",
           "Q90"
         ],
         "question": "EXAM TRAP: What is the exact lateral boundary of Kronig's Isthmus?",
@@ -2844,7 +3047,9 @@
           "1": "خط الإبط الأوسط بعيد عن قمة الرئة.",
           "2": "معالم خاطئة.",
           "3": "خط منتصف الترقوة لا يحدد Kronig's Isthmus."
-        }
+        },
+        "image": "images/resp_kronig_isthmus.jpg",
+        "imageCaption": "ECE.pdf (p.84) — Percussing Kronig's Isthmus"
       },
       {
         "id": "hard_q8",
@@ -2864,7 +3069,9 @@
           "0": "تضخم الطحال يملأ المنطقة ويجعلها Dull.",
           "1": "المعدة الممتلئة بالطعام/السوائل تجعلها Dull.",
           "3": "الانصباب البلوري الأيسر يجعلها Dull."
-        }
+        },
+        "image": "images/resp_traube_space.jpg",
+        "imageCaption": "ECE.pdf (p.83) — Anatomical Boundaries of Traube's Space"
       },
       {
         "id": "hard_q9",
@@ -2950,7 +3157,9 @@
           "0": "أرقام معكوسة وخاطئة.",
           "2": "درجات مبالغ فيها وغير صحيحة تشريحياً.",
           "3": "الأرقام معكوسة داخل كل مفصل."
-        }
+        },
+        "image": "images/msk_subtalar_inversion_eversion.jpg",
+        "imageCaption": "ECE.pdf (p.45) — Ankle & Subtalar Joint Movements"
       },
       {
         "id": "hard_q13",
