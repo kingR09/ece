@@ -4,16 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light dark" />
-  <dialog id="imgLightbox" class="img-lightbox" closedby="any" aria-labelledby="lightboxCaption">
-    <div class="lightbox-bar">
-      <span id="lightboxCaption">Clinical Reference Image</span>
-      <form method="dialog"><button type="submit" class="lightbox-close">✕ إغلاق</button></form>
-    </div>
-    <div class="lightbox-body">
-      <img id="lightboxImg" src="" alt="Clinical reference zoomed view" />
-    </div>
-  </dialog>
-
   <script>
     try {
       const savedScheme = localStorage.getItem('mti_ece_color_scheme');
